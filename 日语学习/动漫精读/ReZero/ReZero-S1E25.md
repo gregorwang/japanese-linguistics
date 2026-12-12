@@ -17,6 +17,8 @@ lines: 30
 subtitle: "字幕/ReZero/ReZero-S1E25.ja.srt"
 subtitle_source: "jimaku.cc · BlurayDesuYo TV 版蓝光日文字幕，332 条"
 created: 2026-12-12
+已读: false
+已读日期:
 tags: [日语学习/动漫精读, 番剧/ReZero, JLPT/N3]
 ---
 
