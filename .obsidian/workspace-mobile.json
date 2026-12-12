@@ -11,10 +11,14 @@
             "id": "1e562f087417eef3",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "日语学习/N3语法进度.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "N3语法进度"
             }
           }
         ]
@@ -113,6 +117,7 @@
         "state": {
           "type": "backlink",
           "state": {
+            "file": "日语学习/N3语法进度.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -151,6 +156,16 @@
           "icon": "lucide-list",
           "title": "大纲"
         }
+      },
+      {
+        "id": "7ac374356869a7fc",
+        "type": "leaf",
+        "state": {
+          "type": "review-queue-list-view",
+          "state": {},
+          "icon": "lucide-ghost",
+          "title": "review-queue-list-view"
+        }
       }
     ],
     "currentTab": 0
@@ -164,14 +179,37 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "gitsync-portal:打开 GitSync Portal": false
+      "gitsync-portal:打开 GitSync Portal": false,
+      "obsidian-spaced-repetition:复习卡片": false,
+      "homepage:Open homepage": false,
+      "omnisearch:Omnisearch": false
     }
   },
   "active": "1e562f087417eef3",
   "lastOpenFiles": [
+    "日语学习/首页.md",
+    "日语学习/语法/语法索引.md",
+    "日语学习/语法/条件表现.md",
+    "日语学习/语法/条件表现.canvas",
+    "日语学习/语法/授受动词.md",
+    "日语学习/语法/わけにはいかない.md",
+    "日语学习/语法/はず.md",
+    "日语学习/语法/てばかり.md",
+    "日语学习/语法",
+    "日语学习/新闻精读/日経-20261210-日銀利上げ.md",
+    "日语学习/新闻精读/新闻精读索引.md",
+    "日语学习/新闻精读",
+    "日语学习/动漫精读/动漫精读索引.md",
+    "日语学习/动漫精读/ReZero/ReZero-S1E25.md",
+    "日语学习/动漫精读/ReZero/ReZero 索引.md",
+    "日语学习/动漫精读/ReZero",
     "日语学习/动漫精读/ReZero-S1E25.md",
-    "日语学习/动漫精读",
+    "日语学习/_文档规范.md",
+    "字幕/ReZero/ReZero-S1E25.ja.srt",
+    "字幕/ReZero",
+    "字幕",
     "日语学习/N3语法进度.md",
+    "日语学习/动漫精读",
     "日语学习",
     "bk.md",
     "README.md"
