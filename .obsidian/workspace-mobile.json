@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "08cf6c0be5be5884",
+        "id": "4c1cb70d9c7d8863",
         "type": "tabs",
         "children": [
           {
-            "id": "6c4b3b672ebd8eee",
+            "id": "1e562f087417eef3",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -167,8 +167,12 @@
       "gitsync-portal:打开 GitSync Portal": false
     }
   },
-  "active": "6c4b3b672ebd8eee",
+  "active": "1e562f087417eef3",
   "lastOpenFiles": [
+    "日语学习/动漫精读/ReZero-S1E25.md",
+    "日语学习/动漫精读",
+    "日语学习/N3语法进度.md",
+    "日语学习",
     "bk.md",
     "README.md"
   ]
