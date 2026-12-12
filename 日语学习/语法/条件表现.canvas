@@ -1,0 +1,117 @@
+{
+	"nodes": [
+		{
+			"id": "c",
+			"type": "text",
+			"x": -200,
+			"y": -60,
+			"width": 400,
+			"height": 140,
+			"color": "6",
+			"text": "## 条件表现\n选哪个，先问：后项是不是意志、命令？前项是不是一定先发生？"
+		},
+		{
+			"id": "tara",
+			"type": "text",
+			"x": -760,
+			"y": -420,
+			"width": 360,
+			"height": 220,
+			"color": "4",
+			"text": "### たら\n**前项完成之后**\n- 后项可以是意志、命令\n- 最万能\n- 反事实：たら…た＋だろう\n\n全部片づけ**たら** 祝賀会だ"
+		},
+		{
+			"id": "ba",
+			"type": "text",
+			"x": -760,
+			"y": 180,
+			"width": 360,
+			"height": 220,
+			"color": "5",
+			"text": "### ば\n**条件满足就会…（规律）**\n- 前项是动作时，后项不能命令\n- 前项是状态（ある、可能形）可以\n\n道を選べ**ば** ショートカットできる"
+		},
+		{
+			"id": "nara",
+			"type": "text",
+			"x": 400,
+			"y": -420,
+			"width": 360,
+			"height": 220,
+			"color": "3",
+			"text": "### なら\n**接住一个前提或话题**\n- 前项可以发生在后项之后\n- 日本へ行く**なら** JRパスを\n\n10個言う**なら** 2000個言う"
+		},
+		{
+			"id": "to",
+			"type": "text",
+			"x": 400,
+			"y": 180,
+			"width": 360,
+			"height": 220,
+			"color": "1",
+			"text": "### と\n**一…就…（必然、发现）**\n- 后项不能是意志、命令、请求\n- 春になる**と** 桜が咲く\n- ドアを開ける**と** 猫がいた"
+		},
+		{
+			"id": "toshitara",
+			"type": "text",
+			"x": -180,
+			"y": 320,
+			"width": 360,
+			"height": 180,
+			"color": "2",
+			"text": "### としたら\n**假如真是…**\n- 前提不确定，多接推测、担心\n\n仕掛けが施されている**としたら**…"
+		},
+		{
+			"id": "note",
+			"type": "file",
+			"x": -200,
+			"y": -420,
+			"width": 400,
+			"height": 280,
+			"file": "日语学习/语法/条件表现.md"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "c",
+			"fromSide": "left",
+			"toNode": "tara",
+			"toSide": "right"
+		},
+		{
+			"id": "e1",
+			"fromNode": "c",
+			"fromSide": "left",
+			"toNode": "ba",
+			"toSide": "right"
+		},
+		{
+			"id": "e2",
+			"fromNode": "c",
+			"fromSide": "right",
+			"toNode": "nara",
+			"toSide": "left"
+		},
+		{
+			"id": "e3",
+			"fromNode": "c",
+			"fromSide": "right",
+			"toNode": "to",
+			"toSide": "left"
+		},
+		{
+			"id": "e4",
+			"fromNode": "c",
+			"fromSide": "bottom",
+			"toNode": "toshitara",
+			"toSide": "top"
+		},
+		{
+			"id": "e5",
+			"fromNode": "c",
+			"fromSide": "top",
+			"toNode": "note",
+			"toSide": "bottom"
+		}
+	]
+}
