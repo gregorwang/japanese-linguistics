@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "3db6ed7067c7f303",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "ffad00b67a1f932e",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "日语学习/首页.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "首页"
             }
           }
         ]
@@ -181,10 +185,11 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "ffad00b67a1f932e",
+  "active": "7ac374356869a7fc",
   "lastOpenFiles": [
-    "日语学习/语言学专题/语言学专题索引.md",
+    "日语学习/首页.md",
     "日语学习/语言学专题/汉字语素与造词.md",
+    "日语学习/语言学专题/语言学专题索引.md",
     "日语学习/语言学专题",
     "日语学习/知识索引.md",
     "日语学习/知识卡片/重箱読みと湯桶読み.md",
@@ -211,7 +216,6 @@
     "日语学习/新闻精读/日経-20261210-日銀利上げ.md",
     "日语学习/N3语法进度.md",
     "日语学习/语法/授受动词.md",
-    "日语学习/首页.md",
     "日语学习/语法/条件表现.canvas",
     "日语学习/语法",
     "日语学习/新闻精读",
