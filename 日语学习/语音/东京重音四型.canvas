@@ -1,0 +1,177 @@
+{
+ "nodes": [
+  {
+   "id": "root",
+   "type": "text",
+   "x": -200,
+   "y": -520,
+   "width": 400,
+   "height": 140,
+   "text": "# 东京重音\n只问一件事：**在哪里往下掉（＼）**\n两条铁律：一二拍高低不同；降了不再升",
+   "color": "6"
+  },
+  {
+   "id": "q",
+   "type": "text",
+   "x": -200,
+   "y": -300,
+   "width": 400,
+   "height": 100,
+   "text": "这个词有没有下降点＼？"
+  },
+  {
+   "id": "hei",
+   "type": "text",
+   "x": -700,
+   "y": -100,
+   "width": 400,
+   "height": 200,
+   "text": "## 平板型 ⓪\nはし（端）、はな（鼻）、ともだち\n单独：LH…H\n＋が：**が 也高**",
+   "color": "4"
+  },
+  {
+   "id": "ki",
+   "type": "text",
+   "x": 250,
+   "y": -100,
+   "width": 400,
+   "height": 100,
+   "text": "## 起伏型\n＼在哪一拍后？"
+  },
+  {
+   "id": "atama",
+   "type": "text",
+   "x": -200,
+   "y": 120,
+   "width": 300,
+   "height": 180,
+   "text": "## 头高型 ①\nは＼し（箸）、ね＼こ、あ＼め\nHL…L",
+   "color": "1"
+  },
+  {
+   "id": "naka",
+   "type": "text",
+   "x": 150,
+   "y": 120,
+   "width": 300,
+   "height": 180,
+   "text": "## 中高型\nせんせ＼い ③、にほ＼ん ②\nLH…HL…",
+   "color": "2"
+  },
+  {
+   "id": "o",
+   "type": "text",
+   "x": 500,
+   "y": 120,
+   "width": 320,
+   "height": 200,
+   "text": "## 尾高型（数字＝拍数）\nはし＼（橋）、はな＼（花）②\n单独：LH，**和平板一样**\n＋が：**が 掉下来**",
+   "color": "3"
+  },
+  {
+   "id": "test",
+   "type": "text",
+   "x": -400,
+   "y": 420,
+   "width": 700,
+   "height": 220,
+   "text": "## 平板和尾高怎么分？\n单独说听不出来，加助词：\n- 鼻が はなが LH（H）\n- 花が はな＼が LH（L）\n接「の」时尾高也不掉：花の色 はなのいろ",
+   "color": "5"
+  },
+  {
+   "id": "verb",
+   "type": "text",
+   "x": 500,
+   "y": 420,
+   "width": 420,
+   "height": 300,
+   "text": "## 动词、形容词有规律\n- 只分起伏／平板\n- 辞书形：倒数第二拍后掉 たべ＼る\n- た・て形：倒数第三拍后 た＼べた\n- ない：ない前一拍 たべ＼ない\n- ます：一律 ま＼す\n- 形容词变形：往前挪一拍 た＼かかった（因人而异）"
+  },
+  {
+   "id": "doc",
+   "type": "text",
+   "x": -200,
+   "y": 720,
+   "width": 400,
+   "height": 80,
+   "text": "[[口音问题与东京重音]]"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "root",
+   "toNode": "q",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e1",
+   "fromNode": "q",
+   "toNode": "hei",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "没有"
+  },
+  {
+   "id": "e2",
+   "fromNode": "q",
+   "toNode": "ki",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "有"
+  },
+  {
+   "id": "e3",
+   "fromNode": "ki",
+   "toNode": "atama",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "第1拍"
+  },
+  {
+   "id": "e4",
+   "fromNode": "ki",
+   "toNode": "naka",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "中间"
+  },
+  {
+   "id": "e5",
+   "fromNode": "ki",
+   "toNode": "o",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "最后一拍"
+  },
+  {
+   "id": "e6",
+   "fromNode": "hei",
+   "toNode": "test",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e7",
+   "fromNode": "o",
+   "toNode": "test",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e8",
+   "fromNode": "ki",
+   "toNode": "verb",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e9",
+   "fromNode": "test",
+   "toNode": "doc",
+   "fromSide": "bottom",
+   "toSide": "top"
+  }
+ ]
+}
