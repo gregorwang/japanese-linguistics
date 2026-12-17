@@ -1,0 +1,844 @@
+{
+ "schema": "jlpt-kaodian-v1",
+ "exam": "N4-2024-07",
+ "level": "N4",
+ "date": "2024-07",
+ "source": "https://jlpt.toolyoyo.com/exam/N4-2024-07",
+ "answers_by": "Claude（网站不公开答案；不是官方答案）",
+ "not_included": "不含题干、文章和听力原文，只有考点、选项、中文概要和答案",
+ "duplicate_of": null,
+ "paper_note": "网站页面不完整：语法、听解整段缺失，词汇、读解也缺几题",
+ "passages": {},
+ "items": [
+  {
+   "id": "N4-2024-07-V-01",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 1,
+   "passage_id": null,
+   "target": "待って",
+   "gist": null,
+   "options": [
+    "さわって",
+    "のこって",
+    "たって",
+    "まって"
+   ],
+   "answer": 4,
+   "answer_text": "まって",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "动词"
+   ],
+   "explanation": "待つ=まつ（等）。",
+   "audio_only": false,
+   "note": "页面未保留下划线，目标汉字词由选项推断"
+  },
+  {
+   "id": "N4-2024-07-V-02",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 2,
+   "passage_id": null,
+   "target": "薬",
+   "gist": null,
+   "options": [
+    "しお",
+    "いと",
+    "くすり",
+    "ふくろ"
+   ],
+   "answer": 3,
+   "answer_text": "くすり",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "名词"
+   ],
+   "explanation": "薬=くすり。",
+   "audio_only": false,
+   "note": "页面未保留下划线，目标汉字词由选项推断"
+  },
+  {
+   "id": "N4-2024-07-V-03",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 3,
+   "passage_id": null,
+   "target": "早い",
+   "gist": null,
+   "options": [
+    "ながい",
+    "おそい",
+    "はやい",
+    "みじかい"
+   ],
+   "answer": 3,
+   "answer_text": "はやい",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "形容词"
+   ],
+   "explanation": "早い=はやい；遅い=おそい是反义。",
+   "audio_only": false,
+   "note": "页面未保留下划线，目标汉字词由选项推断"
+  },
+  {
+   "id": "N4-2024-07-V-04",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 4,
+   "passage_id": null,
+   "target": "海",
+   "gist": null,
+   "options": [
+    "そら",
+    "うみ",
+    "ほし",
+    "とり"
+   ],
+   "answer": 2,
+   "answer_text": "うみ",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "名词"
+   ],
+   "explanation": "海=うみ。",
+   "audio_only": false,
+   "note": "页面未保留下划线，目标汉字词由选项推断"
+  },
+  {
+   "id": "N4-2024-07-V-05",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 5,
+   "passage_id": null,
+   "target": "一度",
+   "gist": null,
+   "options": [
+    "いっか",
+    "いっかい",
+    "いちどう",
+    "いちど"
+   ],
+   "answer": 4,
+   "answer_text": "いちど",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "音读",
+    "促音"
+   ],
+   "explanation": "一度=いちど；いっかい是一回。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-06",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 6,
+   "passage_id": null,
+   "target": "教えて",
+   "gist": null,
+   "options": [
+    "かぞえて",
+    "おしえて",
+    "かんがえて",
+    "こたえて"
+   ],
+   "answer": 2,
+   "answer_text": "おしえて",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "动词"
+   ],
+   "explanation": "教える=おしえる。",
+   "audio_only": false,
+   "note": "页面未保留下划线，目标汉字词由选项推断"
+  },
+  {
+   "id": "N4-2024-07-V-07",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 7,
+   "passage_id": null,
+   "target": "予報",
+   "gist": null,
+   "options": [
+    "よほう",
+    "ようほう",
+    "ようぼう",
+    "よぼう"
+   ],
+   "answer": 1,
+   "answer_text": "よほう",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "音读",
+    "长音"
+   ],
+   "explanation": "天気予報=よほう，予是短音よ。",
+   "audio_only": false,
+   "note": "页面未保留下划线，目标汉字词由选项推断"
+  },
+  {
+   "id": "N4-2024-07-V-08",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 8,
+   "passage_id": null,
+   "target": "暑い",
+   "gist": null,
+   "options": [
+    "寒い",
+    "暑い",
+    "明い",
+    "暗い"
+   ],
+   "answer": 2,
+   "answer_text": "暑い",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "同音字",
+    "暑い/熱い"
+   ],
+   "explanation": "天气热=暑い。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-09",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 9,
+   "passage_id": null,
+   "target": "動かなく",
+   "gist": null,
+   "options": [
+    "動かなく",
+    "働かなく",
+    "助かなく",
+    "勤かなく"
+   ],
+   "answer": 1,
+   "answer_text": "動かなく",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "形近字",
+    "動/働"
+   ],
+   "explanation": "うごく=動く；働く读はたらく。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-11",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 11,
+   "passage_id": null,
+   "target": "音",
+   "gist": null,
+   "options": [
+    "音",
+    "色",
+    "声",
+    "味"
+   ],
+   "answer": 1,
+   "answer_text": "音",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "汉字书写",
+    "名词"
+   ],
+   "explanation": "おと=音；声是こえ。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-12",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 12,
+   "passage_id": null,
+   "target": "交通",
+   "gist": null,
+   "options": [
+    "交道",
+    "公通",
+    "交通",
+    "公道"
+   ],
+   "answer": 3,
+   "answer_text": "交通",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "形近字",
+    "交/公"
+   ],
+   "explanation": "こうつう=交通。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-13",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 13,
+   "passage_id": null,
+   "target": "さがした",
+   "gist": "钥匙丢了＿＿了，但哪儿都没有",
+   "options": [
+    "しらべた",
+    "さがした",
+    "みつけた",
+    "あつめた"
+   ],
+   "answer": 2,
+   "answer_text": "さがした",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "动词",
+    "探す"
+   ],
+   "explanation": "找东西=探す；見つけた表示找到了，与'哪儿都没有'矛盾。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-14",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 14,
+   "passage_id": null,
+   "target": "きびしい",
+   "gist": "父亲很＿＿，我不学习就生气",
+   "options": [
+    "にがい",
+    "きびしい",
+    "はずかしい",
+    "めずらしい"
+   ],
+   "answer": 2,
+   "answer_text": "きびしい",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "い形容词"
+   ],
+   "explanation": "厳しい=严厉。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-15",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 15,
+   "passage_id": null,
+   "target": "ひつよう",
+   "gist": "出国时＿＿护照",
+   "options": [
+    "ひつよう",
+    "あんぜん",
+    "じゅうぶん",
+    "ていねい"
+   ],
+   "answer": 1,
+   "answer_text": "ひつよう",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "な形容词",
+    "必要"
+   ],
+   "explanation": "必要=需要。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-16",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 16,
+   "passage_id": null,
+   "target": "にんき",
+   "gist": "这部漫画在我国年轻人中也很有＿＿",
+   "options": [
+    "きぶん",
+    "しゅみ",
+    "きょうみ",
+    "にんき"
+   ],
+   "answer": 4,
+   "answer_text": "にんき",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "名词",
+    "人気"
+   ],
+   "explanation": "〜に人気がある=受…欢迎。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-17",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 17,
+   "passage_id": null,
+   "target": "おって",
+   "gist": "信封小，请把资料纸＿＿成两半再放进去",
+   "options": [
+    "わって",
+    "かえて",
+    "おって",
+    "こわして"
+   ],
+   "answer": 3,
+   "answer_text": "おって",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "动词",
+    "折る"
+   ],
+   "explanation": "折る=折纸；割る是打碎/分开。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-18",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 18,
+   "passage_id": null,
+   "target": "しゅるい",
+   "gist": "这家餐厅菜的＿＿多，能吃到各种",
+   "options": [
+    "ぎじゅつ",
+    "かんけい",
+    "しゅるい",
+    "けいけん"
+   ],
+   "answer": 3,
+   "answer_text": "しゅるい",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "名词",
+    "種類"
+   ],
+   "explanation": "種類=种类。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-19",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 19,
+   "passage_id": null,
+   "target": "たりなくて",
+   "gist": "想踢足球，但还差一个人，踢不成",
+   "options": [
+    "くらべなくて",
+    "すぎなくて",
+    "つづかなくて",
+    "たりなくて"
+   ],
+   "answer": 4,
+   "answer_text": "たりなくて",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "动词",
+    "足りる"
+   ],
+   "explanation": "一人足りない=差一个人。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-20",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 20,
+   "passage_id": null,
+   "target": "ちゅうい",
+   "gist": "在图书馆＿＿了吵闹的孩子们",
+   "options": [
+    "ちゅうい",
+    "こうじ",
+    "じゅんび",
+    "そうだん"
+   ],
+   "answer": 1,
+   "answer_text": "ちゅうい",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "する名词",
+    "注意"
+   ],
+   "explanation": "〜を注意する=提醒、批评。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-21",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 21,
+   "passage_id": null,
+   "target": "ぬすまれた",
+   "gist": "问东西什么时候被偷的",
+   "options": [
+    "いつわたされた",
+    "いつおされた",
+    "いつよばれた",
+    "いつとられた"
+   ],
+   "answer": 4,
+   "answer_text": "いつとられた",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "被动"
+   ],
+   "explanation": "盗まれる≈とられる（被拿走）。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-22",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 22,
+   "passage_id": null,
+   "target": "じょせい",
+   "gist": "那里一个女性都没有",
+   "options": [
+    "男の人",
+    "女の人",
+    "おとな",
+    "子ども"
+   ],
+   "answer": 2,
+   "answer_text": "女の人",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "女性"
+   ],
+   "explanation": "女性=女の人。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-23",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 23,
+   "passage_id": null,
+   "target": "おしゃべり",
+   "gist": "请别再聊天了",
+   "options": [
+    "話をする",
+    "しゃしんをとる",
+    "ものを食べる",
+    "たばこをすう"
+   ],
+   "answer": 1,
+   "answer_text": "話をする",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "おしゃべり"
+   ],
+   "explanation": "おしゃべり=闲聊。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-24",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 24,
+   "passage_id": null,
+   "target": "せいさん",
+   "gist": "这里生产各种东西",
+   "options": [
+    "かしている",
+    "うっている",
+    "つくっている",
+    "つかっている"
+   ],
+   "answer": 3,
+   "answer_text": "つくっている",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "生産"
+   ],
+   "explanation": "生産する=つくる。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-25",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "用法",
+   "number": 25,
+   "passage_id": null,
+   "target": "じんこう",
+   "gist": null,
+   "options": [
+    "周日的动物园人口多",
+    "公司大人口多",
+    "这个城市公寓多、人口多",
+    "我家人口多很热闹"
+   ],
+   "answer": 3,
+   "answer_text": "这个城市公寓多、人口多",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "用法",
+    "人口"
+   ],
+   "explanation": "人口只用于国家、城市等地区。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-V-27",
+   "exam": "N4-2024-07",
+   "section": "文字词汇",
+   "group": "用法",
+   "number": 27,
+   "passage_id": null,
+   "target": "にげる",
+   "gist": null,
+   "options": [
+    "帽子被风吹得'逃走'",
+    "警察来了小偷逃走了",
+    "杯子倒了水'逃走'",
+    "到站时公交'逃走'了"
+   ],
+   "answer": 2,
+   "answer_text": "警察来了小偷逃走了",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "用法",
+    "逃げる"
+   ],
+   "explanation": "逃げる用于人或动物逃跑。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2024-07-R-30",
+   "exam": "N4-2024-07",
+   "section": "读解",
+   "group": "内容理解中文",
+   "number": 30,
+   "passage_id": null,
+   "target": "说话人",
+   "gist": "文中说'今天报纸休刊，所以没有'的是谁",
+   "options": [
+    "「私」",
+    "店员",
+    "老师",
+    "朋友"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "说话人"
+   ],
+   "explanation": null,
+   "audio_only": false,
+   "note": "页面缺少该题文章原文，无法作答"
+  },
+  {
+   "id": "N4-2024-07-R-31",
+   "exam": "N4-2024-07",
+   "section": "读解",
+   "group": "内容理解中文",
+   "number": 31,
+   "passage_id": null,
+   "target": "惊讶原因",
+   "gist": "作者为什么惊讶",
+   "options": [
+    "以为店员说话失礼",
+    "没听懂店员的话",
+    "看到店员被老师批评",
+    "以为店员在和朋友聊天"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "原因"
+   ],
+   "explanation": null,
+   "audio_only": false,
+   "note": "页面缺少该题文章原文，无法作答；选项4页面末尾有多余文字"
+  },
+  {
+   "id": "N4-2024-07-R-32",
+   "exam": "N4-2024-07",
+   "section": "读解",
+   "group": "内容理解短文",
+   "number": 32,
+   "passage_id": null,
+   "target": "原因",
+   "gist": "作者为什么很难常去某地",
+   "options": [
+    "大学学习忙没时间",
+    "日本电车飞机不太方便",
+    "日本电车飞机乘坐方法难",
+    "日本电车飞机票价高"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "原因"
+   ],
+   "explanation": null,
+   "audio_only": false,
+   "note": "页面缺少该题文章原文，无法作答"
+  },
+  {
+   "id": "N4-2024-07-R-33",
+   "exam": "N4-2024-07",
+   "section": "读解",
+   "group": "内容理解中文",
+   "number": 33,
+   "passage_id": null,
+   "target": "旅行方式",
+   "gist": "作者平时的'巴士旅行'是什么样的",
+   "options": [
+    "享受和乘客聊天",
+    "坐上车，想下就下，下车散步",
+    "享受坐车时间和终点站附近散步",
+    "查好目的地坐车去再散步"
+   ],
+   "answer": 2,
+   "answer_text": "坐上车，想下就下，下车散步",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "细节"
+   ],
+   "explanation": "按34题选项2'不定目的地'推测，与选项2一致。",
+   "audio_only": false,
+   "note": "页面缺少该题文章原文，据两题选项互相推测"
+  },
+  {
+   "id": "N4-2024-07-R-34",
+   "exam": "N4-2024-07",
+   "section": "读解",
+   "group": "内容理解中文",
+   "number": 34,
+   "passage_id": null,
+   "target": "为难原因",
+   "gist": "司机问话时作者为什么为难",
+   "options": [
+    "睡着坐到终点站",
+    "旅行不定目的地，答不上来",
+    "听不懂司机的问题",
+    "想不起目的地名字"
+   ],
+   "answer": 2,
+   "answer_text": "旅行不定目的地，答不上来",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "原因"
+   ],
+   "explanation": "推测司机问去哪，作者没定目的地答不上。",
+   "audio_only": false,
+   "note": "页面缺少该题文章原文，据两题选项互相推测"
+  },
+  {
+   "id": "N4-2024-07-R-36",
+   "exam": "N4-2024-07",
+   "section": "读解",
+   "group": "信息检索",
+   "number": 36,
+   "passage_id": null,
+   "target": "赠送内容",
+   "gist": "休息日参加披萨教室能得到什么附赠",
+   "options": [
+    "饮料和沙拉",
+    "饮料、沙拉和冰淇淋",
+    "冰淇淋（选项与4500日元票文字混在一起）",
+    "（缺失）"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "信息检索"
+   ],
+   "explanation": null,
+   "audio_only": false,
+   "note": "通知原文乱码，选项4缺失，无法作答"
+  }
+ ]
+}

@@ -1,0 +1,2642 @@
+{
+ "schema": "jlpt-kaodian-v1",
+ "exam": "N4-2012-00",
+ "level": "N4",
+ "date": "2012-00",
+ "source": "https://jlpt.toolyoyo.com/exam/N4-2012-00",
+ "answers_by": "Claude（网站不公开答案；不是官方答案）",
+ "not_included": "不含题干、文章和听力原文，只有考点、选项、中文概要和答案",
+ "duplicate_of": "N4-2017-07",
+ "paper_note": "和 2017-07 是同一套题（网站两个地址内容相同），统计时不重复计",
+ "passages": {
+  "G21": "作文：一个月前家里开始养小狗波奇，养在室内；它很可爱但爱咬东西，上周还把爸爸的手机弄坏了；不过有了它以后作者不再寂寞，情绪低落时它会过来陪着，是重要的家庭成员。",
+  "R26": "石川给阿莉的便条：归还借的书，并留下阿莉想借的书；今天只带了两本，剩下三本下周带来。",
+  "R27": "公园告示：开放时间早6点到晚9点；自行车和摩托车停在入口，不能骑进园；园内禁止球类运动和吸烟。",
+  "R28": "山田老师29日给汤姆的邮件：因为要开会，想把明天（30日）的约定改到31日下午3点，可以的话请回复。",
+  "R29": "介绍图书馆员石田的工作：为读者推荐、解答关于书的问题，决定书的摆放，为馆报写好书介绍，给小孩读绘本。",
+  "R30": "一家人在山中湖边一家小而旧、但内部很干净的旅馆住了一周：从车站坐巴士两个多小时，再走将近30分钟；没有电视、游戏、冰箱、空调，但散步、在湖里游泳、捉虫、午睡很开心，觉得偶尔过这样的生活不错。",
+  "R34": "一日体育学校海报：在青空运动场，慢跑免费、游泳300日元、足球篮球各100日元，骑车免费但借自行车另付200日元；足球篮球上午有讲规则的课（10点前到体育馆），下午比赛（13点前到接待处报名）。"
+ },
+ "items": [
+  {
+   "id": "N4-2012-00-V-01",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 1,
+   "passage_id": null,
+   "target": "石",
+   "gist": null,
+   "options": [
+    "いし",
+    "すな",
+    "くさ",
+    "えだ"
+   ],
+   "answer": 1,
+   "answer_text": "いし",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "自然"
+   ],
+   "explanation": "石＝いし；砂、草、枝是干扰。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-02",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 2,
+   "passage_id": null,
+   "target": "経験",
+   "gist": null,
+   "options": [
+    "けいけん",
+    "けいげん",
+    "けけん",
+    "けげん"
+   ],
+   "answer": 1,
+   "answer_text": "けいけん",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "音读",
+    "清浊"
+   ],
+   "explanation": "経験＝けいけん，験不浊。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-03",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 3,
+   "passage_id": null,
+   "target": "店員",
+   "gist": null,
+   "options": [
+    "てにん",
+    "てんにん",
+    "ていん",
+    "てんいん"
+   ],
+   "answer": 4,
+   "answer_text": "てんいん",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "音读",
+    "員"
+   ],
+   "explanation": "店員＝てんいん，員读いん不读にん。",
+   "audio_only": false,
+   "note": "两次抓取选项不同：一次为てにん/てんにん/でいん/でんいん（无正确项），一次为本列表；采用含正确项的版本"
+  },
+  {
+   "id": "N4-2012-00-V-04",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 4,
+   "passage_id": null,
+   "target": "食堂",
+   "gist": null,
+   "options": [
+    "しゅくど",
+    "しょくどう",
+    "しょくど",
+    "しゅくとう"
+   ],
+   "answer": 2,
+   "answer_text": "しょくどう",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "音读",
+    "长音"
+   ],
+   "explanation": "食堂＝しょくどう，堂是长音。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-05",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 5,
+   "passage_id": null,
+   "target": "港",
+   "gist": null,
+   "options": [
+    "うみ",
+    "みなと",
+    "みずうみ",
+    "いけ"
+   ],
+   "answer": 2,
+   "answer_text": "みなと",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "自然"
+   ],
+   "explanation": "港＝みなと；海、湖、池是干扰。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-06",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 6,
+   "passage_id": null,
+   "target": "小説",
+   "gist": null,
+   "options": [
+    "しょせつ",
+    "しょぜつ",
+    "しょうせつ",
+    "しょうぜつ"
+   ],
+   "answer": 3,
+   "answer_text": "しょうせつ",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "音读",
+    "长音"
+   ],
+   "explanation": "小説＝しょうせつ，小是长音，説不浊。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-07",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 7,
+   "passage_id": null,
+   "target": "日記",
+   "gist": null,
+   "options": [
+    "にっき",
+    "にちき",
+    "にっきい",
+    "にちきい"
+   ],
+   "answer": 1,
+   "answer_text": "にっき",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "音读",
+    "促音"
+   ],
+   "explanation": "日記＝にっき，日变促音。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-08",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 8,
+   "passage_id": null,
+   "target": "夕方",
+   "gist": null,
+   "options": [
+    "ゆうほう",
+    "ゆうがた",
+    "ゆほう",
+    "ゆがた"
+   ],
+   "answer": 2,
+   "answer_text": "ゆうがた",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "时间"
+   ],
+   "explanation": "夕方＝ゆうがた（训读）。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-09",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字读音",
+   "number": 9,
+   "passage_id": null,
+   "target": "秋",
+   "gist": null,
+   "options": [
+    "ふゆ",
+    "なつ",
+    "はる",
+    "あき"
+   ],
+   "answer": 4,
+   "answer_text": "あき",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "训读",
+    "季节"
+   ],
+   "explanation": "秋＝あき。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-10",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 10,
+   "passage_id": null,
+   "target": "あおい",
+   "gist": null,
+   "options": [
+    "青い",
+    "黒い",
+    "赤い",
+    "白い"
+   ],
+   "answer": 1,
+   "answer_text": "青い",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "颜色"
+   ],
+   "explanation": "あおい＝青い。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-11",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 11,
+   "passage_id": null,
+   "target": "ばしょ",
+   "gist": null,
+   "options": [
+    "揚斤戸",
+    "場斤戸",
+    "揚所",
+    "場所"
+   ],
+   "answer": 4,
+   "answer_text": "場所",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "形近字"
+   ],
+   "explanation": "ばしょ＝場所；揚、斤戸是形近干扰。",
+   "audio_only": false,
+   "note": "两次抓取选项不同：一次为揚所/場所/揚所/場所（重复），一次为本列表；采用不重复的版本"
+  },
+  {
+   "id": "N4-2012-00-V-12",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 12,
+   "passage_id": null,
+   "target": "あるいて",
+   "gist": null,
+   "options": [
+    "走て",
+    "走いて",
+    "歩て",
+    "歩いて"
+   ],
+   "answer": 4,
+   "answer_text": "歩いて",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "送假名"
+   ],
+   "explanation": "あるく＝歩く，て形歩いて。",
+   "audio_only": false,
+   "note": "同一页面的另一次抓取（N4-2017-07文件）选项文字不同，以原卷为准"
+  },
+  {
+   "id": "N4-2012-00-V-13",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 13,
+   "passage_id": null,
+   "target": "べんり",
+   "gist": null,
+   "options": [
+    "便宜",
+    "便理",
+    "便立",
+    "便利"
+   ],
+   "answer": 4,
+   "answer_text": "便利",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "同音字"
+   ],
+   "explanation": "べんり＝便利。",
+   "audio_only": false,
+   "note": "同一页面的另一次抓取（N4-2017-07文件）选项文字不同，以原卷为准"
+  },
+  {
+   "id": "N4-2012-00-V-14",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 14,
+   "passage_id": null,
+   "target": "ねむかった",
+   "gist": null,
+   "options": [
+    "睡むかった",
+    "睡かった",
+    "眠むかった",
+    "眠かった"
+   ],
+   "answer": 4,
+   "answer_text": "眠かった",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "送假名"
+   ],
+   "explanation": "ねむい＝眠い，送假名只有い。",
+   "audio_only": false,
+   "note": "同一页面的另一次抓取（N4-2017-07文件）选项文字不同，以原卷为准"
+  },
+  {
+   "id": "N4-2012-00-V-15",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "汉字书写",
+   "number": 15,
+   "passage_id": null,
+   "target": "ゆき",
+   "gist": null,
+   "options": [
+    "雪",
+    "電",
+    "雷",
+    "雲"
+   ],
+   "answer": 1,
+   "answer_text": "雪",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "形近字",
+    "雨字头"
+   ],
+   "explanation": "ゆき＝雪；電、雷、雲同为雨字头。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-16",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 16,
+   "passage_id": null,
+   "target": "かわいて",
+   "gist": "今早洗的衣服还没＿＿",
+   "options": [
+    "ひえて",
+    "なおって",
+    "ぬれて",
+    "かわいて"
+   ],
+   "answer": 4,
+   "answer_text": "かわいて",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "动词",
+    "乾く"
+   ],
+   "explanation": "洗濯物が乾く＝衣服干。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-17",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 17,
+   "passage_id": null,
+   "target": "ねっしんに",
+   "gist": "史密斯总是＿＿学习",
+   "options": [
+    "だいじに",
+    "たいせつに",
+    "ねっしんに",
+    "まっすぐに"
+   ],
+   "answer": 3,
+   "answer_text": "ねっしんに",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "な形容词",
+    "副词化"
+   ],
+   "explanation": "熱心に勉強する＝认真学习。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-18",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 18,
+   "passage_id": null,
+   "target": "きょうみ",
+   "gist": "我对日本漫画有＿＿",
+   "options": [
+    "きぶん",
+    "きょうみ",
+    "こころ",
+    "しゅみ"
+   ],
+   "answer": 2,
+   "answer_text": "きょうみ",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "汉语词",
+    "興味"
+   ],
+   "explanation": "～に興味がある＝对……感兴趣；趣味不接に。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-19",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 19,
+   "passage_id": null,
+   "target": "ルール",
+   "gist": "我不太懂网球的＿＿",
+   "options": [
+    "アイディア",
+    "ルール",
+    "あんない",
+    "せつめい"
+   ],
+   "answer": 2,
+   "answer_text": "ルール",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "外来语"
+   ],
+   "explanation": "网球的规则＝ルール。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-20",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 20,
+   "passage_id": null,
+   "target": "ようい",
+   "gist": "旅行的行李已经＿＿好了吗",
+   "options": [
+    "やくそく",
+    "りよう",
+    "せわ",
+    "ようい"
+   ],
+   "answer": 4,
+   "answer_text": "ようい",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "汉语词",
+    "用意"
+   ],
+   "explanation": "用意ができる＝准备好了。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-21",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 21,
+   "passage_id": null,
+   "target": "そうだん",
+   "gist": "我和哥哥＿＿后选了给妈妈的礼物",
+   "options": [
+    "さんせい",
+    "あいさつ",
+    "そうだん",
+    "へんじ"
+   ],
+   "answer": 3,
+   "answer_text": "そうだん",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "汉语词",
+    "相談"
+   ],
+   "explanation": "相談する＝商量。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-22",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 22,
+   "passage_id": null,
+   "target": "はこんで",
+   "gist": "请把这件行李＿＿到那边",
+   "options": [
+    "はこんで",
+    "つたえて",
+    "ひろって",
+    "むかえて"
+   ],
+   "answer": 1,
+   "answer_text": "はこんで",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "动词",
+    "運ぶ"
+   ],
+   "explanation": "荷物を運ぶ＝搬行李。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-23",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 23,
+   "passage_id": null,
+   "target": "きけん",
+   "gist": "这台机器用错了会很＿＿",
+   "options": [
+    "けっこう",
+    "きけん",
+    "じゆう",
+    "あんぜん"
+   ],
+   "answer": 2,
+   "answer_text": "きけん",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "汉语词",
+    "危険"
+   ],
+   "explanation": "用错会危险（危険）。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-24",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "文脉规定",
+   "number": 24,
+   "passage_id": null,
+   "target": "とめないで",
+   "gist": "请不要把车＿＿在入口前",
+   "options": [
+    "やめないで",
+    "しめないで",
+    "とめないで",
+    "きめないで"
+   ],
+   "answer": 3,
+   "answer_text": "とめないで",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "动词",
+    "止める"
+   ],
+   "explanation": "車を止める＝停车。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-25",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 25,
+   "passage_id": null,
+   "target": "しゅっぱつしました",
+   "gist": "巴士＿＿了",
+   "options": [
+    "とまりました",
+    "つきました",
+    "でました",
+    "まがりました"
+   ],
+   "answer": 3,
+   "answer_text": "でました",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "出発"
+   ],
+   "explanation": "出発する＝出る（开出）。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-26",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 26,
+   "passage_id": null,
+   "target": "ていねいに",
+   "gist": null,
+   "options": [
+    "おおきく",
+    "きれいに",
+    "ふとく",
+    "かんたんに"
+   ],
+   "answer": 2,
+   "answer_text": "きれいに",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "丁寧"
+   ],
+   "explanation": "（写字）丁寧に＝きれいに，工整。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-27",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 27,
+   "passage_id": null,
+   "target": "うまい",
+   "gist": "画画很＿＿",
+   "options": [
+    "じょうずです",
+    "きらいです",
+    "へたです",
+    "すきです"
+   ],
+   "answer": 1,
+   "answer_text": "じょうずです",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "うまい"
+   ],
+   "explanation": "うまい（技术）＝上手。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-28",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 28,
+   "passage_id": null,
+   "target": "ねぼうしました",
+   "gist": null,
+   "options": [
+    "ねるのが おそく",
+    "はやく ねて",
+    "おきるのが おそく",
+    "はやく おきて"
+   ],
+   "answer": 3,
+   "answer_text": "おきるのが おそく",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "寝坊"
+   ],
+   "explanation": "寝坊＝起得晚。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-29",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "近义替换",
+   "number": 29,
+   "passage_id": null,
+   "target": "ほめられました",
+   "gist": "被老师＿＿",
+   "options": [
+    "気をつけて",
+    "とても よかった",
+    "休みましょう",
+    "たいへん"
+   ],
+   "answer": 2,
+   "answer_text": "とても よかった",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "近义",
+    "褒める"
+   ],
+   "explanation": "被表扬＝老师说'做得很好'。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-30",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "用法",
+   "number": 30,
+   "passage_id": null,
+   "target": "るす",
+   "gist": null,
+   "options": [
+    "工作忙变得'不在'",
+    "百货店今天'不在'",
+    "这班飞机'不在'空座",
+    "去朋友家，家里没人"
+   ],
+   "answer": 4,
+   "answer_text": "去朋友家，家里没人",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "用法",
+    "留守"
+   ],
+   "explanation": "留守＝家里没人；店休息用休み。",
+   "audio_only": false,
+   "note": "页面选项4中的词显示为'るず'，疑似转录错误"
+  },
+  {
+   "id": "N4-2012-00-V-31",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "用法",
+   "number": 31,
+   "passage_id": null,
+   "target": "しんせつ",
+   "gist": null,
+   "options": [
+    "这道菜对身体'亲切'",
+    "便利店什么都卖很'亲切'",
+    "这家诊所的医生很亲切",
+    "妈妈对院子里的花很'亲切'"
+   ],
+   "answer": 3,
+   "answer_text": "这家诊所的医生很亲切",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "用法",
+    "親切"
+   ],
+   "explanation": "親切用于人待人；对身体好用体にいい。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-32",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "用法",
+   "number": 32,
+   "passage_id": null,
+   "target": "にがい",
+   "gist": null,
+   "options": [
+    "感冒了声音'苦'",
+    "独自走夜路'苦'",
+    "搬重物胳膊'苦'",
+    "这药很苦"
+   ],
+   "answer": 4,
+   "answer_text": "这药很苦",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "用法",
+    "苦い"
+   ],
+   "explanation": "苦い指味道苦。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-33",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "用法",
+   "number": 33,
+   "passage_id": null,
+   "target": "わる",
+   "gist": null,
+   "options": [
+    "盘子掉了摔碎",
+    "撕报纸装进袋子",
+    "把衣服'打碎'被骂",
+    "把果酱'打碎'分到三个瓶"
+   ],
+   "answer": 1,
+   "answer_text": "盘子掉了摔碎",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "用法",
+    "割る"
+   ],
+   "explanation": "割る用于打碎盘子、玻璃等；撕纸布用破る，分开用分ける。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-V-34",
+   "exam": "N4-2012-00",
+   "section": "文字词汇",
+   "group": "用法",
+   "number": 34,
+   "passage_id": null,
+   "target": "ちこく",
+   "gist": null,
+   "options": [
+    "那个钟'迟到'了一点",
+    "上课迟到了，对不起",
+    "没赶上10点的电车'迟到'",
+    "联系'迟到'了，对不起"
+   ],
+   "answer": 2,
+   "answer_text": "上课迟到了，对不起",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "用法",
+    "遅刻"
+   ],
+   "explanation": "遅刻＝上班上课迟到；钟慢、联系晚用遅れる。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-01",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 1,
+   "passage_id": null,
+   "target": "も",
+   "gist": "爸爸会说汉语，英语＿＿会说",
+   "options": [
+    "を",
+    "で",
+    "も",
+    "が"
+   ],
+   "answer": 3,
+   "answer_text": "も",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "助词",
+    "も"
+   ],
+   "explanation": "'也'用も。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-02",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 2,
+   "passage_id": null,
+   "target": "で",
+   "gist": "这面包是我用米＿＿做的",
+   "options": [
+    "に",
+    "の",
+    "や",
+    "で"
+   ],
+   "answer": 4,
+   "answer_text": "で",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "助词",
+    "で（材料）"
+   ],
+   "explanation": "材料（看得出原形）用で。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-03",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 3,
+   "passage_id": null,
+   "target": "に",
+   "gist": "据说男孩长得像母亲",
+   "options": [
+    "に",
+    "へ",
+    "も",
+    "を"
+   ],
+   "answer": 1,
+   "answer_text": "に",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "助词",
+    "に似る"
+   ],
+   "explanation": "～に似る：像谁用に。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-04",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 4,
+   "passage_id": null,
+   "target": "だけ",
+   "gist": "妹妹很爱说话，只有吃饭时才安静",
+   "options": [
+    "しか",
+    "だけ",
+    "は",
+    "の"
+   ],
+   "answer": 2,
+   "answer_text": "だけ",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "助词",
+    "だけ/しか"
+   ],
+   "explanation": "后面是肯定（静かだ），用だけ；しか要接否定。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-05",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 5,
+   "passage_id": null,
+   "target": "からは",
+   "gist": "（问生日收到什么）从田中那里收到了手表",
+   "options": [
+    "からが",
+    "からに",
+    "からで",
+    "からは"
+   ],
+   "answer": 4,
+   "answer_text": "からは",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "助词",
+    "からは"
+   ],
+   "explanation": "から＋は：'至于从田中那里，收到的是手表'，对比提示主题。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-06",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 6,
+   "passage_id": null,
+   "target": "までには",
+   "gist": "会议应该11点半＿＿结束",
+   "options": [
+    "までは",
+    "までには",
+    "までも",
+    "までにも"
+   ],
+   "answer": 2,
+   "answer_text": "までには",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "助词",
+    "までに"
+   ],
+   "explanation": "期限用までに，加は强调'最晚'。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-07",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 7,
+   "passage_id": null,
+   "target": "どういう",
+   "gist": "这个词是＿＿意思",
+   "options": [
+    "どうやって",
+    "どのぐらい",
+    "どういう",
+    "どう"
+   ],
+   "answer": 3,
+   "answer_text": "どういう",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "疑问词",
+    "どういう"
+   ],
+   "explanation": "どういう意味＝什么意思。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-08",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 8,
+   "passage_id": null,
+   "target": "やっと",
+   "gist": "做了一周，报告昨晚＿＿完成了",
+   "options": [
+    "やっと",
+    "ずっと",
+    "もっと",
+    "きっと"
+   ],
+   "answer": 1,
+   "answer_text": "やっと",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "副词",
+    "やっと"
+   ],
+   "explanation": "やっと＝好不容易终于。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-09",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 9,
+   "passage_id": null,
+   "target": "行きたいけれど",
+   "gist": "被邀去兜风：想去，＿＿有打工，抱歉",
+   "options": [
+    "行きたいから",
+    "行きたいけれど",
+    "行きたいし",
+    "行きたくて"
+   ],
+   "answer": 2,
+   "answer_text": "行きたいけれど",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "逆接",
+    "けれど"
+   ],
+   "explanation": "想去但有事：逆接けれど。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-10",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 10,
+   "passage_id": null,
+   "target": "した",
+   "gist": "孩子想玩游戏，妈妈说写完作业＿＿之后再玩",
+   "options": [
+    "していた",
+    "している",
+    "する",
+    "した"
+   ],
+   "answer": 4,
+   "answer_text": "した",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "时间",
+    "たあとで"
+   ],
+   "explanation": "～たあとで，前接た形。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-11",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 11,
+   "passage_id": null,
+   "target": "大き",
+   "gist": "这个西瓜太大放不进冰箱",
+   "options": [
+    "大き",
+    "大きい",
+    "大きく",
+    "大きくて"
+   ],
+   "answer": 1,
+   "answer_text": "大き",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "すぎる",
+    "接续"
+   ],
+   "explanation": "い形容词去い＋すぎる：大きすぎる。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-12",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 12,
+   "passage_id": null,
+   "target": "します",
+   "gist": "收到生日礼物，说会好好珍惜",
+   "options": [
+    "します",
+    "います",
+    "なります",
+    "あります"
+   ],
+   "answer": 1,
+   "answer_text": "します",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "动词",
+    "大切にする"
+   ],
+   "explanation": "大切にする＝珍惜（有意志的动作用する）。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-13",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 13,
+   "passage_id": null,
+   "target": "手伝って くれて",
+   "gist": "谢谢你昨天帮我搬家",
+   "options": [
+    "手伝って",
+    "手伝ったので",
+    "手伝って くれて",
+    "手伝ったから"
+   ],
+   "answer": 3,
+   "answer_text": "手伝って くれて",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "授受",
+    "てくれる"
+   ],
+   "explanation": "感谢别人为自己做事：～てくれて、ありがとう。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-14",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 14,
+   "passage_id": null,
+   "target": "もらいました",
+   "gist": "我忘带铅笔和橡皮，从邻座那里借到了",
+   "options": [
+    "やりました",
+    "あげました",
+    "くれました",
+    "もらいました"
+   ],
+   "answer": 4,
+   "answer_text": "もらいました",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "授受",
+    "てもらう"
+   ],
+   "explanation": "'隣の人に貸して＿＿'：给予者用に标记，从别人那里得到恩惠用てもらう。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-15",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "语法填空",
+   "number": 15,
+   "passage_id": null,
+   "target": "買ったまま",
+   "gist": "书架上有很多漫画买了＿＿还没读",
+   "options": [
+    "買うあいだ",
+    "買ったまま",
+    "買いそうで",
+    "買っている"
+   ],
+   "answer": 2,
+   "answer_text": "買ったまま",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "状态",
+    "たまま"
+   ],
+   "explanation": "た形＋まま＝保持原状没动。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-16",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "句子排序",
+   "number": 16,
+   "passage_id": null,
+   "target": "間に合うかもしれないから",
+   "gist": "现在马上坐出租车也许还来得及，坐出租车去吧",
+   "options": [
+    "タクシーに",
+    "タクシーで",
+    "間に合うかもしれないから",
+    "乗れば"
+   ],
+   "answer": 3,
+   "answer_text": "間に合うかもしれないから",
+   "order": [
+    1,
+    4,
+    3,
+    2
+   ],
+   "certain": false,
+   "tags": [
+    "条件",
+    "ば"
+   ],
+   "explanation": "今すぐ タクシーに 乗れば 間に合うかもしれないから タクシーで 行こう。",
+   "audio_only": false,
+   "note": "页面空格渲染合并，★位置无法确认，按第3格推定"
+  },
+  {
+   "id": "N4-2012-00-G-17",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "句子排序",
+   "number": 17,
+   "passage_id": null,
+   "target": "ところ",
+   "gist": "（婉拒晚饭）我刚刚吃完",
+   "options": [
+    "なん",
+    "ところ",
+    "食べた",
+    "今"
+   ],
+   "answer": 2,
+   "answer_text": "ところ",
+   "order": [
+    4,
+    3,
+    2,
+    1
+   ],
+   "certain": false,
+   "tags": [
+    "形式名词",
+    "たところ"
+   ],
+   "explanation": "ちょうど 今 食べた ところ なん です。",
+   "audio_only": false,
+   "note": "页面空格渲染合并，★位置无法确认，按第3格推定"
+  },
+  {
+   "id": "N4-2012-00-G-18",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "句子排序",
+   "number": 18,
+   "passage_id": null,
+   "target": "で",
+   "gist": "要见重要客人，不能穿那样的鞋",
+   "options": [
+    "くつ",
+    "は",
+    "そんな",
+    "で"
+   ],
+   "answer": 4,
+   "answer_text": "で",
+   "order": [
+    3,
+    1,
+    4,
+    2
+   ],
+   "certain": true,
+   "tags": [
+    "禁止",
+    "ではいけない"
+   ],
+   "explanation": "そんな くつ で は いけませんよ。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-19",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "句子排序",
+   "number": 19,
+   "passage_id": null,
+   "target": "寒そう",
+   "gist": "风大又好像很冷，所以不想出门",
+   "options": [
+    "し",
+    "だから",
+    "寒そう",
+    "強い"
+   ],
+   "answer": 3,
+   "answer_text": "寒そう",
+   "order": [
+    4,
+    1,
+    3,
+    2
+   ],
+   "certain": false,
+   "tags": [
+    "并列",
+    "し"
+   ],
+   "explanation": "風が 強い し 寒そう だから 出かけたくない。",
+   "audio_only": false,
+   "note": "页面空格渲染合并，★位置无法确认，按第3格推定"
+  },
+  {
+   "id": "N4-2012-00-G-20",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "句子排序",
+   "number": 20,
+   "passage_id": null,
+   "target": "東京で勉強",
+   "gist": "即使被父母反对，也打算在东京学习",
+   "options": [
+    "反対",
+    "する",
+    "東京で勉強",
+    "されても"
+   ],
+   "answer": 3,
+   "answer_text": "東京で勉強",
+   "order": [
+    1,
+    4,
+    3,
+    2
+   ],
+   "certain": true,
+   "tags": [
+    "被动",
+    "ても"
+   ],
+   "explanation": "両親に、反対 されても 東京で勉強 する つもりです。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-21",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "文章填空",
+   "number": 21,
+   "passage_id": "G21",
+   "target": "かって います",
+   "gist": "我家把波奇养在室内",
+   "options": [
+    "かうでしょう",
+    "かって います",
+    "かって いますか",
+    "かって いました"
+   ],
+   "answer": 2,
+   "answer_text": "かって います",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "ている",
+    "持续"
+   ],
+   "explanation": "现在还在养：ています。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-22",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "文章填空",
+   "number": 22,
+   "passage_id": "G21",
+   "target": "こわして しまった",
+   "gist": "上周很头疼，因为波奇把爸爸的手机弄坏了",
+   "options": [
+    "こわした ところだ",
+    "こわされて いる",
+    "こわして しまった",
+    "こわされた"
+   ],
+   "answer": 3,
+   "answer_text": "こわして しまった",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "てしまう",
+    "遗憾"
+   ],
+   "explanation": "主语是波奇（主动），带遗憾语气：壊してしまった。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-23",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "文章填空",
+   "number": 23,
+   "passage_id": "G21",
+   "target": "さびしく なくなりました",
+   "gist": "可是养了波奇以后，（我）＿＿",
+   "options": [
+    "さびしく なります",
+    "さびしく なくなりました",
+    "さびしく なるかもしれません",
+    "さびしく なくなったそうです"
+   ],
+   "answer": 2,
+   "answer_text": "さびしく なくなりました",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "变化",
+    "なくなる"
+   ],
+   "explanation": "'养了之后'是已发生的变化：不再寂寞了。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-24",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "文章填空",
+   "number": 24,
+   "passage_id": "G21",
+   "target": "それに",
+   "gist": "（前句：出门时波奇总送到门口）＿＿，我没精神时它会过来陪我",
+   "options": [
+    "それに",
+    "たとえば",
+    "だから",
+    "それなら"
+   ],
+   "answer": 1,
+   "answer_text": "それに",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "接续词",
+    "それに"
+   ],
+   "explanation": "前后是并列的两件贴心事，用それに（而且）；たとえば前面需要概括性陈述。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-G-25",
+   "exam": "N4-2012-00",
+   "section": "语法",
+   "group": "文章填空",
+   "number": 25,
+   "passage_id": "G21",
+   "target": "は",
+   "gist": "波奇＿＿是我们重要的家庭成员",
+   "options": [
+    "が",
+    "で",
+    "を",
+    "は"
+   ],
+   "answer": 4,
+   "answer_text": "は",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "助词",
+    "は"
+   ],
+   "explanation": "作结论、提示主题用は。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-26",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "内容理解短文",
+   "number": 26,
+   "passage_id": "R26",
+   "target": "下周",
+   "gist": "石川说下周要做什么",
+   "options": [
+    "还给阿莉2本",
+    "还给阿莉3本",
+    "借给阿莉2本",
+    "借给阿莉3本"
+   ],
+   "answer": 4,
+   "answer_text": "借给阿莉3本",
+   "order": null,
+   "certain": false,
+   "tags": [
+    "便条",
+    "细节"
+   ],
+   "explanation": "今天带了两本，剩下三本下周带来，这三本是借给阿莉的。",
+   "audio_only": false,
+   "note": "'剩下三本'是借出还是归还只能从上下文推断"
+  },
+  {
+   "id": "N4-2012-00-R-27",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "内容理解短文",
+   "number": 27,
+   "passage_id": "R27",
+   "target": "规则",
+   "gist": "从告示能知道什么",
+   "options": [
+    "晚上10点可以入园",
+    "摩托车不能停在入口",
+    "不能练足球",
+    "可以吸烟"
+   ],
+   "answer": 3,
+   "answer_text": "不能练足球",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "告示",
+    "规则"
+   ],
+   "explanation": "园内禁止球类运动；车应停在入口，9点后不能进。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-28",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "内容理解短文",
+   "number": 28,
+   "passage_id": "R28",
+   "target": "要回复的事",
+   "gist": "汤姆要告诉山田什么",
+   "options": [
+    "约定能否改到明天",
+    "约定能否改到后天",
+    "明天下午有没有空",
+    "后天上午有没有空"
+   ],
+   "answer": 2,
+   "answer_text": "约定能否改到后天",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "邮件",
+    "日期推算"
+   ],
+   "explanation": "今天29日，31日是后天，所以回复能否改到后天。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-29",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "内容理解短文",
+   "number": 29,
+   "passage_id": "R29",
+   "target": "不是其工作",
+   "gist": "哪项不是石田的工作",
+   "options": [
+    "给来馆者关于书的建议",
+    "考虑书的摆放位置",
+    "寻找报纸上登过的书评",
+    "给小孩读绘本"
+   ],
+   "answer": 3,
+   "answer_text": "寻找报纸上登过的书评",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "细节",
+    "排除"
+   ],
+   "explanation": "他是为馆报写介绍，不是找报纸上的书评。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-30",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "内容理解中文",
+   "number": 30,
+   "passage_id": "R30",
+   "target": "旅馆样子",
+   "gist": "①是什么样的旅馆",
+   "options": [
+    "山里的大旅馆",
+    "旧但内部干净",
+    "能享受电视和游戏",
+    "设施很方便"
+   ],
+   "answer": 2,
+   "answer_text": "旧但内部干净",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "细节"
+   ],
+   "explanation": "外观小而旧，里面很干净。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-31",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "内容理解中文",
+   "number": 31,
+   "passage_id": "R30",
+   "target": "路线",
+   "gist": "从车站到旅馆怎么走",
+   "options": [
+    "坐巴士30分钟再走2小时多",
+    "走30分钟到车站再坐巴士2小时多",
+    "坐巴士将近2小时再走30多分钟",
+    "坐巴士2小时多再走将近30分钟"
+   ],
+   "answer": 4,
+   "answer_text": "坐巴士2小时多再走将近30分钟",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "细节",
+    "时间"
+   ],
+   "explanation": "巴士两个多小时，下车后走不到30分钟。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-32",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "内容理解中文",
+   "number": 32,
+   "passage_id": "R30",
+   "target": "到达后",
+   "gist": "到旅馆后做了什么",
+   "options": [
+    "没进房间直接去湖边",
+    "进房间休息到晚上",
+    "在房间看电视后出去看星星",
+    "在房间稍作休息后去散步"
+   ],
+   "answer": 4,
+   "answer_text": "在房间稍作休息后去散步",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "顺序"
+   ],
+   "explanation": "放下行李休息一会儿，趁天亮出去散步。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-33",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "内容理解中文",
+   "number": 33,
+   "passage_id": "R30",
+   "target": "指代",
+   "gist": "②'这样的生活'指什么",
+   "options": [
+    "在山里玩和午睡",
+    "玩游戏和捉虫",
+    "散步和看电视",
+    "吃好吃的、什么都不做"
+   ],
+   "answer": 1,
+   "answer_text": "在山里玩和午睡",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "指代"
+   ],
+   "explanation": "一周里散步、游泳、捉虫、午睡，没有电视游戏。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-34",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "信息检索",
+   "number": 34,
+   "passage_id": "R34",
+   "target": "费用",
+   "gist": "借自行车骑要付多少钱",
+   "options": [
+    "免费",
+    "100日元",
+    "200日元",
+    "300日元"
+   ],
+   "answer": 3,
+   "answer_text": "200日元",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "信息检索",
+    "费用"
+   ],
+   "explanation": "骑车本身免费，借车另付200日元。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-R-35",
+   "exam": "N4-2012-00",
+   "section": "读解",
+   "group": "信息检索",
+   "number": 35,
+   "passage_id": "R34",
+   "target": "步骤",
+   "gist": "想先学篮球规则再参加比赛，首先要做什么",
+   "options": [
+    "10点前去接待处",
+    "10点前去体育馆",
+    "13点前去接待处",
+    "13点前去体育馆"
+   ],
+   "answer": 2,
+   "answer_text": "10点前去体育馆",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "信息检索",
+    "顺序"
+   ],
+   "explanation": "上午讲规则的课要10点前到体育馆。",
+   "audio_only": false,
+   "note": null
+  },
+  {
+   "id": "N4-2012-00-L-01",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "课题理解",
+   "number": 1,
+   "passage_id": null,
+   "target": "交通方式",
+   "gist": "男人怎么去博物馆",
+   "options": [
+    "图1",
+    "图2",
+    "图3",
+    "图4"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "课题理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面无选项文字（可能为图片）；对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-02",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "课题理解",
+   "number": 2,
+   "passage_id": null,
+   "target": "买什么",
+   "gist": "男学生要买什么",
+   "options": [
+    "图1",
+    "图2",
+    "图3",
+    "图4"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "课题理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面无选项文字（可能为图片）；对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-03",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "课题理解",
+   "number": 3,
+   "passage_id": null,
+   "target": "数量",
+   "gist": "女人要订几张票",
+   "options": [
+    "2张",
+    "4张",
+    "5张",
+    "6张"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "课题理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-04",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "课题理解",
+   "number": 4,
+   "passage_id": null,
+   "target": "选择",
+   "gist": "女人要寄哪些照片",
+   "options": [
+    "ア・イ",
+    "ア・エ",
+    "イ・ウ",
+    "イ・エ"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "课题理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "选项ア～エ为图片标签；对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-05",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "课题理解",
+   "number": 5,
+   "passage_id": null,
+   "target": "要带的东西",
+   "gist": "留学生要带什么",
+   "options": [
+    "图1",
+    "图2",
+    "图3",
+    "图4"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "课题理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面无选项文字（可能为图片）；对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-06",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "课题理解",
+   "number": 6,
+   "passage_id": null,
+   "target": "下一步",
+   "gist": "女人接下来做什么工作",
+   "options": [
+    "图1",
+    "图2",
+    "图3",
+    "图4"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "课题理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面无选项文字（可能为图片）；对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-07",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "课题理解",
+   "number": 7,
+   "passage_id": null,
+   "target": "时间地点",
+   "gist": "明天学生几点在哪里集合",
+   "options": [
+    "8:30教室",
+    "8:30体育馆旁",
+    "9:00教室",
+    "9:00体育馆旁"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "课题理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-08",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "课题理解",
+   "number": 8,
+   "passage_id": null,
+   "target": "操作",
+   "gist": "男人要按哪些按钮",
+   "options": [
+    "红+黄",
+    "红+白",
+    "蓝+黄",
+    "蓝+白"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "课题理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-09",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "要点理解",
+   "number": 9,
+   "passage_id": null,
+   "target": "人物",
+   "gist": "女学生和谁一起住",
+   "options": [
+    "父母",
+    "姐姐",
+    "妹妹",
+    "弟弟"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "要点理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-10",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "要点理解",
+   "number": 10,
+   "passage_id": null,
+   "target": "时间",
+   "gist": "女人什么时候找男人商量",
+   "options": [
+    "现在",
+    "今天4点",
+    "今天6点",
+    "明天中午"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "要点理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-11",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "要点理解",
+   "number": 11,
+   "passage_id": null,
+   "target": "原因",
+   "gist": "留学生为什么想打工",
+   "options": [
+    "旅行",
+    "购物",
+    "了解工作文化",
+    "学日语"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "要点理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-12",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "要点理解",
+   "number": 12,
+   "passage_id": null,
+   "target": "日期",
+   "gist": "预报说哪天整天下雨",
+   "options": [
+    "周二",
+    "周三",
+    "周四",
+    "周五"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "要点理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-13",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "要点理解",
+   "number": 13,
+   "passage_id": null,
+   "target": "频率",
+   "gist": "男人读书的频率",
+   "options": [
+    "不读",
+    "每月1本",
+    "每月3本",
+    "每月10本以上"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "要点理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-14",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "要点理解",
+   "number": 14,
+   "passage_id": null,
+   "target": "愿望",
+   "gist": "女人小时候想当什么",
+   "options": [
+    "小学老师",
+    "钢琴家",
+    "警察",
+    "护士"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "要点理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-15",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "要点理解",
+   "number": 15,
+   "passage_id": null,
+   "target": "时间",
+   "gist": "下一班船几点开",
+   "options": [
+    "10:00",
+    "10:10",
+    "10:20",
+    "10:30"
+   ],
+   "answer": null,
+   "answer_text": null,
+   "order": null,
+   "certain": null,
+   "tags": [
+    "听解",
+    "要点理解"
+   ],
+   "explanation": "答案取决于音频对话，页面无对话原文，无法判断。",
+   "audio_only": true,
+   "note": "页面有题干和选项，对话只在音频中"
+  },
+  {
+   "id": "N4-2012-00-L-16",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "发话表现",
+   "number": 16,
+   "passage_id": null,
+   "target": "これ、お土産です。どうぞ",
+   "gist": "给前辈送买来的土特产",
+   "options": [
+    "これ、お土産です。どうぞ",
+    "お土産、頂きます",
+    "お土産を買っておきます"
+   ],
+   "answer": 1,
+   "answer_text": "これ、お土産です。どうぞ",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "授受",
+    "どうぞ"
+   ],
+   "explanation": "送东西说どうぞ；頂きます是收礼一方说的。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-17",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "发话表现",
+   "number": 17,
+   "passage_id": null,
+   "target": "明日、映画を見に行きませんか",
+   "gist": "想约对方明天一起看电影",
+   "options": [
+    "明日、映画に誘いましょう",
+    "明日、映画を見に行きませんか",
+    "明日、映画に行きたいそうですよ"
+   ],
+   "answer": 2,
+   "answer_text": "明日、映画を見に行きませんか",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "劝诱",
+    "ませんか"
+   ],
+   "explanation": "邀请用～ませんか。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-18",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "发话表现",
+   "number": 18,
+   "passage_id": null,
+   "target": "すいません、よく見えません",
+   "gist": "黑板上的字太小，跟老师说",
+   "options": [
+    "すいません、よく見えません",
+    "すいません、読んでもいいですか",
+    "すいません、書きましょうか"
+   ],
+   "answer": 1,
+   "answer_text": "すいません、よく見えません",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "可能动词",
+    "見える"
+   ],
+   "explanation": "看不清：よく見えません。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-19",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "发话表现",
+   "number": 19,
+   "passage_id": null,
+   "target": "ちょっとよろしいでしょうか",
+   "gist": "想现在找老师商量",
+   "options": [
+    "あのう、いつでしょうか",
+    "ちょっとよろしいでしょうか",
+    "相談してくださいませんか"
+   ],
+   "answer": 2,
+   "answer_text": "ちょっとよろしいでしょうか",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "敬语",
+    "よろしいでしょうか"
+   ],
+   "explanation": "打扰对方前先问：现在方便吗。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-20",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "发话表现",
+   "number": 20,
+   "passage_id": null,
+   "target": "ペン、貸してもらえる？",
+   "gist": "想借朋友的笔",
+   "options": [
+    "ペン、貸してもらえる？",
+    "ペン、取ってあげる",
+    "ペン、使ってくれる？"
+   ],
+   "answer": 1,
+   "answer_text": "ペン、貸してもらえる？",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "授受",
+    "てもらえる"
+   ],
+   "explanation": "请对方借给自己：貸してもらえる？",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-21",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "即时应答",
+   "number": 21,
+   "passage_id": null,
+   "target": "ちょっと食事に行ってきます",
+   "gist": "被问去哪儿",
+   "options": [
+    "いってらっしゃい",
+    "ちょっと食事に行ってきます",
+    "気をつけてください"
+   ],
+   "answer": 2,
+   "answer_text": "ちょっと食事に行ってきます",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "寒暄",
+    "行ってくる"
+   ],
+   "explanation": "回答去处。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-22",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "即时应答",
+   "number": 22,
+   "passage_id": null,
+   "target": "うん、１回あるよ",
+   "gist": "朋友问去没去过京都",
+   "options": [
+    "行かなかったよ",
+    "そう、行ったんだ",
+    "うん、１回あるよ"
+   ],
+   "answer": 3,
+   "answer_text": "うん、１回あるよ",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "经验",
+    "たことがある"
+   ],
+   "explanation": "回答经历：去过一次。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-23",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "即时应答",
+   "number": 23,
+   "passage_id": null,
+   "target": "風邪をひいてしまいました",
+   "gist": "被问昨天为什么没上课",
+   "options": [
+    "休むかもしれません",
+    "風邪をひいてしまいました",
+    "ゆっくり休んでください"
+   ],
+   "answer": 2,
+   "answer_text": "風邪をひいてしまいました",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "理由",
+    "てしまう"
+   ],
+   "explanation": "说明原因：感冒了。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-24",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "即时应答",
+   "number": 24,
+   "passage_id": null,
+   "target": "友達に会うつもりです",
+   "gist": "被问暑假回国后做什么",
+   "options": [
+    "友達に会うつもりです",
+    "母に会いました",
+    "来月にします"
+   ],
+   "answer": 1,
+   "answer_text": "友達に会うつもりです",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "意志",
+    "つもり"
+   ],
+   "explanation": "将来的打算用つもり；会いました是过去。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-25",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "即时应答",
+   "number": 25,
+   "passage_id": null,
+   "target": "はい、連絡します",
+   "gist": "老师说请假时要打电话",
+   "options": [
+    "いつ休むんですか",
+    "はい、連絡します",
+    "電話を待っています"
+   ],
+   "answer": 2,
+   "answer_text": "はい、連絡します",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "指示回应"
+   ],
+   "explanation": "答应会联系。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-26",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "即时应答",
+   "number": 26,
+   "passage_id": null,
+   "target": "え、どれですか",
+   "gist": "对方请你把那本书拿给他",
+   "options": [
+    "ありがとう",
+    "もらいましたよ",
+    "え、どれですか"
+   ],
+   "answer": 3,
+   "answer_text": "え、どれですか",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "请求回应"
+   ],
+   "explanation": "确认是哪一本。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-27",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "即时应答",
+   "number": 27,
+   "passage_id": null,
+   "target": "少しならできます",
+   "gist": "被问会不会说日语",
+   "options": [
+    "勉強してください",
+    "分かりました",
+    "少しならできます"
+   ],
+   "answer": 3,
+   "answer_text": "少しならできます",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "能力",
+    "なら"
+   ],
+   "explanation": "回答能力：一点点的话会。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  },
+  {
+   "id": "N4-2012-00-L-28",
+   "exam": "N4-2012-00",
+   "section": "听解",
+   "group": "即时应答",
+   "number": 28,
+   "passage_id": null,
+   "target": "はい、すぐにやります",
+   "gist": "被请把黑板擦干净",
+   "options": [
+    "はい、すぐにやります",
+    "きれいになりましたね",
+    "ここに置きましょう"
+   ],
+   "answer": 1,
+   "answer_text": "はい、すぐにやります",
+   "order": null,
+   "certain": true,
+   "tags": [
+    "请求回应",
+    "ておく"
+   ],
+   "explanation": "答应马上做。",
+   "audio_only": false,
+   "note": "只有3个选项"
+  }
+ ]
+}
