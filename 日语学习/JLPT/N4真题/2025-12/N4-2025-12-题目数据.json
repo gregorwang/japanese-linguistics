@@ -1,0 +1,2517 @@
+{
+  "schema": "jlpt-quiz-v1",
+  "exam": "N4-2025-12",
+  "level": "N4",
+  "date": "2025-12",
+  "source": "https://jlpt.toolyoyo.com/exam/N4-2025-12",
+  "answers_by": "Claude（来源页不给答案；所有题 certain=true 表示我有把握）",
+  "not_included": "听力 28 题（来源页只有音频，没有原文）",
+  "fields": {
+    "id": "唯一编号，考试-部分字母-题号（V 文字词汇，G 语法，R 读解）",
+    "section": "文字词汇／语法／读解",
+    "group": "官方大题名",
+    "number": "该部分内的题号",
+    "passage_id": "读解和文章填空题共用的文章，对应 passages 里的键；没有为 null",
+    "stem": "题干，（　）是空，＿＿ ★ 是排序题的空",
+    "underline": "画线部分（汉字题、替换题、用法题的目标词）",
+    "options": "四个选项，按 1-4 顺序",
+    "answer": "正确选项号，从 1 开始",
+    "answer_text": "正确选项原文",
+    "order": "排序题四块的正确顺序（选项号）",
+    "explanation": "一句话讲解要点",
+    "distractors": "每个错误选项为什么错",
+    "tags": "考点标签",
+    "certain": "答案是否有把握",
+    "note": "转录或答案的说明",
+    "user_choice": "聊天里做过的题，你当时的选择",
+    "doc": "讲解文档文件名",
+    "block_id": "讲解文档里这道题的块 ID",
+    "card_file": "对应 md 卡片路径（相对本文件夹）"
+  },
+  "passages": {
+    "R22": "駅前に ちょっと 面白い 魚料理の 店が できました。客は まず、広い 店の 中に 作られた 池で 魚を 釣ります。釣った 魚は、さしみや 天ぷらなど、好きな 料理に して もらえます。魚を 釣らないで、料理だけ 頼む ことも できますが、値段は 自分で 釣った ほうが 安く なるそうです。",
+    "R23": "石山部長　13時に、あおた銀行の 川野様から 電話が ありました。あしたの 15時の 会議に ついて、相談したい ことが あるそうです。川野様は、今日は 16時から 出かけるので、出かけるまでに 電話が ほしいと おっしゃって いました。",
+    "R24": "犬や 猫を 飼って いる 人は、なかなか 旅行に 行けないと 言います。ペットを 連れて いくのも、家に ペットだけ 置いて いくのも 難しいからです。でも 最近、ペットと 一緒に 泊まれる ホテルが 増えて います。犬を 飼って いる 友だちは、旅行に 行きやすく なったと 喜んで います。",
+    "R25": "子どもの とき、よく 見て いた 日本の アニメが あります。アニメの 中の 日本の 家族は、さしみや みそ汁などの 和食を 食べて、お湯が たくさん 入った 風呂に 入って いました。私の 国では 和食は なかなか 食べられないし、シャワーしかないので、①いつか 日本に 行って みたいと 思って いました。\n去年、日本人の 春子さんと インターネットで 友達に なったので、日本で したいと 思って いる ことを 話しました。少し あとで、春子さんが 「夏休みに うちに 来ませんか。」と 言って くれたので、先月、私は 1週間 日本に 行きました。\n春子さんの 家では 毎日 和食を 食べて、風呂にも 入りました。アニメで 見たのと 同じ 生活が できて、うれしかったです。\n最後の 日、春子さんが 空港まで 送って くれたのですが、電車の 中で、私は 春子さんの 話を 聞いて びっくりしました。私が 日本人の 生活を 経験できて 楽しかったと 言った とき、春子さんは 「いつもは ちょっと 違うんだ。」と 言いました。春子さんの 家族は、和食は あまり 食べないし、風呂に 入るより シャワーを 使う ことの ほうが 多いのだそうです。\n春子さんたちは、私を 喜ばせるために、いつもは して いない 「日本の 生活」を して くれたのでした。私は、春子さんたちの 気持ちを 知って ②うれしく なりました。",
+    "R28": "絵の教室「ニシヤマ」\nA 西山京子・人や物・グループ（〜10人）・12,000円・月13-15時／土10-12時\nB 青田英一・人や物・グループ（〜10人）・12,000円・火18-20時／土13-15時\nC 西山京子・景色・グループ（〜10人）・12,000円・水18-20時／土13-15時\nD 青田英一・景色・グループ（〜10人）・12,000円・月18-20時／土10-12時\nE 西山京子・人や物、景色など選べる・1人・20,000円・火15-17時\nF 今村ゆり・人や物、景色など選べる・1人・20,000円・土10-12時\n※1週間に2回あるクラスは、どちらの曜日に来るか決めてください。曜日はあとで変えることができます。\n※教室に入るかどうか決める前に、クラスの見学ができます。",
+    "G18": "私は 毎朝、野菜ジュースを 作って 飲んで います。作り方は ともだちに 習いました。\n先月、ともだちの 家に 遊びに 行った とき、ともだちが 野菜ジュースを 作って くれました。ともだちは 毎日 野菜ジュースを 作って（18）。いろいろな 野菜を 使った ジュースは おいしかったです。\n私は 毎日の 食事で あまり 野菜を 食べて いない ことが 気に なって いたので、家で 野菜ジュースを 作って 飲むことに しました。それで、ともだちに 作り方を（19）。\n家で 作る ジュースは とても おいしいです。はじめは、ともだち（20）同じ ジュースを 作って いました。\nでも、最近は 野菜を 変えたり、くだものを 使ったり して、いろいろな 味の ジュースを 作って います。かんたんに 作れるので、みなさんも（21）。"
+  },
+  "questions": [
+    {
+      "id": "N4-2025-12-V01",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "漢字読み",
+      "number": 1,
+      "passage_id": null,
+      "stem": "紙は そこに ありますから、つかって ください。",
+      "underline": "紙",
+      "options": [
+        "つくえ",
+        "かみ",
+        "さら",
+        "はし"
+      ],
+      "answer": 2,
+      "answer_text": "かみ",
+      "order": null,
+      "explanation": "紙＝かみ。手紙 てがみ 连浊；中文手纸≠日语手紙（信）。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "机，同为桌上日用品"
+        },
+        {
+          "option": 3,
+          "reason": "皿，同为桌上日用品"
+        },
+        {
+          "option": 4,
+          "reason": "箸／橋"
+        }
+      ],
+      "tags": [
+        "汉字读法",
+        "训读"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-01",
+      "card_file": "题卡/N4-202512-文字词汇01.md"
+    },
+    {
+      "id": "N4-2025-12-V02",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "漢字読み",
+      "number": 2,
+      "passage_id": null,
+      "stem": "やまださんは 日本の 地理に ついて よく しって います。",
+      "underline": "地理",
+      "options": [
+        "ちり",
+        "じり",
+        "ちりい",
+        "じりい"
+      ],
+      "answer": 1,
+      "answer_text": "ちり",
+      "order": null,
+      "explanation": "地理＝ちり。地 有 ち（地図）和 じ（地震）两读；理 只有一拍 り，没有长音。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "骗记得地震じしん的人"
+        },
+        {
+          "option": 3,
+          "reason": "长音陷阱"
+        },
+        {
+          "option": 4,
+          "reason": "浊音＋长音陷阱"
+        }
+      ],
+      "tags": [
+        "汉字读法",
+        "清浊",
+        "长音"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-02",
+      "card_file": "题卡/N4-202512-文字词汇02.md"
+    },
+    {
+      "id": "N4-2025-12-V03",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "漢字読み",
+      "number": 3,
+      "passage_id": null,
+      "stem": "ここで 泳がないで ください。",
+      "underline": "泳がないで",
+      "options": [
+        "ぬがないで",
+        "さわがないで",
+        "いそがないで",
+        "およがないで"
+      ],
+      "answer": 4,
+      "answer_text": "およがないで",
+      "order": null,
+      "explanation": "泳ぐ＝およぐ。四个选项都是ぐ结尾五段动词，只能认汉字。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "脱ぐ"
+        },
+        {
+          "option": 2,
+          "reason": "騒ぐ，意思也通，最强干扰"
+        },
+        {
+          "option": 3,
+          "reason": "急ぐ"
+        }
+      ],
+      "tags": [
+        "汉字读法",
+        "动词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-03",
+      "card_file": "题卡/N4-202512-文字词汇03.md"
+    },
+    {
+      "id": "N4-2025-12-V04",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "漢字読み",
+      "number": 4,
+      "passage_id": null,
+      "stem": "たなかさんが にもつを 運んで いました。",
+      "underline": "運んで",
+      "options": [
+        "えらんで",
+        "ふんで",
+        "はこんで",
+        "つつんで"
+      ],
+      "answer": 3,
+      "answer_text": "はこんで",
+      "order": null,
+      "explanation": "運ぶ＝はこぶ，荷物を運ぶ。音读 うん：運転、運動。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "選ぶ"
+        },
+        {
+          "option": 2,
+          "reason": "踏む"
+        },
+        {
+          "option": 4,
+          "reason": "包む，意思也通"
+        }
+      ],
+      "tags": [
+        "汉字读法",
+        "动词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-04",
+      "card_file": "题卡/N4-202512-文字词汇04.md"
+    },
+    {
+      "id": "N4-2025-12-V05",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "漢字読み",
+      "number": 5,
+      "passage_id": null,
+      "stem": "これは 特別な しなものです。",
+      "underline": "特別",
+      "options": [
+        "とくべつ",
+        "とくぶつ",
+        "どくべつ",
+        "どくぶつ"
+      ],
+      "answer": 1,
+      "answer_text": "とくべつ",
+      "order": null,
+      "explanation": "特別＝とくべつ。特 永远清音 とく（特急、特に）；別＝べつ。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "元音错"
+        },
+        {
+          "option": 3,
+          "reason": "清浊陷阱"
+        },
+        {
+          "option": 4,
+          "reason": "毒物，眼熟的真词"
+        }
+      ],
+      "tags": [
+        "汉字读法",
+        "清浊"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-05",
+      "card_file": "题卡/N4-202512-文字词汇05.md"
+    },
+    {
+      "id": "N4-2025-12-V06",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "漢字読み",
+      "number": 6,
+      "passage_id": null,
+      "stem": "もっと 軽いのを ください。",
+      "underline": "軽い",
+      "options": [
+        "まるい",
+        "ほそい",
+        "かるい",
+        "やわらかい"
+      ],
+      "answer": 3,
+      "answer_text": "かるい",
+      "order": null,
+      "explanation": "軽い＝かるい。反义 重い。の＝……的那个。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "丸い"
+        },
+        {
+          "option": 2,
+          "reason": "細い"
+        },
+        {
+          "option": 4,
+          "reason": "柔らかい"
+        }
+      ],
+      "tags": [
+        "汉字读法",
+        "形容词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-06",
+      "card_file": "题卡/N4-202512-文字词汇06.md"
+    },
+    {
+      "id": "N4-2025-12-V07",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "漢字読み",
+      "number": 7,
+      "passage_id": null,
+      "stem": "きれいな 色ですね。",
+      "underline": "色",
+      "options": [
+        "うた",
+        "いろ",
+        "おと",
+        "とり"
+      ],
+      "answer": 2,
+      "answer_text": "いろ",
+      "order": null,
+      "explanation": "色＝いろ。音读 しょく／しき：景色 けしき。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "歌"
+        },
+        {
+          "option": 3,
+          "reason": "音"
+        },
+        {
+          "option": 4,
+          "reason": "鳥"
+        }
+      ],
+      "tags": [
+        "汉字读法",
+        "训读"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-07",
+      "card_file": "题卡/N4-202512-文字词汇07.md"
+    },
+    {
+      "id": "N4-2025-12-V08",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "表記",
+      "number": 8,
+      "passage_id": null,
+      "stem": "車が こわれて、うごきません。",
+      "underline": "うごきません",
+      "options": [
+        "勤きません",
+        "働きません",
+        "助きません",
+        "動きません"
+      ],
+      "answer": 4,
+      "answer_text": "動きません",
+      "order": null,
+      "explanation": "うごく＝動く。働＝人＋動，形近陷阱。動く／動かす 自他配对。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "勤める"
+        },
+        {
+          "option": 2,
+          "reason": "働く，形近最强干扰"
+        },
+        {
+          "option": 3,
+          "reason": "助ける"
+        }
+      ],
+      "tags": [
+        "汉字写法",
+        "形近字"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-08",
+      "card_file": "题卡/N4-202512-文字词汇08.md"
+    },
+    {
+      "id": "N4-2025-12-V09",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "表記",
+      "number": 9,
+      "passage_id": null,
+      "stem": "いっしょに ゆうはんを 買いに 行きましょう。",
+      "underline": "ゆうはん",
+      "options": [
+        "夜飲",
+        "夜飯",
+        "夕飲",
+        "夕飯"
+      ],
+      "answer": 4,
+      "answer_text": "夕飯",
+      "order": null,
+      "explanation": "ゆうはん＝夕飯。夕 ゆう；飯 はん。中文晚饭会引向「夜」。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "夜＋形近飲"
+        },
+        {
+          "option": 2,
+          "reason": "中文意思陷阱，夜不读ゆう"
+        },
+        {
+          "option": 3,
+          "reason": "飲 形近"
+        }
+      ],
+      "tags": [
+        "汉字写法",
+        "中文干扰"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-09",
+      "card_file": "题卡/N4-202512-文字词汇09.md"
+    },
+    {
+      "id": "N4-2025-12-V10",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "表記",
+      "number": 10,
+      "passage_id": null,
+      "stem": "この もんだいを かんがえて います。",
+      "underline": "かんがえて",
+      "options": [
+        "勉えて",
+        "思えて",
+        "考えて",
+        "答えて"
+      ],
+      "answer": 3,
+      "answer_text": "考えて",
+      "order": null,
+      "explanation": "かんがえる＝考える。思う＝心里浮现，考える＝动脑推理。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "没有勉える"
+        },
+        {
+          "option": 2,
+          "reason": "中文思考陷阱，思＝おもう"
+        },
+        {
+          "option": 4,
+          "reason": "答える，意思干扰"
+        }
+      ],
+      "tags": [
+        "汉字写法",
+        "中文干扰"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-10",
+      "card_file": "题卡/N4-202512-文字词汇10.md"
+    },
+    {
+      "id": "N4-2025-12-V11",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "表記",
+      "number": 11,
+      "passage_id": null,
+      "stem": "あす こうじょうを 見学します。",
+      "underline": "こうじょう",
+      "options": [
+        "工事",
+        "工場",
+        "公場",
+        "公事"
+      ],
+      "answer": 2,
+      "answer_text": "工場",
+      "order": null,
+      "explanation": "こうじょう＝工場。場＝じょう（会場）。工場也读こうば。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "工事こうじ"
+        },
+        {
+          "option": 3,
+          "reason": "公 同音こう"
+        },
+        {
+          "option": 4,
+          "reason": "同音陷阱"
+        }
+      ],
+      "tags": [
+        "汉字写法",
+        "同音字"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-11",
+      "card_file": "题卡/N4-202512-文字词汇11.md"
+    },
+    {
+      "id": "N4-2025-12-V12",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "表記",
+      "number": 12,
+      "passage_id": null,
+      "stem": "わたしの いえは ここから とおいです。",
+      "underline": "とおい",
+      "options": [
+        "遠い",
+        "通い",
+        "近い",
+        "逆い"
+      ],
+      "answer": 1,
+      "answer_text": "遠い",
+      "order": null,
+      "explanation": "とおい＝遠い。长音写お：とおい、おおきい。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "通う"
+        },
+        {
+          "option": 3,
+          "reason": "近い 反义"
+        },
+        {
+          "option": 4,
+          "reason": "没有这个词"
+        }
+      ],
+      "tags": [
+        "汉字写法",
+        "形近字"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-12",
+      "card_file": "题卡/N4-202512-文字词汇12.md"
+    },
+    {
+      "id": "N4-2025-12-V13",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "文脈規定",
+      "number": 13,
+      "passage_id": null,
+      "stem": "先月 りょこうを した とき、とても いい ホテルに（　）。",
+      "underline": null,
+      "options": [
+        "のこりました",
+        "とまりました",
+        "つづきました",
+        "かえりました"
+      ],
+      "answer": 2,
+      "answer_text": "とまりました",
+      "order": null,
+      "explanation": "ホテルに泊まる＝住酒店。住む 是长期居住。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "残る＝留下没出去"
+        },
+        {
+          "option": 3,
+          "reason": "続く 不接地点に"
+        },
+        {
+          "option": 4,
+          "reason": "帰る 只回家或国"
+        }
+      ],
+      "tags": [
+        "填词",
+        "动词搭配"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-13",
+      "card_file": "题卡/N4-202512-文字词汇13.md"
+    },
+    {
+      "id": "N4-2025-12-V14",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "文脈規定",
+      "number": 14,
+      "passage_id": null,
+      "stem": "これは そふから もらった（　）とけいですから、かす ことは できません。",
+      "underline": null,
+      "options": [
+        "たいへんな",
+        "じょうぶんな",
+        "だいじな",
+        "ねっしんな"
+      ],
+      "answer": 3,
+      "answer_text": "だいじな",
+      "order": null,
+      "explanation": "大事な時計＝珍贵的表。お大事に＝请保重。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "大変＝糟糕"
+        },
+        {
+          "option": 2,
+          "reason": "疑为じゅうぶんな（十分）"
+        },
+        {
+          "option": 4,
+          "reason": "熱心 形容人的态度"
+        }
+      ],
+      "tags": [
+        "填词",
+        "な形容词"
+      ],
+      "certain": true,
+      "note": "选项2页面显示为「じょうぶんな」，疑为「じゅうぶんな」的转录误差，不影响答案",
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-14",
+      "card_file": "题卡/N4-202512-文字词汇14.md"
+    },
+    {
+      "id": "N4-2025-12-V15",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "文脈規定",
+      "number": 15,
+      "passage_id": null,
+      "stem": "雨で うでや 足が ぬれたので、（　）を かして ください。",
+      "underline": null,
+      "options": [
+        "レンジ",
+        "アイロン",
+        "シャンプー",
+        "タオル"
+      ],
+      "answer": 4,
+      "answer_text": "タオル",
+      "order": null,
+      "explanation": "淋湿了要擦干：タオル（towel）。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "微波炉"
+        },
+        {
+          "option": 2,
+          "reason": "熨斗 iron"
+        },
+        {
+          "option": 3,
+          "reason": "洗发水"
+        }
+      ],
+      "tags": [
+        "填词",
+        "外来语"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-15",
+      "card_file": "题卡/N4-202512-文字词汇15.md"
+    },
+    {
+      "id": "N4-2025-12-V16",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "文脈規定",
+      "number": 16,
+      "passage_id": null,
+      "stem": "子どもの びょうきが なおったので、（　）しました。",
+      "underline": null,
+      "options": [
+        "あんしん",
+        "しんぱい",
+        "しょうち",
+        "せわ"
+      ],
+      "answer": 1,
+      "answer_text": "あんしん",
+      "order": null,
+      "explanation": "安心する＝放心。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "心配，反义"
+        },
+        {
+          "option": 3,
+          "reason": "承知＝知道、同意"
+        },
+        {
+          "option": 4,
+          "reason": "世話 要有对象：〜の世話をする"
+        }
+      ],
+      "tags": [
+        "填词",
+        "名词＋する"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-16",
+      "card_file": "题卡/N4-202512-文字词汇16.md"
+    },
+    {
+      "id": "N4-2025-12-V17",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "文脈規定",
+      "number": 17,
+      "passage_id": null,
+      "stem": "こくばんの じが うすくて、（　）見えません。",
+      "underline": null,
+      "options": [
+        "ゆっくり",
+        "はっきり",
+        "ていねいに",
+        "じゆうに"
+      ],
+      "answer": 2,
+      "answer_text": "はっきり",
+      "order": null,
+      "explanation": "はっきり見えない＝看不清。見える 常配 はっきり、よく。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "慢慢"
+        },
+        {
+          "option": 3,
+          "reason": "修饰有意的动作"
+        },
+        {
+          "option": 4,
+          "reason": "自由地"
+        }
+      ],
+      "tags": [
+        "填词",
+        "副词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-17",
+      "card_file": "题卡/N4-202512-文字词汇17.md"
+    },
+    {
+      "id": "N4-2025-12-V18",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "文脈規定",
+      "number": 18,
+      "passage_id": null,
+      "stem": "ひとの 多い ばしょは すきじゃ ないので、（　）に すみたいです。",
+      "underline": null,
+      "options": [
+        "とかい",
+        "いなか",
+        "じゅうしょ",
+        "あたり"
+      ],
+      "answer": 2,
+      "answer_text": "いなか",
+      "order": null,
+      "explanation": "田舎＝乡下；也指老家。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "都会 反义"
+        },
+        {
+          "option": 3,
+          "reason": "住所 联想陷阱"
+        },
+        {
+          "option": 4,
+          "reason": "辺り 要有参照"
+        }
+      ],
+      "tags": [
+        "填词",
+        "名词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-18",
+      "card_file": "题卡/N4-202512-文字词汇18.md"
+    },
+    {
+      "id": "N4-2025-12-V19",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "文脈規定",
+      "number": 19,
+      "passage_id": null,
+      "stem": "おゆが（　）ので、おちゃを 入れましょう。",
+      "underline": null,
+      "options": [
+        "うまれた",
+        "やけた",
+        "わいた",
+        "まわった"
+      ],
+      "answer": 3,
+      "answer_text": "わいた",
+      "order": null,
+      "explanation": "お湯が沸く＝水开了；沸かす 是他动词。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "生まれる"
+        },
+        {
+          "option": 2,
+          "reason": "焼ける，热的联想陷阱"
+        },
+        {
+          "option": 4,
+          "reason": "回る"
+        }
+      ],
+      "tags": [
+        "填词",
+        "自他动词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-19",
+      "card_file": "题卡/N4-202512-文字词汇19.md"
+    },
+    {
+      "id": "N4-2025-12-V20",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "文脈規定",
+      "number": 20,
+      "passage_id": null,
+      "stem": "そふには あさ さんぽを する（　）が あります。",
+      "underline": null,
+      "options": [
+        "きょうみ",
+        "にんき",
+        "けいけん",
+        "しゅうかん"
+      ],
+      "answer": 4,
+      "answer_text": "しゅうかん",
+      "order": null,
+      "explanation": "〜する習慣がある＝有……的习惯。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "興味 用〜に興味がある"
+        },
+        {
+          "option": 2,
+          "reason": "人気"
+        },
+        {
+          "option": 3,
+          "reason": "経験 用〜たことがある"
+        }
+      ],
+      "tags": [
+        "填词",
+        "名词搭配"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-20",
+      "card_file": "题卡/N4-202512-文字词汇20.md"
+    },
+    {
+      "id": "N4-2025-12-V21",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "言い換え類義",
+      "number": 21,
+      "passage_id": null,
+      "stem": "かぐの うりばは 2かいです。",
+      "underline": "かぐ",
+      "options": [
+        "いすや テーブルの うりばは 2かいです。",
+        "かばんや さいふの うりばは 2かいです。",
+        "テレビや れいぞうこの うりばは 2かいです。",
+        "ノートや ペンの うりばは 2かいです。"
+      ],
+      "answer": 1,
+      "answer_text": "いすや テーブルの うりばは 2かいです。",
+      "order": null,
+      "explanation": "家具＝椅子、桌子。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "包和钱包"
+        },
+        {
+          "option": 3,
+          "reason": "家電，不是家具，最强干扰"
+        },
+        {
+          "option": 4,
+          "reason": "文房具"
+        }
+      ],
+      "tags": [
+        "近义替换",
+        "名词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-21",
+      "card_file": "题卡/N4-202512-文字词汇21.md"
+    },
+    {
+      "id": "N4-2025-12-V22",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "言い換え類義",
+      "number": 22,
+      "passage_id": null,
+      "stem": "たなかさんは さとうさんに あやまりました。",
+      "underline": "あやまりました",
+      "options": [
+        "たなかさんは さとうさんに 「おめでとう」と 言いました。",
+        "たなかさんは さとうさんに 「さようなら」と 言いました。",
+        "たなかさんは さとうさんに 「ごめんなさい」と 言いました。",
+        "たなかさんは さとうさんに 「ごくろうさま」と 言いました。"
+      ],
+      "answer": 3,
+      "answer_text": "たなかさんは さとうさんに 「ごめんなさい」と 言いました。",
+      "order": null,
+      "explanation": "謝る＝道歉（不是感谢，感谢是感謝する）。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "祝贺"
+        },
+        {
+          "option": 2,
+          "reason": "告别"
+        },
+        {
+          "option": 4,
+          "reason": "慰劳"
+        }
+      ],
+      "tags": [
+        "近义替换",
+        "中文干扰"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-22",
+      "card_file": "题卡/N4-202512-文字词汇22.md"
+    },
+    {
+      "id": "N4-2025-12-V23",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "言い換え類義",
+      "number": 23,
+      "passage_id": null,
+      "stem": "すずきさんは どくしんです。",
+      "underline": "どくしん",
+      "options": [
+        "すずきさんは けっこんして いません。",
+        "すずきさんは けっこんして います。",
+        "すずきさんは 一人で すんで います。",
+        "すずきさんは かぞくと すんで います。"
+      ],
+      "answer": 1,
+      "answer_text": "すずきさんは けっこんして いません。",
+      "order": null,
+      "explanation": "独身＝没结婚。一人暮らし≠独身。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "反义"
+        },
+        {
+          "option": 3,
+          "reason": "一个人住，最大陷阱"
+        },
+        {
+          "option": 4,
+          "reason": "跟婚否无关"
+        }
+      ],
+      "tags": [
+        "近义替换",
+        "名词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-23",
+      "card_file": "题卡/N4-202512-文字词汇23.md"
+    },
+    {
+      "id": "N4-2025-12-V24",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "言い換え類義",
+      "number": 24,
+      "passage_id": null,
+      "stem": "うちの 犬は とても おとなしいです。",
+      "underline": "おとなしい",
+      "options": [
+        "うちの 犬は とても 元気です。",
+        "うちの 犬は とても うるさいです。",
+        "うちの 犬は とても かわいいです。",
+        "うちの 犬は とても しずかです。"
+      ],
+      "answer": 4,
+      "answer_text": "うちの 犬は とても しずかです。",
+      "order": null,
+      "explanation": "おとなしい＝安静、老实。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "活泼，偏反义"
+        },
+        {
+          "option": 2,
+          "reason": "反义"
+        },
+        {
+          "option": 3,
+          "reason": "乖→可爱 的联想陷阱"
+        }
+      ],
+      "tags": [
+        "近义替换",
+        "形容词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-24",
+      "card_file": "题卡/N4-202512-文字词汇24.md"
+    },
+    {
+      "id": "N4-2025-12-V25",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "用法",
+      "number": 25,
+      "passage_id": null,
+      "stem": "うんてん",
+      "underline": "うんてん",
+      "options": [
+        "この パソコンの うんてんの しかたが わかりますか。",
+        "わたしは 車の うんてんは できません。",
+        "その カメラは 古いので、もう うんてんは できません。",
+        "はやしさんは ピアノの うんてんが じょうずです。"
+      ],
+      "answer": 2,
+      "answer_text": "わたしは 車の うんてんは できません。",
+      "order": null,
+      "explanation": "運転＝开车。电脑说操作、使い方，钢琴说弾く。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "操作／使い方"
+        },
+        {
+          "option": 3,
+          "reason": "使えません"
+        },
+        {
+          "option": 4,
+          "reason": "ピアノを弾く"
+        }
+      ],
+      "tags": [
+        "用法",
+        "中文干扰"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-25",
+      "card_file": "题卡/N4-202512-文字词汇25.md"
+    },
+    {
+      "id": "N4-2025-12-V26",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "用法",
+      "number": 26,
+      "passage_id": null,
+      "stem": "あさい",
+      "underline": "あさい",
+      "options": [
+        "おとうとは わたしより せが あさいです。",
+        "この ガラスは あさいので、われやすいです。",
+        "この プールは あさいですから、子どもも 入って あそべます。",
+        "電話の おとが あさくて、よく 聞こえません。"
+      ],
+      "answer": 3,
+      "answer_text": "この プールは あさいですから、子どもも 入って あそべます。",
+      "order": null,
+      "explanation": "浅い＝（水）浅。个子矮＝低い，玻璃薄＝薄い，声音小＝小さい。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "せが低い"
+        },
+        {
+          "option": 2,
+          "reason": "薄い"
+        },
+        {
+          "option": 4,
+          "reason": "小さい"
+        }
+      ],
+      "tags": [
+        "用法",
+        "形容词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-26",
+      "card_file": "题卡/N4-202512-文字词汇26.md"
+    },
+    {
+      "id": "N4-2025-12-V27",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "用法",
+      "number": 27,
+      "passage_id": null,
+      "stem": "しょうかい",
+      "underline": "しょうかい",
+      "options": [
+        "リーさんが じぶんの 国の たべものを しょうかいして くれました。",
+        "学校に 来なかった 友だちに、しゅくだいを しょうかいして あげました。",
+        "先生に 毎日 はつおんを しょうかいして もらって、じょうずに なりました。",
+        "もりさんに あしたの テストは ちゅうしだと しょうかいして ください。"
+      ],
+      "answer": 1,
+      "answer_text": "リーさんが じぶんの 国の たべものを しょうかいして くれました。",
+      "order": null,
+      "explanation": "紹介＝让人认识某人某物。告诉、教、通知要换词。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "教える／伝える"
+        },
+        {
+          "option": 3,
+          "reason": "直す／教える"
+        },
+        {
+          "option": 4,
+          "reason": "伝える／知らせる"
+        }
+      ],
+      "tags": [
+        "用法",
+        "中文干扰"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-27",
+      "card_file": "题卡/N4-202512-文字词汇27.md"
+    },
+    {
+      "id": "N4-2025-12-V28",
+      "exam": "N4-2025-12",
+      "section": "文字词汇",
+      "group": "用法",
+      "number": 28,
+      "passage_id": null,
+      "stem": "にる",
+      "underline": "にる",
+      "options": [
+        "足に にて いない くつは とても あるきにくいです。",
+        "わたしの いもうとは 母と こえが にて います。",
+        "けっこんするなら、年が にて いる ひとが いいです。",
+        "まだ 9月ですが、今日は とても さむくて、ふゆに にて います。"
+      ],
+      "answer": 2,
+      "answer_text": "わたしの いもうとは 母と こえが にて います。",
+      "order": null,
+      "explanation": "似ている＝（长相、声音）像。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "合う"
+        },
+        {
+          "option": 3,
+          "reason": "近い"
+        },
+        {
+          "option": 4,
+          "reason": "冬のようだ／冬みたいだ"
+        }
+      ],
+      "tags": [
+        "用法",
+        "动词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-01-文字词汇",
+      "block_id": "q-n4v-28",
+      "card_file": "题卡/N4-202512-文字词汇28.md"
+    },
+    {
+      "id": "N4-2025-12-G01",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 1,
+      "passage_id": null,
+      "stem": "バターは ぎゅうにゅう（　）作られます。",
+      "underline": null,
+      "options": [
+        "が",
+        "から",
+        "に",
+        "まで"
+      ],
+      "answer": 2,
+      "answer_text": "から",
+      "order": null,
+      "explanation": "原料看不出用から（made from），材料看得出用で（made of）。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "が 会变成牛奶被做出来"
+        },
+        {
+          "option": 3,
+          "reason": "被动句に 标做事的人"
+        },
+        {
+          "option": 4,
+          "reason": "到……为止"
+        }
+      ],
+      "tags": [
+        "助词",
+        "原料"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": 1,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-01",
+      "card_file": "题卡/N4-202512-语法01.md"
+    },
+    {
+      "id": "N4-2025-12-G02",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 2,
+      "passage_id": null,
+      "stem": "A「きのう デパートへ 行ったんです。」B「何（　）いい ものが ありましたか。」A「ええ、きれいな 色の スカートを 買いました。」",
+      "underline": null,
+      "options": [
+        "か",
+        "は",
+        "も",
+        "を"
+      ],
+      "answer": 1,
+      "answer_text": "か",
+      "order": null,
+      "explanation": "疑问词＋か＝某个（something）。何も 要接否定。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "句子会有两个主干"
+        },
+        {
+          "option": 3,
+          "reason": "何も＋否定＝什么都不，中文'也'的陷阱"
+        },
+        {
+          "option": 4,
+          "reason": "句子会有两个主干"
+        }
+      ],
+      "tags": [
+        "助词",
+        "疑问词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": 3,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-02",
+      "card_file": "题卡/N4-202512-语法02.md"
+    },
+    {
+      "id": "N4-2025-12-G03",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 3,
+      "passage_id": null,
+      "stem": "ねぼうして、やくそくの 時間（　）遅れて しまいました。",
+      "underline": null,
+      "options": [
+        "で",
+        "と",
+        "に",
+        "が"
+      ],
+      "answer": 3,
+      "answer_text": "に",
+      "order": null,
+      "explanation": "時間に遅れる／時間に間に合う，に＝没赶上的那个点。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "で 原因的陷阱，原因是睡过头"
+        },
+        {
+          "option": 2,
+          "reason": "和谁一起"
+        },
+        {
+          "option": 4,
+          "reason": "時間が遅れる＝时间本身推迟"
+        }
+      ],
+      "tags": [
+        "助词",
+        "动词搭配"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": 1,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-03",
+      "card_file": "题卡/N4-202512-语法03.md"
+    },
+    {
+      "id": "N4-2025-12-G04",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 4,
+      "passage_id": null,
+      "stem": "漢字の じゅぎょうでは、いつも 漢字を 10こ（　）教わります。",
+      "underline": null,
+      "options": [
+        "が",
+        "に",
+        "ずつ",
+        "について"
+      ],
+      "answer": 3,
+      "answer_text": "ずつ",
+      "order": null,
+      "explanation": "数量＋ずつ＝每次（at a time）。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "已有を"
+        },
+        {
+          "option": 2,
+          "reason": "数量に 要有单位：1日に3回"
+        },
+        {
+          "option": 4,
+          "reason": "中文'关于'的陷阱"
+        }
+      ],
+      "tags": [
+        "助词",
+        "数量"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-04",
+      "card_file": "题卡/N4-202512-语法04.md"
+    },
+    {
+      "id": "N4-2025-12-G05",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 5,
+      "passage_id": null,
+      "stem": "私は アイスクリームが 大好きです。（　）いちごの アイスクリームが 好きです。",
+      "underline": null,
+      "options": [
+        "とくに",
+        "かならず",
+        "よく",
+        "だんだん"
+      ],
+      "answer": 1,
+      "answer_text": "とくに",
+      "order": null,
+      "explanation": "特に＝尤其（especially），从一类里挑一个。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "必ず 修饰动作"
+        },
+        {
+          "option": 3,
+          "reason": "频率"
+        },
+        {
+          "option": 4,
+          "reason": "要配变化"
+        }
+      ],
+      "tags": [
+        "副词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-05",
+      "card_file": "题卡/N4-202512-语法05.md"
+    },
+    {
+      "id": "N4-2025-12-G06",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 6,
+      "passage_id": null,
+      "stem": "この かばんは（　）し、軽いから、毎日 使って います。",
+      "underline": null,
+      "options": [
+        "じょうぶ",
+        "じょうぶで",
+        "じょうぶな",
+        "じょうぶだ"
+      ],
+      "answer": 4,
+      "answer_text": "じょうぶだ",
+      "order": null,
+      "explanation": "〜し 接普通形，な形容词要带だ：じょうぶだし。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "词干不能接し"
+        },
+        {
+          "option": 2,
+          "reason": "で形本身对，但后面已有し"
+        },
+        {
+          "option": 3,
+          "reason": "な 只修饰名词"
+        }
+      ],
+      "tags": [
+        "接续",
+        "し"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-06",
+      "card_file": "题卡/N4-202512-语法06.md"
+    },
+    {
+      "id": "N4-2025-12-G07",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 7,
+      "passage_id": null,
+      "stem": "冷たい 飲み物を（　）すぎて、おなかが 痛く なりました。",
+      "underline": null,
+      "options": [
+        "飲み",
+        "飲む",
+        "飲んで",
+        "飲んだ"
+      ],
+      "answer": 1,
+      "answer_text": "飲み",
+      "order": null,
+      "explanation": "ます形去ます＋すぎる：飲みすぎる。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "辞书形"
+        },
+        {
+          "option": 3,
+          "reason": "て形"
+        },
+        {
+          "option": 4,
+          "reason": "た形"
+        }
+      ],
+      "tags": [
+        "接续",
+        "すぎる"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-07",
+      "card_file": "题卡/N4-202512-语法07.md"
+    },
+    {
+      "id": "N4-2025-12-G08",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 8,
+      "passage_id": null,
+      "stem": "今朝 さんぽ（　）に、かわいい ねこを 見ました。",
+      "underline": null,
+      "options": [
+        "とき",
+        "ごろ",
+        "間",
+        "中"
+      ],
+      "answer": 4,
+      "answer_text": "中",
+      "order": null,
+      "explanation": "动作名词＋中（ちゅう）直接贴：散歩中に。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "要说散歩のとき"
+        },
+        {
+          "option": 2,
+          "reason": "ごろ 接时刻"
+        },
+        {
+          "option": 3,
+          "reason": "要说散歩の間"
+        }
+      ],
+      "tags": [
+        "接续",
+        "名词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-08",
+      "card_file": "题卡/N4-202512-语法08.md"
+    },
+    {
+      "id": "N4-2025-12-G09",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 9,
+      "passage_id": null,
+      "stem": "べんとうを 作った（　）、家に 忘れました。",
+      "underline": null,
+      "options": [
+        "ので",
+        "のに",
+        "か",
+        "かどうか"
+      ],
+      "answer": 2,
+      "answer_text": "のに",
+      "order": null,
+      "explanation": "のに＝明明……却（带可惜）。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "因果不通"
+        },
+        {
+          "option": 3,
+          "reason": "不确定的事"
+        },
+        {
+          "option": 4,
+          "reason": "不确定的事"
+        }
+      ],
+      "tags": [
+        "接续",
+        "逆接"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-09",
+      "card_file": "题卡/N4-202512-语法09.md"
+    },
+    {
+      "id": "N4-2025-12-G10",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 10,
+      "passage_id": null,
+      "stem": "私の 大学の としょかんは、15さつまで 本が（　）。",
+      "underline": null,
+      "options": [
+        "借ります",
+        "借りるんです",
+        "借りそうです",
+        "借りられます"
+      ],
+      "answer": 4,
+      "answer_text": "借りられます",
+      "order": null,
+      "explanation": "可能形 を→が：本が借りられる。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "要用を"
+        },
+        {
+          "option": 2,
+          "reason": "要用を"
+        },
+        {
+          "option": 3,
+          "reason": "样态说不通"
+        }
+      ],
+      "tags": [
+        "可能形",
+        "助词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-10",
+      "card_file": "题卡/N4-202512-语法10.md"
+    },
+    {
+      "id": "N4-2025-12-G11",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 11,
+      "passage_id": null,
+      "stem": "家の 近くで できる アルバイトを ずっと さがして いましたが、やっと（　）。仕事は あしたからです。",
+      "underline": null,
+      "options": [
+        "見つかります",
+        "見つかりません",
+        "見つかりました",
+        "見つかりませんでした"
+      ],
+      "answer": 3,
+      "answer_text": "見つかりました",
+      "order": null,
+      "explanation": "やっと＋た形＝终于……了。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "时态不对"
+        },
+        {
+          "option": 2,
+          "reason": "否定矛盾"
+        },
+        {
+          "option": 4,
+          "reason": "否定矛盾"
+        }
+      ],
+      "tags": [
+        "时态",
+        "自他动词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-11",
+      "card_file": "题卡/N4-202512-语法11.md"
+    },
+    {
+      "id": "N4-2025-12-G12",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 12,
+      "passage_id": null,
+      "stem": "大山「中田さん、今日の 野球の 試合は どちらが 勝つと 思いますか。」中田「どちらも 強いので、どちらが（　）ですね。」",
+      "underline": null,
+      "options": [
+        "勝っても おかしくない",
+        "勝たないと いけない",
+        "勝たなくても いい",
+        "勝ったほうが いい"
+      ],
+      "answer": 1,
+      "answer_text": "勝っても おかしくない",
+      "order": null,
+      "explanation": "〜てもおかしくない＝谁赢都有可能（预测）。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "必须，是要求"
+        },
+        {
+          "option": 3,
+          "reason": "不赢也行"
+        },
+        {
+          "option": 4,
+          "reason": "建议"
+        }
+      ],
+      "tags": [
+        "句型",
+        "预测"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-12",
+      "card_file": "题卡/N4-202512-语法12.md"
+    },
+    {
+      "id": "N4-2025-12-G13",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文法形式",
+      "number": 13,
+      "passage_id": null,
+      "stem": "父の 仕事の 都合で、来月 東京に（　）。",
+      "underline": null,
+      "options": [
+        "ひっこすことが できました",
+        "ひっこすことに なりました",
+        "ひっこしたところです",
+        "ひっこして いるところです"
+      ],
+      "answer": 2,
+      "answer_text": "ひっこすことに なりました",
+      "order": null,
+      "explanation": "ことになる＝情况定下来（都合で、来月）。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "盼着终于可以"
+        },
+        {
+          "option": 3,
+          "reason": "刚搬完，跟来月矛盾"
+        },
+        {
+          "option": 4,
+          "reason": "正在搬，跟来月矛盾"
+        }
+      ],
+      "tags": [
+        "句型",
+        "ことになる"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-13",
+      "card_file": "题卡/N4-202512-语法13.md"
+    },
+    {
+      "id": "N4-2025-12-G14",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文の組み立て",
+      "number": 14,
+      "passage_id": null,
+      "stem": "あした、高校 ＿＿ ＿＿ ★ ＿＿ に 会う 予定です。",
+      "underline": null,
+      "options": [
+        "せんぱい",
+        "10時",
+        "と",
+        "の"
+      ],
+      "answer": 3,
+      "answer_text": "と",
+      "order": [
+        4,
+        1,
+        3,
+        2
+      ],
+      "explanation": "高校の先輩と★10時に会う（4→1→3→2）。",
+      "distractors": [],
+      "tags": [
+        "排序",
+        "助词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-14",
+      "card_file": "题卡/N4-202512-语法14.md"
+    },
+    {
+      "id": "N4-2025-12-G15",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文の組み立て",
+      "number": 15,
+      "passage_id": null,
+      "stem": "「これは、日本で 10年間 日本料理を 勉強した タイ人 ＿＿ ＿＿ ★ ＿＿ 本です。」",
+      "underline": null,
+      "options": [
+        "の",
+        "によって",
+        "日本料理",
+        "書かれた"
+      ],
+      "answer": 3,
+      "answer_text": "日本料理",
+      "order": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "explanation": "タイ人によって書かれた★日本料理の本（2→4→3→1）。",
+      "distractors": [],
+      "tags": [
+        "排序",
+        "被动"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-15",
+      "card_file": "题卡/N4-202512-语法15.md"
+    },
+    {
+      "id": "N4-2025-12-G16",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文の組み立て",
+      "number": 16,
+      "passage_id": null,
+      "stem": "私は いつも コーヒーは ＿＿ ＿＿ ★ ＿＿ コーヒーも 飲みたく なる。",
+      "underline": null,
+      "options": [
+        "ときどき",
+        "さとうを 入れないで",
+        "あまい",
+        "飲むが"
+      ],
+      "answer": 1,
+      "answer_text": "ときどき",
+      "order": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "explanation": "さとうを入れないで飲むが★ときどきあまいコーヒーも（2→4→1→3）。",
+      "distractors": [],
+      "tags": [
+        "排序",
+        "转折"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-16",
+      "card_file": "题卡/N4-202512-语法16.md"
+    },
+    {
+      "id": "N4-2025-12-G17",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文の組み立て",
+      "number": 17,
+      "passage_id": null,
+      "stem": "山下「森さん、ちょっと そうだんしたいことが あるんですが、あした 時間が ありますか。」森「ええ。4時まで ＿＿ ＿＿ ★ ＿＿ ですよ。」",
+      "underline": null,
+      "options": [
+        "だいじょうぶ",
+        "でも",
+        "だったら",
+        "いつ"
+      ],
+      "answer": 2,
+      "answer_text": "でも",
+      "order": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "explanation": "4時までだったらいつ★でもだいじょうぶ（3→4→2→1）。",
+      "distractors": [],
+      "tags": [
+        "排序",
+        "疑问词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-17",
+      "card_file": "题卡/N4-202512-语法17.md"
+    },
+    {
+      "id": "N4-2025-12-G18",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文章の文法",
+      "number": 18,
+      "passage_id": "G18",
+      "stem": "ともだちは 毎日 野菜ジュースを 作って（18）。",
+      "underline": null,
+      "options": [
+        "飲んで いるそうです",
+        "飲みそうです",
+        "飲んだと 思います",
+        "飲もうと 思って います"
+      ],
+      "answer": 1,
+      "answer_text": "飲んで いるそうです",
+      "order": null,
+      "explanation": "普通形＋そうだ＝听说（传闻）。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "样态 看起来要"
+        },
+        {
+          "option": 3,
+          "reason": "过去一次的猜测"
+        },
+        {
+          "option": 4,
+          "reason": "打算，一般说自己"
+        }
+      ],
+      "tags": [
+        "文章填空",
+        "そうだ"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-18",
+      "card_file": "题卡/N4-202512-语法18.md"
+    },
+    {
+      "id": "N4-2025-12-G19",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文章の文法",
+      "number": 19,
+      "passage_id": "G18",
+      "stem": "それで、ともだちに 作り方を（19）。",
+      "underline": null,
+      "options": [
+        "聞かれました",
+        "聞かせました",
+        "教えて あげました",
+        "教えて もらいました"
+      ],
+      "answer": 4,
+      "answer_text": "教えて もらいました",
+      "order": null,
+      "explanation": "ともだちに教えてもらう：我从朋友那里得到教。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "被问，方向反"
+        },
+        {
+          "option": 2,
+          "reason": "让听"
+        },
+        {
+          "option": 3,
+          "reason": "我教朋友，方向反"
+        }
+      ],
+      "tags": [
+        "文章填空",
+        "授受"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-19",
+      "card_file": "题卡/N4-202512-语法19.md"
+    },
+    {
+      "id": "N4-2025-12-G20",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文章の文法",
+      "number": 20,
+      "passage_id": "G18",
+      "stem": "はじめは、ともだち（20）同じ ジュースを 作って いました。",
+      "underline": null,
+      "options": [
+        "は",
+        "も",
+        "と",
+        "に"
+      ],
+      "answer": 3,
+      "answer_text": "と",
+      "order": null,
+      "explanation": "〜と同じ；〜と違う。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "主语成了朋友"
+        },
+        {
+          "option": 2,
+          "reason": "主语成了朋友"
+        },
+        {
+          "option": 4,
+          "reason": "同じ 固定用と"
+        }
+      ],
+      "tags": [
+        "文章填空",
+        "助词"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-20",
+      "card_file": "题卡/N4-202512-语法20.md"
+    },
+    {
+      "id": "N4-2025-12-G21",
+      "exam": "N4-2025-12",
+      "section": "语法",
+      "group": "文章の文法",
+      "number": 21,
+      "passage_id": "G18",
+      "stem": "かんたんに 作れるので、みなさんも（21）。",
+      "underline": null,
+      "options": [
+        "作っても いいですか",
+        "作って みませんか",
+        "作ることに なります",
+        "作るように なりました"
+      ],
+      "answer": 2,
+      "answer_text": "作って みませんか",
+      "order": null,
+      "explanation": "〜てみませんか＝邀请读者试试。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "请求许可"
+        },
+        {
+          "option": 3,
+          "reason": "像通知"
+        },
+        {
+          "option": 4,
+          "reason": "自己的变化"
+        }
+      ],
+      "tags": [
+        "文章填空",
+        "邀请"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-02-语法",
+      "block_id": "q-n4g-21",
+      "card_file": "题卡/N4-202512-语法21.md"
+    },
+    {
+      "id": "N4-2025-12-R22",
+      "exam": "N4-2025-12",
+      "section": "读解",
+      "group": "内容理解（短文）",
+      "number": 22,
+      "passage_id": "R22",
+      "stem": "ちょっと 面白い 魚料理の 店に ついて、合って いる ものは どれですか。",
+      "underline": null,
+      "options": [
+        "店で 作って もらえる 料理は、さしみと 天ぷらだけです。",
+        "店で 料理を 頼みたい 人は、店の 中の 池で 魚を 釣らなければ なりません。",
+        "客は、自分が 店の 中の 池で 釣った 魚で、好きな 料理を 作って もらえます。",
+        "客は、自分で 釣った 魚を 持って、店に 行けば、料理の 値段が 安く なります。"
+      ],
+      "answer": 3,
+      "answer_text": "客は、自分が 店の 中の 池で 釣った 魚で、好きな 料理を 作って もらえます。",
+      "order": null,
+      "explanation": "釣った魚は、好きな料理にしてもらえる。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "など 改成 だけ"
+        },
+        {
+          "option": 2,
+          "reason": "できる 改成 なければならない"
+        },
+        {
+          "option": 4,
+          "reason": "店内的池子换成自己带去"
+        }
+      ],
+      "tags": [
+        "读解",
+        "例子当全部"
+      ],
+      "certain": true,
+      "note": "原文第二句来源页显示为「客に まず」，本文按「客は まず」录入",
+      "user_choice": null,
+      "doc": "N4真题-2025-12-03-读解",
+      "block_id": "q-n4r-22",
+      "card_file": "题卡/N4-202512-读解22.md"
+    },
+    {
+      "id": "N4-2025-12-R23",
+      "exam": "N4-2025-12",
+      "section": "读解",
+      "group": "内容理解（短文）",
+      "number": 23,
+      "passage_id": "R23",
+      "stem": "この メモを 見て、石山部長は 何を しなければ なりませんか。",
+      "underline": null,
+      "options": [
+        "今日の 16時までに、川野さんに 電話します。",
+        "今日の 16時から、川野さんと 出かけます。",
+        "あしたの 15時までに、川野さんに 電話します。",
+        "あしたの 15時から、川野さんと 会議に 出ます。"
+      ],
+      "answer": 1,
+      "answer_text": "今日の 16時までに、川野さんに 電話します。",
+      "order": null,
+      "explanation": "川野16時出门，出门前要电话。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "出门的是川野"
+        },
+        {
+          "option": 3,
+          "reason": "明天15时是会议"
+        },
+        {
+          "option": 4,
+          "reason": "先要打电话"
+        }
+      ],
+      "tags": [
+        "读解",
+        "时间"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-03-读解",
+      "block_id": "q-n4r-23",
+      "card_file": "题卡/N4-202512-读解23.md"
+    },
+    {
+      "id": "N4-2025-12-R24",
+      "exam": "N4-2025-12",
+      "section": "读解",
+      "group": "内容理解（短文）",
+      "number": 24,
+      "passage_id": "R24",
+      "stem": "旅行に 行きやすく なったと ありますが、どうしてですか。",
+      "underline": null,
+      "options": [
+        "ペットの 犬を 連れて いくのを やめたから",
+        "ペットの 犬を 家に 置いて いきやすく なったから",
+        "ペットの 犬を 連れて いけるように なったから",
+        "ペットの 犬が ホテルに 泊まることに 慣れたから"
+      ],
+      "answer": 3,
+      "answer_text": "ペットの 犬を 連れて いけるように なったから",
+      "order": null,
+      "explanation": "でも后面：能和宠物同住的酒店变多了。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "正相反"
+        },
+        {
+          "option": 2,
+          "reason": "原文说难，没说变容易"
+        },
+        {
+          "option": 4,
+          "reason": "原文没写"
+        }
+      ],
+      "tags": [
+        "读解",
+        "原因"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-03-读解",
+      "block_id": "q-n4r-24",
+      "card_file": "题卡/N4-202512-读解24.md"
+    },
+    {
+      "id": "N4-2025-12-R25",
+      "exam": "N4-2025-12",
+      "section": "读解",
+      "group": "内容理解（中文）",
+      "number": 25,
+      "passage_id": "R25",
+      "stem": "①いつか 日本に 行って みたいと 思って いたのは、なぜですか。",
+      "underline": null,
+      "options": [
+        "子どもの ときに アニメで 見た 生活を 自分も して みたかったから",
+        "子どもの ときに 日本で して いた 生活を もう一度 したかったから",
+        "春子さんから 聞いた 日本の 生活を 自分も して みたかったから",
+        "春子さんが 「夏休みに うちに 来ませんか。」と 言ったから"
+      ],
+      "answer": 1,
+      "answer_text": "子どもの ときに アニメで 見た 生活を 自分も して みたかったから",
+      "order": null,
+      "explanation": "画线句前面：动画里的和食、泡澡，自己国家没有。",
+      "distractors": [
+        {
+          "option": 2,
+          "reason": "没在日本生活过"
+        },
+        {
+          "option": 3,
+          "reason": "认识春子是去年，时间反了"
+        },
+        {
+          "option": 4,
+          "reason": "是去成的原因"
+        }
+      ],
+      "tags": [
+        "读解",
+        "画线原因"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-03-读解",
+      "block_id": "q-n4r-25",
+      "card_file": "题卡/N4-202512-读解25.md"
+    },
+    {
+      "id": "N4-2025-12-R26",
+      "exam": "N4-2025-12",
+      "section": "读解",
+      "group": "内容理解（中文）",
+      "number": 26,
+      "passage_id": "R25",
+      "stem": "春子さんたちは、いつもは どんな 生活を して いますか。",
+      "underline": null,
+      "options": [
+        "毎日 和食を 食べて、毎日 風呂に 入る 生活",
+        "毎日 和食を 食べるが、風呂より シャワーを 使うことが 多い 生活",
+        "和食は あまり 食べないが、風呂には 毎日 入る 生活",
+        "和食は あまり 食べないし、風呂より シャワーを 使うことが 多い 生活"
+      ],
+      "answer": 4,
+      "answer_text": "和食は あまり 食べないし、風呂より シャワーを 使うことが 多い 生活",
+      "order": null,
+      "explanation": "和食はあまり食べないし、シャワーのほうが多い。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "作者住那周的样子，不是平时"
+        },
+        {
+          "option": 2,
+          "reason": "只对一半"
+        },
+        {
+          "option": 3,
+          "reason": "只对一半"
+        }
+      ],
+      "tags": [
+        "读解",
+        "平时与特例"
+      ],
+      "certain": true,
+      "note": "选项2来源页显示为「食べるか」，按「食べるが」录入，不影响答案",
+      "user_choice": null,
+      "doc": "N4真题-2025-12-03-读解",
+      "block_id": "q-n4r-26",
+      "card_file": "题卡/N4-202512-读解26.md"
+    },
+    {
+      "id": "N4-2025-12-R27",
+      "exam": "N4-2025-12",
+      "section": "读解",
+      "group": "内容理解（中文）",
+      "number": 27,
+      "passage_id": "R25",
+      "stem": "②うれしく なりましたと ありますが、どうして うれしく なりましたか。",
+      "underline": null,
+      "options": [
+        "春子さんたちも 「日本の 生活」が 好きなのだと 知ったから",
+        "春子さんたちが 「私」の 国の 生活に 興味を 持って いると 知ったから",
+        "春子さんたちが 「私」を 本当の 家族みたいだと 思って いると 知ったから",
+        "春子さんたちが 「私」を 喜ばせるために 特別な ことを して いたと 知ったから"
+      ],
+      "answer": 4,
+      "answer_text": "春子さんたちが 「私」を 喜ばせるために 特別な ことを して いたと 知ったから",
+      "order": null,
+      "explanation": "前一句：为了让我高兴，做了平时不做的日本生活。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "正相反"
+        },
+        {
+          "option": 2,
+          "reason": "原文没写"
+        },
+        {
+          "option": 3,
+          "reason": "原文没写，合理但无依据"
+        }
+      ],
+      "tags": [
+        "读解",
+        "画线原因"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-03-读解",
+      "block_id": "q-n4r-27",
+      "card_file": "题卡/N4-202512-读解27.md"
+    },
+    {
+      "id": "N4-2025-12-R28",
+      "exam": "N4-2025-12",
+      "section": "读解",
+      "group": "情報検索",
+      "number": 28,
+      "passage_id": "R28",
+      "stem": "ボレスさんは 西山先生の クラスに 行きたいです。グループで、景色の 絵が 習える クラスが いいです。ボレスさんは どの クラスに 行きますか。",
+      "underline": null,
+      "options": [
+        "Aクラス",
+        "Cクラス",
+        "Dクラス",
+        "Eクラス"
+      ],
+      "answer": 2,
+      "answer_text": "Cクラス",
+      "order": null,
+      "explanation": "西山→A C E；小组→A C；风景→C。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "画人和物"
+        },
+        {
+          "option": 3,
+          "reason": "老师是青田"
+        },
+        {
+          "option": 4,
+          "reason": "一对一"
+        }
+      ],
+      "tags": [
+        "读解",
+        "找信息"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-03-读解",
+      "block_id": "q-n4r-28",
+      "card_file": "题卡/N4-202512-读解28.md"
+    },
+    {
+      "id": "N4-2025-12-R29",
+      "exam": "N4-2025-12",
+      "section": "读解",
+      "group": "情報検索",
+      "number": 29,
+      "passage_id": "R28",
+      "stem": "フォエさんは 土曜日の 午前の クラスに 行きたいです。料金は 15,000円以下の クラスが いいです。フォエさんが 選べる クラスは どれですか。",
+      "underline": null,
+      "options": [
+        "Aクラス、Bクラス、Cクラス、Dクラス",
+        "Aクラス、Dクラス",
+        "Bクラス、Cクラス",
+        "Aクラス、Dクラス、Fクラス"
+      ],
+      "answer": 2,
+      "answer_text": "Aクラス、Dクラス",
+      "order": null,
+      "explanation": "土曜午前→A D F；15000以下→A D。",
+      "distractors": [
+        {
+          "option": 1,
+          "reason": "没看上午下午"
+        },
+        {
+          "option": 3,
+          "reason": "B C是星期六下午"
+        },
+        {
+          "option": 4,
+          "reason": "F 20000円"
+        }
+      ],
+      "tags": [
+        "读解",
+        "找信息"
+      ],
+      "certain": true,
+      "note": null,
+      "user_choice": null,
+      "doc": "N4真题-2025-12-03-读解",
+      "block_id": "q-n4r-28",
+      "card_file": "题卡/N4-202512-读解29.md"
+    }
+  ]
+}
