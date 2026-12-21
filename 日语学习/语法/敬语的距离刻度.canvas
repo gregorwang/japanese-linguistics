@@ -1,0 +1,383 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 敬语的距离刻度\n左边近，右边远。四把尺子一起推。\n深讲：[[敬语与语用：说话就是在调距离]]",
+   "x": -80,
+   "y": -460,
+   "width": 600,
+   "height": 140,
+   "color": "6"
+  },
+  {
+   "id": "语体",
+   "type": "text",
+   "text": "**语体**",
+   "x": -560,
+   "y": -240,
+   "width": 180,
+   "height": 110,
+   "color": "5"
+  },
+  {
+   "id": "语体0",
+   "type": "text",
+   "text": "ちょっと待って\n普通体・タメ口",
+   "x": -320,
+   "y": -240,
+   "width": 280,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "语体1",
+   "type": "text",
+   "text": "待ってください\nです・ます",
+   "x": 0,
+   "y": -240,
+   "width": 280,
+   "height": 110
+  },
+  {
+   "id": "语体2",
+   "type": "text",
+   "text": "少々お待ちください\n尊敬语",
+   "x": 320,
+   "y": -240,
+   "width": 280,
+   "height": 110
+  },
+  {
+   "id": "语体3",
+   "type": "text",
+   "text": "お待ちいただけますでしょうか\n尊敬＋问句＋でしょうか",
+   "x": 640,
+   "y": -240,
+   "width": 280,
+   "height": 110,
+   "color": "1"
+  },
+  {
+   "id": "称呼",
+   "type": "text",
+   "text": "**称呼**",
+   "x": -560,
+   "y": -70,
+   "width": 180,
+   "height": 110,
+   "color": "5"
+  },
+  {
+   "id": "称呼0",
+   "type": "text",
+   "text": "呼び捨て・あだ名\nスバル",
+   "x": -320,
+   "y": -70,
+   "width": 280,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "称呼1",
+   "type": "text",
+   "text": "〜ちゃん・〜くん\nスバルくん",
+   "x": 0,
+   "y": -70,
+   "width": 280,
+   "height": 110
+  },
+  {
+   "id": "称呼2",
+   "type": "text",
+   "text": "〜さん\nナツキさん",
+   "x": 320,
+   "y": -70,
+   "width": 280,
+   "height": 110
+  },
+  {
+   "id": "称呼3",
+   "type": "text",
+   "text": "〜様・〜殿・职位\nエミリア様・スバル殿・部長",
+   "x": 640,
+   "y": -70,
+   "width": 280,
+   "height": 110,
+   "color": "1"
+  },
+  {
+   "id": "二人称",
+   "type": "text",
+   "text": "**\"你\"**",
+   "x": -560,
+   "y": 100,
+   "width": 180,
+   "height": 110,
+   "color": "5"
+  },
+  {
+   "id": "二人称0",
+   "type": "text",
+   "text": "お前・てめえ・貴様\n（骂人或很熟）",
+   "x": -320,
+   "y": 100,
+   "width": 280,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "二人称1",
+   "type": "text",
+   "text": "君\n（温柔、有点距离）",
+   "x": 0,
+   "y": 100,
+   "width": 280,
+   "height": 110
+  },
+  {
+   "id": "二人称2",
+   "type": "text",
+   "text": "あなた\n（不知道名字、推远）",
+   "x": 320,
+   "y": 100,
+   "width": 280,
+   "height": 110
+  },
+  {
+   "id": "二人称3",
+   "type": "text",
+   "text": "不说\"你\"\n部長は…・田中さんは…",
+   "x": 640,
+   "y": 100,
+   "width": 280,
+   "height": 110,
+   "color": "1"
+  },
+  {
+   "id": "自称",
+   "type": "text",
+   "text": "**自称**",
+   "x": -560,
+   "y": 270,
+   "width": 180,
+   "height": 110,
+   "color": "5"
+  },
+  {
+   "id": "自称0",
+   "type": "text",
+   "text": "俺・あたし・うち\n（很熟）",
+   "x": -320,
+   "y": 270,
+   "width": 280,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "自称1",
+   "type": "text",
+   "text": "僕\n（温和）",
+   "x": 0,
+   "y": 270,
+   "width": 280,
+   "height": 110
+  },
+  {
+   "id": "自称2",
+   "type": "text",
+   "text": "私\n（万能）",
+   "x": 320,
+   "y": 270,
+   "width": 280,
+   "height": 110
+  },
+  {
+   "id": "自称3",
+   "type": "text",
+   "text": "わたくし・弊社\n（正式、对外）",
+   "x": 640,
+   "y": 270,
+   "width": 280,
+   "height": 110,
+   "color": "1"
+  },
+  {
+   "id": "shift1",
+   "type": "text",
+   "text": "**敬 → 平（一句）**\n真心漏出来\n雷姆「…似合わない」\n菲伦「二度とそんなこと言わないで」📖",
+   "x": -320,
+   "y": 460,
+   "width": 420,
+   "height": 170,
+   "color": "3"
+  },
+  {
+   "id": "shift2",
+   "type": "text",
+   "text": "**平 → 敬**\n冷下来、划界限、通知\n爱蜜莉雅「残ってもらいます」\n「そうですか」「結構です」",
+   "x": 200,
+   "y": 460,
+   "width": 420,
+   "height": 170,
+   "color": "2"
+  },
+  {
+   "id": "shift3",
+   "type": "text",
+   "text": "**内外翻转**\n对同事：田中部長はいらっしゃいません\n对客户：田中は席を外しております",
+   "x": 720,
+   "y": 460,
+   "width": 420,
+   "height": 170
+  },
+  {
+   "id": "decay",
+   "type": "text",
+   "text": "**敬意递减**\n貴様・お前・てめえ・君・あなた\n原来都是敬称，用久了往左滑",
+   "x": 720,
+   "y": -460,
+   "width": 420,
+   "height": 140,
+   "color": "2"
+  }
+ ],
+ "edges": [
+  {
+   "id": "语体-语体0",
+   "fromNode": "语体",
+   "fromSide": "right",
+   "toNode": "语体0",
+   "toSide": "left"
+  },
+  {
+   "id": "语体0-语体1",
+   "fromNode": "语体0",
+   "fromSide": "right",
+   "toNode": "语体1",
+   "toSide": "left"
+  },
+  {
+   "id": "语体1-语体2",
+   "fromNode": "语体1",
+   "fromSide": "right",
+   "toNode": "语体2",
+   "toSide": "left"
+  },
+  {
+   "id": "语体2-语体3",
+   "fromNode": "语体2",
+   "fromSide": "right",
+   "toNode": "语体3",
+   "toSide": "left"
+  },
+  {
+   "id": "称呼-称呼0",
+   "fromNode": "称呼",
+   "fromSide": "right",
+   "toNode": "称呼0",
+   "toSide": "left"
+  },
+  {
+   "id": "称呼0-称呼1",
+   "fromNode": "称呼0",
+   "fromSide": "right",
+   "toNode": "称呼1",
+   "toSide": "left"
+  },
+  {
+   "id": "称呼1-称呼2",
+   "fromNode": "称呼1",
+   "fromSide": "right",
+   "toNode": "称呼2",
+   "toSide": "left"
+  },
+  {
+   "id": "称呼2-称呼3",
+   "fromNode": "称呼2",
+   "fromSide": "right",
+   "toNode": "称呼3",
+   "toSide": "left"
+  },
+  {
+   "id": "二人称-二人称0",
+   "fromNode": "二人称",
+   "fromSide": "right",
+   "toNode": "二人称0",
+   "toSide": "left"
+  },
+  {
+   "id": "二人称0-二人称1",
+   "fromNode": "二人称0",
+   "fromSide": "right",
+   "toNode": "二人称1",
+   "toSide": "left"
+  },
+  {
+   "id": "二人称1-二人称2",
+   "fromNode": "二人称1",
+   "fromSide": "right",
+   "toNode": "二人称2",
+   "toSide": "left"
+  },
+  {
+   "id": "二人称2-二人称3",
+   "fromNode": "二人称2",
+   "fromSide": "right",
+   "toNode": "二人称3",
+   "toSide": "left"
+  },
+  {
+   "id": "自称-自称0",
+   "fromNode": "自称",
+   "fromSide": "right",
+   "toNode": "自称0",
+   "toSide": "left"
+  },
+  {
+   "id": "自称0-自称1",
+   "fromNode": "自称0",
+   "fromSide": "right",
+   "toNode": "自称1",
+   "toSide": "left"
+  },
+  {
+   "id": "自称1-自称2",
+   "fromNode": "自称1",
+   "fromSide": "right",
+   "toNode": "自称2",
+   "toSide": "left"
+  },
+  {
+   "id": "自称2-自称3",
+   "fromNode": "自称2",
+   "fromSide": "right",
+   "toNode": "自称3",
+   "toSide": "left"
+  },
+  {
+   "id": "s1",
+   "fromNode": "语体3",
+   "fromSide": "bottom",
+   "toNode": "shift1",
+   "toSide": "top",
+   "label": "往左跳一格"
+  },
+  {
+   "id": "s2",
+   "fromNode": "语体0",
+   "fromSide": "bottom",
+   "toNode": "shift2",
+   "toSide": "top",
+   "label": "往右跳一格"
+  },
+  {
+   "id": "s3",
+   "fromNode": "二人称0",
+   "fromSide": "top",
+   "toNode": "decay",
+   "toSide": "left",
+   "label": "滑下来的词"
+  }
+ ]
+}
