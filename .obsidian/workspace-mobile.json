@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "日语学习/首页.md",
-                "mode": "source",
+                "file": "日语学习/语言学专题/中文的动词在日语里不一定是动词.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "首页"
+              "title": "中文的动词在日语里不一定是动词"
             }
           }
         ]
@@ -117,7 +117,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "日语学习/语言学专题/用认知视角看日语语法.md",
+            "file": "日语学习/语言学专题/中文的动词在日语里不一定是动词.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -185,8 +185,24 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "d9e2b7806214493b",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "英语学习/语言学专题/OpenAI早期邮件里怎么客气地吵架.md",
+    "英语学习/知识卡片/Token agreement (agree with the feeling).md",
+    "英语学习/知识卡片/To be clear (metadiscourse).md",
+    "英语学习/知识卡片/Subject drop in emails (Sounds good).md",
+    "英语学习/知识卡片/Questions that accuse.md",
+    "英语学习/知识卡片/Praise before but.md",
+    "英语学习/知识卡片/Positive and negative face.md",
+    "英语学习/知识卡片/Inclusive and exclusive we.md",
+    "英语学习/知识卡片/I wish it were otherwise (regret softener).md",
+    "英语学习/知识卡片/Email shorthand (lmk, fwiw, on it).md",
+    "英语学习/知识卡片/Either-or framing.md",
+    "英语学习/知识卡片/Confession before criticism.md",
+    "日语学习/首页.md",
+    "英语学习/知识卡片/Blame the structure, not the person.md",
+    "英语学习/知识卡片/Bald on record.md",
+    "日语学习/语言学专题/中文的动词在日语里不一定是动词.md",
     "英语学习/语言学专题/英语拼写为什么不按读音.md",
     "英语学习/语言学专题/经济学人为什么难读.md",
     "英语学习/知识卡片/Why ice and have end in e.md",
@@ -197,22 +213,6 @@
     "英语学习/知识卡片/Soft c and g.md",
     "英语学习/知识卡片/Silent letters were once spoken (knight).md",
     "英语学习/知识卡片/Silent letters come back (sign and signature).md",
-    "英语学习/知识卡片/Schwa and unstressed vowels.md",
-    "英语学习/知识卡片/Ring composition.md",
-    "英语学习/知识卡片/Reporting verbs and stance.md",
-    "英语学习/知识卡片/Printing froze the spelling.md",
-    "英语学习/知识卡片/Premodifier stacks (hyphenated compounds).md",
-    "英语学习/知识卡片/Parentheticals and dashes.md",
-    "英语学习/知识卡片/O for u (come love son).md",
-    "英语学习/知识卡片/Noun-verb stress pairs (record).md",
-    "英语学习/知识卡片/Norman scribes (qu ou ch).md",
-    "英语学习/知识卡片/Nominalisation.md",
-    "英语学习/知识卡片/Magic e and double consonants.md",
-    "英语学习/知识卡片/Long-short pairs (divine and divinity).md",
-    "英语学习/知识卡片/Litotes and understatement.md",
-    "英语学习/知识卡片/Latin respellings (debt and doubt).md",
-    "英语学习/知识卡片/Katakana keeps the old vowels.md",
-    "英语学习/知识卡片/Imperative plus and (step down and).md",
     "日语学习/语法/词性位置地图.canvas",
     "日语学习/学习方法",
     "英语学习/语言学专题",
