@@ -4,7 +4,7 @@ kind: 词汇
 aliases: ["词汇三层", "kingly royal regal", "语体", "register"]
 level: CET-6 → IELTS
 source: "[[用类型学看英语]]"
-also_in: []
+also_in: ["[[经济学人为什么难读]]"]
 created: 2026-12-17
 tags: [英语学习/知识卡片]
 ---
@@ -19,5 +19,9 @@ tags: [英语学习/知识卡片]
 ![[用类型学看英语#^layer-entyp-2]]
 
 ![[用类型学看英语#^layer-entyp-1]]
+
+外刊故意混用三层词（spat、highfalutin 和 accompanied 同句）：
+
+![[经济学人为什么难读#^register-econ0919-1]]
 
 深讲：[[用类型学看英语]]

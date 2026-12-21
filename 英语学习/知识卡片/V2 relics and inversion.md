@@ -4,7 +4,7 @@ kind: 语法
 aliases: ["倒装", "动词第二位", "Never have I", "Here comes the bus"]
 level: CET-6 → IELTS
 source: "[[用类型学看英语]]"
-also_in: []
+also_in: ["[[经济学人为什么难读]]"]
 created: 2026-12-17
 tags: [英语学习/知识卡片]
 ---
@@ -17,5 +17,9 @@ tags: [英语学习/知识卡片]
 > *Inversion after never, not only, hardly is a leftover of the old verb-second rule.*
 
 ![[用类型学看英语#^v2-entyp-1]]
+
+外刊里的否定倒装（经济学人 2026-09-19）：
+
+![[经济学人为什么难读#^inv-econ0919-1]]
 
 深讲：[[用类型学看英语]]
