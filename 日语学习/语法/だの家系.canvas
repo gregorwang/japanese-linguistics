@@ -1,0 +1,258 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# だ 的家谱\n一个假名的 だ，压着 に・て・あ・る 四个零件。\n深讲：[[一个假名的だ为什么会变形]]",
+   "x": -80,
+   "y": -420,
+   "width": 520,
+   "height": 140,
+   "color": "6"
+  },
+  {
+   "id": "niari",
+   "type": "text",
+   "text": "**に＋あり**\n奈良・平安\n“在……里”＝是",
+   "x": -560,
+   "y": -200,
+   "width": 260,
+   "height": 110
+  },
+  {
+   "id": "nite",
+   "type": "text",
+   "text": "**に＋て → にて**\n“在……，而且”",
+   "x": 160,
+   "y": -200,
+   "width": 260,
+   "height": 110
+  },
+  {
+   "id": "nari",
+   "type": "text",
+   "text": "**なり**（古典判断词）\nなら・なり／に・なり・**なる**・なれ",
+   "x": -560,
+   "y": 0,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "na",
+   "type": "text",
+   "text": "**な・なら**\n今天 だ 的连体形、假定形\n静か**な**部屋、雨**なら**\n（静か**に** 也是）",
+   "x": -760,
+   "y": 220,
+   "width": 280,
+   "height": 130,
+   "color": "4"
+  },
+  {
+   "id": "naru",
+   "type": "text",
+   "text": "**なる**（化石）\n聖なる・単なる・\nさらなる・〇〇なる人物",
+   "x": -440,
+   "y": 220,
+   "width": 260,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "de1",
+   "type": "text",
+   "text": "**で**（格助词）\n駅で・箸で・病気で\n平安中期起",
+   "x": 0,
+   "y": 0,
+   "width": 260,
+   "height": 110
+  },
+  {
+   "id": "de2",
+   "type": "text",
+   "text": "**で**（だ 的て形）\n学生で、静かで\n日国：なり 的 に＋て",
+   "x": 280,
+   "y": 0,
+   "width": 260,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "dearu",
+   "type": "text",
+   "text": "**にて＋あり → である**\n中世",
+   "x": 560,
+   "y": 0,
+   "width": 260,
+   "height": 110
+  },
+  {
+   "id": "dea",
+   "type": "text",
+   "text": "**であ**\n句尾 る 脱落",
+   "x": 560,
+   "y": 200,
+   "width": 260,
+   "height": 110
+  },
+  {
+   "id": "da",
+   "type": "text",
+   "text": "**だ**\n室町时代 关东\nだろう・だった・で・だ",
+   "x": 320,
+   "y": 400,
+   "width": 260,
+   "height": 120,
+   "color": "4"
+  },
+  {
+   "id": "ja",
+   "type": "text",
+   "text": "**ぢゃ → じゃ**\n京都・大阪（上方）\n老人语「〜じゃ」",
+   "x": 620,
+   "y": 400,
+   "width": 260,
+   "height": 110
+  },
+  {
+   "id": "ya",
+   "type": "text",
+   "text": "**や**\n江户后期 关西\nそうや・やろ・やった",
+   "x": 620,
+   "y": 600,
+   "width": 260,
+   "height": 110
+  },
+  {
+   "id": "dearu2",
+   "type": "text",
+   "text": "**である**\n明治以后的书面语\n吾輩は猫である",
+   "x": 900,
+   "y": 200,
+   "width": 260,
+   "height": 110
+  },
+  {
+   "id": "desu",
+   "type": "text",
+   "text": "**です**\n另一家，来源多说\n（で候？でござります→…→です？）\n江户末到明治成了 だ 的礼貌版",
+   "x": 0,
+   "y": 400,
+   "width": 280,
+   "height": 150,
+   "color": "2"
+  },
+  {
+   "id": "hojuu",
+   "type": "text",
+   "text": "## 补充法\nだ 的表＝两家拼成：\n・だろ・だっ・で・だ ← である 支\n・な・なら ← なり 支\n像英语 is・was・be 来自三个词根",
+   "x": -760,
+   "y": 460,
+   "width": 400,
+   "height": 190,
+   "color": "5"
+  },
+  {
+   "id": "ari",
+   "type": "text",
+   "text": "## 粘 あり 补变形\nに＋あり＝なり\nと＋あり＝たり（堂々たる）\nて＋あり＝たり → た\nず＋あり＝ざり（知られざる）\nく＋あり＝かり（高かった）",
+   "x": -300,
+   "y": 460,
+   "width": 280,
+   "height": 220,
+   "color": "5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "niari",
+   "toNode": "nari",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e1",
+   "fromNode": "nari",
+   "toNode": "na",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e2",
+   "fromNode": "nari",
+   "toNode": "naru",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e3",
+   "fromNode": "nite",
+   "toNode": "de1",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "格助词"
+  },
+  {
+   "id": "e4",
+   "fromNode": "nite",
+   "toNode": "de2",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "判断词"
+  },
+  {
+   "id": "e5",
+   "fromNode": "nite",
+   "toNode": "dearu",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "＋あり"
+  },
+  {
+   "id": "e6",
+   "fromNode": "dearu",
+   "toNode": "dea",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e7",
+   "fromNode": "dea",
+   "toNode": "da",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "关东 e 吞掉"
+  },
+  {
+   "id": "e8",
+   "fromNode": "dea",
+   "toNode": "ja",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "上方 e→y"
+  },
+  {
+   "id": "e9",
+   "fromNode": "ja",
+   "toNode": "ya",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e10",
+   "fromNode": "dearu",
+   "toNode": "dearu2",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "书面留存"
+  },
+  {
+   "id": "edesu",
+   "fromNode": "desu",
+   "toNode": "da",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "后来配成礼貌版"
+  }
+ ]
+}
