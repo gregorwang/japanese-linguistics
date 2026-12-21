@@ -4,7 +4,7 @@ kind: 语言学现象
 aliases: ["曲言法", "轻描淡写", "not bad", "rather different", "英式反说"]
 level: CET-6 → IELTS
 source: "[[经济学人为什么难读]]"
-also_in: []
+also_in: ["[[OpenAI早期邮件里怎么客气地吵架]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -21,3 +21,5 @@ tags: [英语学习/知识卡片]
 日语对照：[[緩叙法]]
 
 深讲：[[经济学人为什么难读]]
+
+![[OpenAI早期邮件里怎么客气地吵架#^understate-oai-1]]
