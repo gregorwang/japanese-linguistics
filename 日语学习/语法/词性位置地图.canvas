@@ -1,0 +1,305 @@
+{
+	"nodes": [
+		{
+			"id": "title",
+			"type": "text",
+			"x": -560,
+			"y": -200,
+			"width": 1120,
+			"height": 110,
+			"color": "6",
+			"text": "## 词性位置地图\n左边站谁 → **这个词** → 右边挂什么。读到生词，先看右边那一格。"
+		},
+		{
+			"id": "hl",
+			"type": "text",
+			"x": -560,
+			"y": -70,
+			"width": 320,
+			"height": 50,
+			"text": "**左边常站什么**"
+		},
+		{
+			"id": "hc",
+			"type": "text",
+			"x": -180,
+			"y": -70,
+			"width": 360,
+			"height": 50,
+			"text": "**词性和长相**"
+		},
+		{
+			"id": "hr",
+			"type": "text",
+			"x": 240,
+			"y": -70,
+			"width": 320,
+			"height": 50,
+			"text": "**右边挂什么**"
+		},
+		{
+			"id": "L0",
+			"type": "text",
+			"x": -560,
+			"y": 0,
+			"width": 320,
+			"height": 130,
+			"text": "この あの 〜の 〜な\nい形容词 动词连体形"
+		},
+		{
+			"id": "C0",
+			"type": "text",
+			"x": -180,
+			"y": 0,
+			"width": 360,
+			"height": 130,
+			"color": "1",
+			"text": "### 名词\n二字汉语 片假名\n〜さ 〜み 动词去ます"
+		},
+		{
+			"id": "R0",
+			"type": "text",
+			"x": 240,
+			"y": 0,
+			"width": 320,
+			"height": 130,
+			"text": "が を は も の だ\nする（汉语词）"
+		},
+		{
+			"id": "L1",
+			"type": "text",
+			"x": -560,
+			"y": 170,
+			"width": 320,
+			"height": 130,
+			"text": "副词\n〜を 〜に 〜で 助词块"
+		},
+		{
+			"id": "C1",
+			"type": "text",
+			"x": -180,
+			"y": 170,
+			"width": 360,
+			"height": 130,
+			"color": "4",
+			"text": "### 动词\nう段结尾\n后面跟 ない た て ます"
+		},
+		{
+			"id": "R1",
+			"type": "text",
+			"x": 240,
+			"y": 170,
+			"width": 320,
+			"height": 130,
+			"text": "ない た て ます\n名词（定语从句）句号"
+		},
+		{
+			"id": "L2",
+			"type": "text",
+			"x": -560,
+			"y": 340,
+			"width": 320,
+			"height": 130,
+			"text": "とても かなり\n〜が 〜は"
+		},
+		{
+			"id": "C2",
+			"type": "text",
+			"x": -180,
+			"y": 340,
+			"width": 360,
+			"height": 130,
+			"color": "3",
+			"text": "### い形容词\n〜い（〜しい 最稳）\n〜っぽい 〜らしい"
+		},
+		{
+			"id": "R2",
+			"type": "text",
+			"x": 240,
+			"y": 340,
+			"width": 320,
+			"height": 130,
+			"text": "名词  く＋动词\nくない かった さ"
+		},
+		{
+			"id": "L3",
+			"type": "text",
+			"x": -560,
+			"y": 510,
+			"width": 320,
+			"height": 130,
+			"text": "とても かなり\n〜が 〜は"
+		},
+		{
+			"id": "C3",
+			"type": "text",
+			"x": -180,
+			"y": 510,
+			"width": 360,
+			"height": 130,
+			"color": "5",
+			"text": "### な形容词\n二字汉语 和语三四拍\n〜的 〜げ 〜そう"
+		},
+		{
+			"id": "R3",
+			"type": "text",
+			"x": 240,
+			"y": 510,
+			"width": 320,
+			"height": 130,
+			"text": "な＋名词  に＋动词\nだ  で"
+		},
+		{
+			"id": "L4",
+			"type": "text",
+			"x": -560,
+			"y": 680,
+			"width": 320,
+			"height": 130,
+			"text": "句首\n主语 宾语后面"
+		},
+		{
+			"id": "C4",
+			"type": "text",
+			"x": -180,
+			"y": 680,
+			"width": 360,
+			"height": 130,
+			"color": "6",
+			"text": "### 副词\nABAB AっBり\n〜に 〜と  決して 思わず"
+		},
+		{
+			"id": "R4",
+			"type": "text",
+			"x": 240,
+			"y": 680,
+			"width": 320,
+			"height": 130,
+			"text": "动词  形容词\n不挂格助词 不变形"
+		},
+		{
+			"id": "L5",
+			"type": "text",
+			"x": -560,
+			"y": 850,
+			"width": 320,
+			"height": 130,
+			"text": "句首  助词后面"
+		},
+		{
+			"id": "C5",
+			"type": "text",
+			"x": -180,
+			"y": 850,
+			"width": 360,
+			"height": 130,
+			"color": "2",
+			"text": "### 连体词\nこの類  大きな\nある とある 去る 来る"
+		},
+		{
+			"id": "R5",
+			"type": "text",
+			"x": 240,
+			"y": 850,
+			"width": 320,
+			"height": 130,
+			"text": "一定是名词\n不当谓语 不变形"
+		},
+		{
+			"id": "note",
+			"type": "text",
+			"x": -560,
+			"y": 1020,
+			"width": 1120,
+			"height": 120,
+			"color": "4",
+			"text": "**不会出现的位置**：副词不挂格助词、不在动词右边；な形容词不直接贴名词（要 な）；连体词不当谓语；名词不直接贴动词（今日 全部 这种时间数量名词除外）。\n深讲：[[不认识的词也能判断词性]]"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0a",
+			"fromNode": "L0",
+			"fromSide": "right",
+			"toNode": "C0",
+			"toSide": "left"
+		},
+		{
+			"id": "e0b",
+			"fromNode": "C0",
+			"fromSide": "right",
+			"toNode": "R0",
+			"toSide": "left"
+		},
+		{
+			"id": "e1a",
+			"fromNode": "L1",
+			"fromSide": "right",
+			"toNode": "C1",
+			"toSide": "left"
+		},
+		{
+			"id": "e1b",
+			"fromNode": "C1",
+			"fromSide": "right",
+			"toNode": "R1",
+			"toSide": "left"
+		},
+		{
+			"id": "e2a",
+			"fromNode": "L2",
+			"fromSide": "right",
+			"toNode": "C2",
+			"toSide": "left"
+		},
+		{
+			"id": "e2b",
+			"fromNode": "C2",
+			"fromSide": "right",
+			"toNode": "R2",
+			"toSide": "left"
+		},
+		{
+			"id": "e3a",
+			"fromNode": "L3",
+			"fromSide": "right",
+			"toNode": "C3",
+			"toSide": "left"
+		},
+		{
+			"id": "e3b",
+			"fromNode": "C3",
+			"fromSide": "right",
+			"toNode": "R3",
+			"toSide": "left"
+		},
+		{
+			"id": "e4a",
+			"fromNode": "L4",
+			"fromSide": "right",
+			"toNode": "C4",
+			"toSide": "left"
+		},
+		{
+			"id": "e4b",
+			"fromNode": "C4",
+			"fromSide": "right",
+			"toNode": "R4",
+			"toSide": "left"
+		},
+		{
+			"id": "e5a",
+			"fromNode": "L5",
+			"fromSide": "right",
+			"toNode": "C5",
+			"toSide": "left"
+		},
+		{
+			"id": "e5b",
+			"fromNode": "C5",
+			"fromSide": "right",
+			"toNode": "R5",
+			"toSide": "left"
+		}
+	]
+}
