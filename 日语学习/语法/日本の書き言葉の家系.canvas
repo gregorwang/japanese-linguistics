@@ -1,0 +1,198 @@
+{
+	"nodes": [
+		{
+			"id": "title",
+			"type": "text",
+			"x": -500,
+			"y": -380,
+			"width": 1100,
+			"height": 120,
+			"text": "## 日本書き言葉の家系\n汉文从左边进来，假名从右边长出来，两条线在中间合流，一路流到今天的新闻和法律。\n出自 [[文言文怎么改造了日语]] 第四部分",
+			"color": "6"
+		},
+		{
+			"id": "kanbun",
+			"type": "text",
+			"x": -250,
+			"y": -200,
+			"width": 400,
+			"height": 150,
+			"text": "### 汉文\n中国传来的书面语\n金印、铁剑、汉籍",
+			"color": "1"
+		},
+		{
+			"id": "manyo",
+			"type": "text",
+			"x": 650,
+			"y": -200,
+			"width": 400,
+			"height": 150,
+			"text": "### 万叶假名 → 平假名・片假名\n借汉字的音记日语\n片假名起于僧人的训点",
+			"color": "5"
+		},
+		{
+			"id": "seikaku",
+			"type": "text",
+			"x": -950,
+			"y": 30,
+			"width": 400,
+			"height": 190,
+			"text": "### 正格汉文\n例：古天地未剖、陰陽不分（日本书纪）\n今天：几乎只剩汉诗、碑文"
+		},
+		{
+			"id": "hentai",
+			"type": "text",
+			"x": -480,
+			"y": 30,
+			"width": 400,
+			"height": 190,
+			"text": "### 变体汉文\n例：当所中為楽市被仰付之上者（楽市令）\n今天：「〜之事」式的公文腔已消失"
+		},
+		{
+			"id": "kundoku",
+			"type": "text",
+			"x": 0,
+			"y": 30,
+			"width": 400,
+			"height": 190,
+			"text": "### 训读文（书き下し）\n例：学びて時に之を習ふ\n今天：谚语、高中汉文课",
+			"color": "4"
+		},
+		{
+			"id": "wabun",
+			"type": "text",
+			"x": 650,
+			"y": 30,
+			"width": 400,
+			"height": 190,
+			"text": "### 和文\n例：いづれの御時にか（源氏物语）\n今天：口语的 ようだ、させる 是这一支"
+		},
+		{
+			"id": "soro",
+			"type": "text",
+			"x": -480,
+			"y": 300,
+			"width": 400,
+			"height": 190,
+			"text": "### 候文\n例：有難く存じ候、可被下候\n今天：居候；邮件的〜たく存じます（⚠️推断）",
+			"color": "3"
+		},
+		{
+			"id": "wakan",
+			"type": "text",
+			"x": 350,
+			"y": 300,
+			"width": 400,
+			"height": 190,
+			"text": "### 和汉混淆文\n例：祇園精舎の鐘の声、諸行無常の響きあり\n今天：书面语的直系祖先",
+			"color": "4"
+		},
+		{
+			"id": "futsu",
+			"type": "text",
+			"x": 0,
+			"y": 570,
+			"width": 400,
+			"height": 190,
+			"text": "### 明治普通文\n例：天皇ハ神聖ニシテ侵スヘカラス\n今天：法律的 及び・並びに",
+			"color": "2"
+		},
+		{
+			"id": "gendai",
+			"type": "text",
+			"x": 0,
+			"y": 840,
+			"width": 400,
+			"height": 190,
+			"text": "### 言文一致后的现代书面语\n例：遺憾と言わざるを得ない\n留下：において、しめる、ごとく、べからず、ところとなる",
+			"color": "6"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "kanbun",
+			"fromSide": "bottom",
+			"toNode": "seikaku",
+			"toSide": "top",
+			"label": "按中国规范写"
+		},
+		{
+			"id": "e1",
+			"fromNode": "kanbun",
+			"fromSide": "bottom",
+			"toNode": "hentai",
+			"toSide": "top",
+			"label": "掺进日语语法"
+		},
+		{
+			"id": "e2",
+			"fromNode": "kanbun",
+			"fromSide": "bottom",
+			"toNode": "kundoku",
+			"toSide": "top",
+			"label": "按日语读"
+		},
+		{
+			"id": "e3",
+			"fromNode": "manyo",
+			"fromSide": "bottom",
+			"toNode": "wabun",
+			"toSide": "top",
+			"label": "假名文学"
+		},
+		{
+			"id": "e4",
+			"fromNode": "hentai",
+			"fromSide": "bottom",
+			"toNode": "soro",
+			"toSide": "top",
+			"label": "书信公文"
+		},
+		{
+			"id": "e5",
+			"fromNode": "kundoku",
+			"fromSide": "bottom",
+			"toNode": "wakan",
+			"toSide": "top"
+		},
+		{
+			"id": "e6",
+			"fromNode": "wabun",
+			"fromSide": "bottom",
+			"toNode": "wakan",
+			"toSide": "top"
+		},
+		{
+			"id": "e7",
+			"fromNode": "wakan",
+			"fromSide": "bottom",
+			"toNode": "futsu",
+			"toSide": "top"
+		},
+		{
+			"id": "e8",
+			"fromNode": "kundoku",
+			"fromSide": "bottom",
+			"toNode": "futsu",
+			"toSide": "top",
+			"label": "骨架"
+		},
+		{
+			"id": "e9",
+			"fromNode": "futsu",
+			"fromSide": "bottom",
+			"toNode": "gendai",
+			"toSide": "top",
+			"label": "言文一致"
+		},
+		{
+			"id": "e10",
+			"fromNode": "soro",
+			"fromSide": "bottom",
+			"toNode": "gendai",
+			"toSide": "top",
+			"label": "套话残留"
+		}
+	]
+}
