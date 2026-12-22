@@ -1,0 +1,473 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 确认和提议的句尾刻度\n大人跟小孩说话的句尾。先看“谁知道答案”，再选句尾。\n深讲：[[子ども科学電話相談-2018-小孩问科学家]]",
+   "x": 0,
+   "y": -420,
+   "width": 860,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "h1",
+   "type": "text",
+   "text": "**电话里的句子**",
+   "x": 0,
+   "y": -220,
+   "width": 420,
+   "height": 100,
+   "color": "1"
+  },
+  {
+   "id": "h2",
+   "type": "text",
+   "text": "**谁知道答案**",
+   "x": 460,
+   "y": -220,
+   "width": 300,
+   "height": 100,
+   "color": "5"
+  },
+  {
+   "id": "h3",
+   "type": "text",
+   "text": "**中文的感觉**",
+   "x": 800,
+   "y": -220,
+   "width": 360,
+   "height": 100,
+   "color": "4"
+  },
+  {
+   "id": "h4",
+   "type": "text",
+   "text": "**小心**",
+   "x": 1200,
+   "y": -220,
+   "width": 380,
+   "height": 100,
+   "color": "2"
+  },
+  {
+   "id": "k0",
+   "type": "text",
+   "text": "**かな**",
+   "x": -340,
+   "y": -70,
+   "width": 280,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "h1r0",
+   "type": "text",
+   "text": "どんなもの**かな**？\nしょうがない**かな**。",
+   "x": 0,
+   "y": -70,
+   "width": 420,
+   "height": 130
+  },
+  {
+   "id": "h2r0",
+   "type": "text",
+   "text": "没定，或装作没定",
+   "x": 460,
+   "y": -70,
+   "width": 300,
+   "height": 130
+  },
+  {
+   "id": "h3r0",
+   "type": "text",
+   "text": "……呢？一起想想",
+   "x": 800,
+   "y": -70,
+   "width": 360,
+   "height": 130
+  },
+  {
+   "id": "h4r0",
+   "type": "text",
+   "text": "对上司提问别用，像自言自语",
+   "x": 1200,
+   "y": -70,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "k1",
+   "type": "text",
+   "text": "**〜んじゃないかな**",
+   "x": -340,
+   "y": 100,
+   "width": 280,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "h1r1",
+   "type": "text",
+   "text": "いい**んじゃないかな**ぁー",
+   "x": 0,
+   "y": 100,
+   "width": 420,
+   "height": 130
+  },
+  {
+   "id": "h2r1",
+   "type": "text",
+   "text": "我倾向于是，留余地",
+   "x": 460,
+   "y": 100,
+   "width": 300,
+   "height": 130
+  },
+  {
+   "id": "h3r1",
+   "type": "text",
+   "text": "我觉得……吧",
+   "x": 800,
+   "y": 100,
+   "width": 360,
+   "height": 130
+  },
+  {
+   "id": "h4r1",
+   "type": "text",
+   "text": "有 ない 却是**肯定**",
+   "x": 1200,
+   "y": 100,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "k2",
+   "type": "text",
+   "text": "**んだ ↘**",
+   "x": -340,
+   "y": 270,
+   "width": 280,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "h1r2",
+   "type": "text",
+   "text": "だめな**んだ**。\n準備できてる**んだ**。",
+   "x": 0,
+   "y": 270,
+   "width": 420,
+   "height": 130
+  },
+  {
+   "id": "h2r2",
+   "type": "text",
+   "text": "你知道，我**刚知道**",
+   "x": 460,
+   "y": 270,
+   "width": 300,
+   "height": 130
+  },
+  {
+   "id": "h3r2",
+   "type": "text",
+   "text": "哦，原来……啊",
+   "x": 800,
+   "y": 270,
+   "width": 360,
+   "height": 130
+  },
+  {
+   "id": "h4r2",
+   "type": "text",
+   "text": "声音往下落",
+   "x": 1200,
+   "y": 270,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "k3",
+   "type": "text",
+   "text": "**んだよ**",
+   "x": -340,
+   "y": 440,
+   "width": 280,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "h1r3",
+   "type": "text",
+   "text": "場所によって違っちゃう**んだよ**。",
+   "x": 0,
+   "y": 440,
+   "width": 420,
+   "height": 130
+  },
+  {
+   "id": "h2r3",
+   "type": "text",
+   "text": "我知道，讲给你",
+   "x": 460,
+   "y": 440,
+   "width": 300,
+   "height": 130
+  },
+  {
+   "id": "h3r3",
+   "type": "text",
+   "text": "是这样的哦",
+   "x": 800,
+   "y": 440,
+   "width": 360,
+   "height": 130
+  },
+  {
+   "id": "h4r3",
+   "type": "text",
+   "text": "对上级会像在教他",
+   "x": 1200,
+   "y": 440,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "k4",
+   "type": "text",
+   "text": "**よね**",
+   "x": -340,
+   "y": 610,
+   "width": 280,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "h1r4",
+   "type": "text",
+   "text": "中身が出てきます**よね**。",
+   "x": 0,
+   "y": 610,
+   "width": 420,
+   "height": 130
+  },
+  {
+   "id": "h2r4",
+   "type": "text",
+   "text": "你我**都知道**",
+   "x": 460,
+   "y": 610,
+   "width": 300,
+   "height": 130
+  },
+  {
+   "id": "h3r4",
+   "type": "text",
+   "text": "……对吧",
+   "x": 800,
+   "y": 610,
+   "width": 360,
+   "height": 130
+  },
+  {
+   "id": "h4r4",
+   "type": "text",
+   "text": "等对方一声 うん",
+   "x": 1200,
+   "y": 610,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "k5",
+   "type": "text",
+   "text": "**でしょ・だろ ↗**",
+   "x": -340,
+   "y": 780,
+   "width": 280,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "h1r5",
+   "type": "text",
+   "text": "気持ちはわかる**でしょ**？",
+   "x": 0,
+   "y": 780,
+   "width": 420,
+   "height": 130
+  },
+  {
+   "id": "h2r5",
+   "type": "text",
+   "text": "你**应该也**这么想",
+   "x": 460,
+   "y": 780,
+   "width": 300,
+   "height": 130
+  },
+  {
+   "id": "h3r5",
+   "type": "text",
+   "text": "……吧？",
+   "x": 800,
+   "y": 780,
+   "width": 360,
+   "height": 130
+  },
+  {
+   "id": "h4r5",
+   "type": "text",
+   "text": "でしょう ↘ 是“大概”；だろ 是男性口气",
+   "x": 1200,
+   "y": 780,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "k6",
+   "type": "text",
+   "text": "**〜たらどう（かな）**",
+   "x": -340,
+   "y": 950,
+   "width": 280,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "h1r6",
+   "type": "text",
+   "text": "かじってみ**たらどう**？",
+   "x": 0,
+   "y": 950,
+   "width": 420,
+   "height": 130
+  },
+  {
+   "id": "h2r6",
+   "type": "text",
+   "text": "你来决定",
+   "x": 460,
+   "y": 950,
+   "width": 300,
+   "height": 130
+  },
+  {
+   "id": "h3r6",
+   "type": "text",
+   "text": "要不试试……？",
+   "x": 800,
+   "y": 950,
+   "width": 360,
+   "height": 130
+  },
+  {
+   "id": "h4r6",
+   "type": "text",
+   "text": "提议，不是疑问",
+   "x": 1200,
+   "y": 950,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "k7",
+   "type": "text",
+   "text": "**〜たほうがいい**",
+   "x": -340,
+   "y": 1120,
+   "width": 280,
+   "height": 130,
+   "color": "3"
+  },
+  {
+   "id": "h1r7",
+   "type": "text",
+   "text": "あきらめ**たほうがいい**と思います。",
+   "x": 0,
+   "y": 1120,
+   "width": 420,
+   "height": 130
+  },
+  {
+   "id": "h2r7",
+   "type": "text",
+   "text": "我有把握",
+   "x": 460,
+   "y": 1120,
+   "width": 300,
+   "height": 130
+  },
+  {
+   "id": "h3r7",
+   "type": "text",
+   "text": "最好……",
+   "x": 800,
+   "y": 1120,
+   "width": 360,
+   "height": 130
+  },
+  {
+   "id": "h4r7",
+   "type": "text",
+   "text": "还没做也用 た 形",
+   "x": 1200,
+   "y": 1120,
+   "width": 380,
+   "height": 130
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "k0",
+   "fromSide": "bottom",
+   "toNode": "k1",
+   "toSide": "top"
+  },
+  {
+   "id": "e1",
+   "fromNode": "k1",
+   "fromSide": "bottom",
+   "toNode": "k2",
+   "toSide": "top"
+  },
+  {
+   "id": "e2",
+   "fromNode": "k2",
+   "fromSide": "bottom",
+   "toNode": "k3",
+   "toSide": "top"
+  },
+  {
+   "id": "e3",
+   "fromNode": "k3",
+   "fromSide": "bottom",
+   "toNode": "k4",
+   "toSide": "top"
+  },
+  {
+   "id": "e4",
+   "fromNode": "k4",
+   "fromSide": "bottom",
+   "toNode": "k5",
+   "toSide": "top"
+  },
+  {
+   "id": "e5",
+   "fromNode": "k5",
+   "fromSide": "bottom",
+   "toNode": "k6",
+   "toSide": "top"
+  },
+  {
+   "id": "e6",
+   "fromNode": "k6",
+   "fromSide": "bottom",
+   "toNode": "k7",
+   "toSide": "top"
+  }
+ ]
+}
