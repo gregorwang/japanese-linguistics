@@ -1,0 +1,601 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 话说一半的停法\n真人聊天，句子停在哪个字上，就省了什么。横着读。\n深讲：[[水濑祈小林裕介-2016-聊雷姆第18集]]",
+   "x": 0,
+   "y": -440,
+   "width": 900,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "h-300",
+   "type": "text",
+   "text": "**停在**",
+   "x": -300,
+   "y": -240,
+   "width": 220,
+   "height": 70
+  },
+  {
+   "id": "h0",
+   "type": "text",
+   "text": "**原句**",
+   "x": 0,
+   "y": -240,
+   "width": 420,
+   "height": 70
+  },
+  {
+   "id": "h500",
+   "type": "text",
+   "text": "**省了什么**",
+   "x": 500,
+   "y": -240,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "h880",
+   "type": "text",
+   "text": "**给对方的信号**",
+   "x": 880,
+   "y": -240,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "r0c0",
+   "type": "text",
+   "text": "**〜て。**",
+   "x": -300,
+   "y": -130,
+   "width": 220,
+   "height": 100,
+   "color": "4"
+  },
+  {
+   "id": "r0c1",
+   "type": "text",
+   "text": "松岡さんが入ってき**て**。",
+   "x": 0,
+   "y": -130,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r0c2",
+   "type": "text",
+   "text": "然后的事",
+   "x": 500,
+   "y": -130,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r0c3",
+   "type": "text",
+   "text": "还没完，你接我接都行",
+   "x": 880,
+   "y": -130,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "r1c0",
+   "type": "text",
+   "text": "**〜って。**",
+   "x": -300,
+   "y": 0,
+   "width": 220,
+   "height": 100,
+   "color": "5"
+  },
+  {
+   "id": "r1c1",
+   "type": "text",
+   "text": "「ダメですか？」**って**。",
+   "x": 0,
+   "y": 0,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r1c2",
+   "type": "text",
+   "text": "言った",
+   "x": 500,
+   "y": 0,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r1c3",
+   "type": "text",
+   "text": "学给你听",
+   "x": 880,
+   "y": 0,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "r2c0",
+   "type": "text",
+   "text": "**〜と。**",
+   "x": -300,
+   "y": 130,
+   "width": 220,
+   "height": 100,
+   "color": "5"
+  },
+  {
+   "id": "r2c1",
+   "type": "text",
+   "text": "素直に「はい」**と**。",
+   "x": 0,
+   "y": 130,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r2c2",
+   "type": "text",
+   "text": "言った・思った",
+   "x": 500,
+   "y": 130,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r2c3",
+   "type": "text",
+   "text": "同上，端正一点",
+   "x": 880,
+   "y": 130,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "r3c0",
+   "type": "text",
+   "text": "**〜とか。**",
+   "x": -300,
+   "y": 260,
+   "width": 220,
+   "height": 100,
+   "color": "5"
+  },
+  {
+   "id": "r3c1",
+   "type": "text",
+   "text": "「あと何回死ぬの？」**とか**。",
+   "x": 0,
+   "y": 260,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r3c2",
+   "type": "text",
+   "text": "聞いてきた",
+   "x": 500,
+   "y": 260,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r3c3",
+   "type": "text",
+   "text": "还有好多，只举两个",
+   "x": 880,
+   "y": 260,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "r4c0",
+   "type": "text",
+   "text": "**〜とも。**",
+   "x": -300,
+   "y": 390,
+   "width": 220,
+   "height": 100,
+   "color": "5"
+  },
+  {
+   "id": "r4c1",
+   "type": "text",
+   "text": "「何で振っちゃうんですかね？」**とも**。",
+   "x": 0,
+   "y": 390,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r4c2",
+   "type": "text",
+   "text": "言っていた",
+   "x": 500,
+   "y": 390,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r4c3",
+   "type": "text",
+   "text": "再补一条",
+   "x": 880,
+   "y": 390,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "r5c0",
+   "type": "text",
+   "text": "**〜という。**",
+   "x": -300,
+   "y": 520,
+   "width": 220,
+   "height": 100,
+   "color": "6"
+  },
+  {
+   "id": "r5c1",
+   "type": "text",
+   "text": "逃げるスバルは許さない**という**。",
+   "x": 0,
+   "y": 520,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r5c2",
+   "type": "text",
+   "text": "这么一种…（感じ・厳しさ）",
+   "x": 500,
+   "y": 520,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r5c3",
+   "type": "text",
+   "text": "总结好了，你品",
+   "x": 880,
+   "y": 520,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "r6c0",
+   "type": "text",
+   "text": "**〜ような。**",
+   "x": -300,
+   "y": 650,
+   "width": 220,
+   "height": 100,
+   "color": "3"
+  },
+  {
+   "id": "r6c1",
+   "type": "text",
+   "text": "言ってた**ような**(笑)。",
+   "x": 0,
+   "y": 650,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r6c2",
+   "type": "text",
+   "text": "気がする",
+   "x": 500,
+   "y": 650,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r6c3",
+   "type": "text",
+   "text": "不敢打包票",
+   "x": 880,
+   "y": 650,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "r7c0",
+   "type": "text",
+   "text": "**〜なんて。**",
+   "x": -300,
+   "y": 780,
+   "width": 220,
+   "height": 100,
+   "color": "2"
+  },
+  {
+   "id": "r7c1",
+   "type": "text",
+   "text": "わざわざ来てくださる**なんて**。",
+   "x": 0,
+   "y": 780,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r7c2",
+   "type": "text",
+   "text": "信じられない",
+   "x": 500,
+   "y": 780,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r7c3",
+   "type": "text",
+   "text": "吃惊，你也惊一下",
+   "x": 880,
+   "y": 780,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "r8c0",
+   "type": "text",
+   "text": "**〜から。**",
+   "x": -300,
+   "y": 910,
+   "width": 220,
+   "height": 100,
+   "color": "1"
+  },
+  {
+   "id": "r8c1",
+   "type": "text",
+   "text": "救ってくれた英雄です**から**。",
+   "x": 0,
+   "y": 910,
+   "width": 420,
+   "height": 100
+  },
+  {
+   "id": "r8c2",
+   "type": "text",
+   "text": "结论",
+   "x": 500,
+   "y": 910,
+   "width": 300,
+   "height": 100
+  },
+  {
+   "id": "r8c3",
+   "type": "text",
+   "text": "原因给你，结论你知道",
+   "x": 880,
+   "y": 910,
+   "width": 320,
+   "height": 100
+  },
+  {
+   "id": "g1",
+   "type": "text",
+   "text": "**怎么分组记**\n- 蓝：引用一族，省的是\"说\"和\"想\"\n- 绿：故事还没完\n- 紫：打包总结\n- 黄：留余地\n- 橙：吃惊\n- 红：只给原因",
+   "x": -300,
+   "y": 1080,
+   "width": 520,
+   "height": 260
+  },
+  {
+   "id": "g2",
+   "type": "text",
+   "text": "**别和这两个搞混**\n- 新闻句尾「〜という。」＝据说 [[文末の「という」（伝聞）]]\n- 句尾「〜って。」也可以是\"听说\" [[〜って（と・という）]]",
+   "x": 260,
+   "y": 1080,
+   "width": 520,
+   "height": 260
+  },
+  {
+   "id": "g3",
+   "type": "text",
+   "text": "**相关卡片**\n[[「〜」と。（言ったを言わない引用）]]\n[[〜て。で止める（話を相手に渡す）]]\n[[〜という。（まとめて手渡す）]]\n[[共話（二人で一つの文を作る）]]\n[[言いさし]]",
+   "x": 820,
+   "y": 1080,
+   "width": 520,
+   "height": 260
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0-1",
+   "fromNode": "r0c0",
+   "fromSide": "right",
+   "toNode": "r0c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e0-2",
+   "fromNode": "r0c1",
+   "fromSide": "right",
+   "toNode": "r0c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e0-3",
+   "fromNode": "r0c2",
+   "fromSide": "right",
+   "toNode": "r0c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e1-1",
+   "fromNode": "r1c0",
+   "fromSide": "right",
+   "toNode": "r1c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e1-2",
+   "fromNode": "r1c1",
+   "fromSide": "right",
+   "toNode": "r1c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e1-3",
+   "fromNode": "r1c2",
+   "fromSide": "right",
+   "toNode": "r1c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e2-1",
+   "fromNode": "r2c0",
+   "fromSide": "right",
+   "toNode": "r2c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e2-2",
+   "fromNode": "r2c1",
+   "fromSide": "right",
+   "toNode": "r2c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e2-3",
+   "fromNode": "r2c2",
+   "fromSide": "right",
+   "toNode": "r2c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e3-1",
+   "fromNode": "r3c0",
+   "fromSide": "right",
+   "toNode": "r3c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e3-2",
+   "fromNode": "r3c1",
+   "fromSide": "right",
+   "toNode": "r3c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e3-3",
+   "fromNode": "r3c2",
+   "fromSide": "right",
+   "toNode": "r3c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e4-1",
+   "fromNode": "r4c0",
+   "fromSide": "right",
+   "toNode": "r4c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e4-2",
+   "fromNode": "r4c1",
+   "fromSide": "right",
+   "toNode": "r4c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e4-3",
+   "fromNode": "r4c2",
+   "fromSide": "right",
+   "toNode": "r4c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e5-1",
+   "fromNode": "r5c0",
+   "fromSide": "right",
+   "toNode": "r5c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e5-2",
+   "fromNode": "r5c1",
+   "fromSide": "right",
+   "toNode": "r5c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e5-3",
+   "fromNode": "r5c2",
+   "fromSide": "right",
+   "toNode": "r5c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e6-1",
+   "fromNode": "r6c0",
+   "fromSide": "right",
+   "toNode": "r6c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e6-2",
+   "fromNode": "r6c1",
+   "fromSide": "right",
+   "toNode": "r6c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e6-3",
+   "fromNode": "r6c2",
+   "fromSide": "right",
+   "toNode": "r6c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e7-1",
+   "fromNode": "r7c0",
+   "fromSide": "right",
+   "toNode": "r7c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e7-2",
+   "fromNode": "r7c1",
+   "fromSide": "right",
+   "toNode": "r7c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e7-3",
+   "fromNode": "r7c2",
+   "fromSide": "right",
+   "toNode": "r7c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e8-1",
+   "fromNode": "r8c0",
+   "fromSide": "right",
+   "toNode": "r8c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e8-2",
+   "fromNode": "r8c1",
+   "fromSide": "right",
+   "toNode": "r8c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e8-3",
+   "fromNode": "r8c2",
+   "fromSide": "right",
+   "toNode": "r8c3",
+   "toSide": "left"
+  }
+ ]
+}
