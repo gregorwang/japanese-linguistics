@@ -1,0 +1,216 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 骂人和求人的语气刻度\n同一个太宰治，两把尺子。越往右越用力。\n深讲：[[太宰治-1935-闹芥川奖的两封信]]",
+   "x": 0,
+   "y": -420,
+   "width": 660,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "ask",
+   "type": "text",
+   "text": "**求人**\n越往右越低",
+   "x": -360,
+   "y": -180,
+   "width": 220,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "ask0",
+   "type": "text",
+   "text": "私に下さい\n\n光秃秃的\"给我\"",
+   "x": -80,
+   "y": -180,
+   "width": 310,
+   "height": 160
+  },
+  {
+   "id": "ask1",
+   "type": "text",
+   "text": "私に下さい**ませ**\n\n客气一点",
+   "x": 280,
+   "y": -180,
+   "width": 310,
+   "height": 160
+  },
+  {
+   "id": "ask2",
+   "type": "text",
+   "text": "下さい**ますよう**\n**お願い申しあげます**\n\n\"你给\"变成\"我求\"\n今天的商务邮件停在这里",
+   "x": 640,
+   "y": -180,
+   "width": 310,
+   "height": 160
+  },
+  {
+   "id": "ask3",
+   "type": "text",
+   "text": "下さい**まする**よう\n**伏して懇願**申しあげます\n\n人趴到地上",
+   "x": 1000,
+   "y": -180,
+   "width": 310,
+   "height": 160
+  },
+  {
+   "id": "ask4",
+   "type": "text",
+   "text": "**私を助けて下さい。**\n\n敬语突然掉光\n最短，最真",
+   "x": 1360,
+   "y": -180,
+   "width": 310,
+   "height": 160,
+   "color": "4"
+  },
+  {
+   "id": "scold",
+   "type": "text",
+   "text": "**骂人**\n越往右越重",
+   "x": -360,
+   "y": 80,
+   "width": 220,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "scold0",
+   "type": "text",
+   "text": "悪口を書いて**居られる**\n\n敬语开场\n礼数做足，账算清",
+   "x": -80,
+   "y": 80,
+   "width": 310,
+   "height": 160
+  },
+  {
+   "id": "scold1",
+   "type": "text",
+   "text": "誰かに**書かされた**文章に\n**ちがいない**\n\n不说你写得差\n说你是被逼着写的",
+   "x": 280,
+   "y": 80,
+   "width": 310,
+   "height": 160
+  },
+  {
+   "id": "scold2",
+   "type": "text",
+   "text": "**そんなに**立派な生活な**のか**\n\n反问，不等回答",
+   "x": 640,
+   "y": 80,
+   "width": 310,
+   "height": 160
+  },
+  {
+   "id": "scold3",
+   "type": "text",
+   "text": "**大悪党**だと思った\n\n直接下判断",
+   "x": 1000,
+   "y": 80,
+   "width": 310,
+   "height": 160
+  },
+  {
+   "id": "scold4",
+   "type": "text",
+   "text": "**刺す。**\n\n两拍\n最短，最响",
+   "x": 1360,
+   "y": 80,
+   "width": 310,
+   "height": 160,
+   "color": "1"
+  },
+  {
+   "id": "tip",
+   "type": "text",
+   "text": "**读的时候问自己**\n1. 对方的动作用敬语了吗？\n2. 加了几层？\n3. 哪一句突然变短了？停在那一句。",
+   "x": 0,
+   "y": 360,
+   "width": 660,
+   "height": 190,
+   "color": "3"
+  }
+ ],
+ "edges": [
+  {
+   "id": "ask-ask0",
+   "fromNode": "ask",
+   "fromSide": "right",
+   "toNode": "ask0",
+   "toSide": "left"
+  },
+  {
+   "id": "ask0-ask1",
+   "fromNode": "ask0",
+   "fromSide": "right",
+   "toNode": "ask1",
+   "toSide": "left"
+  },
+  {
+   "id": "ask1-ask2",
+   "fromNode": "ask1",
+   "fromSide": "right",
+   "toNode": "ask2",
+   "toSide": "left"
+  },
+  {
+   "id": "ask2-ask3",
+   "fromNode": "ask2",
+   "fromSide": "right",
+   "toNode": "ask3",
+   "toSide": "left"
+  },
+  {
+   "id": "ask3-ask4",
+   "fromNode": "ask3",
+   "fromSide": "right",
+   "toNode": "ask4",
+   "toSide": "left"
+  },
+  {
+   "id": "scold-scold0",
+   "fromNode": "scold",
+   "fromSide": "right",
+   "toNode": "scold0",
+   "toSide": "left"
+  },
+  {
+   "id": "scold0-scold1",
+   "fromNode": "scold0",
+   "fromSide": "right",
+   "toNode": "scold1",
+   "toSide": "left"
+  },
+  {
+   "id": "scold1-scold2",
+   "fromNode": "scold1",
+   "fromSide": "right",
+   "toNode": "scold2",
+   "toSide": "left"
+  },
+  {
+   "id": "scold2-scold3",
+   "fromNode": "scold2",
+   "fromSide": "right",
+   "toNode": "scold3",
+   "toSide": "left"
+  },
+  {
+   "id": "scold3-scold4",
+   "fromNode": "scold3",
+   "fromSide": "right",
+   "toNode": "scold4",
+   "toSide": "left"
+  },
+  {
+   "id": "ask4-scold4",
+   "fromNode": "ask4",
+   "fromSide": "bottom",
+   "toNode": "scold4",
+   "toSide": "top",
+   "label": "同一招：长长地铺，突然短下来"
+  }
+ ]
+}
