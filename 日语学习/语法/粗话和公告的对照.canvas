@@ -1,0 +1,404 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 粗话和公告的对照\n同一场架，两种日语。横着读：一件事，两种说法。\n深讲：[[大户屋コロワイド-2020-收购骂战]]",
+   "x": 0,
+   "y": -420,
+   "width": 760,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "h1",
+   "type": "text",
+   "text": "**会长的内刊**\n力气用在词上",
+   "x": 0,
+   "y": -220,
+   "width": 360,
+   "height": 110,
+   "color": "1"
+  },
+  {
+   "id": "h2",
+   "type": "text",
+   "text": "**公司的公告**\n力气用在结构上",
+   "x": 460,
+   "y": -220,
+   "width": 400,
+   "height": 110,
+   "color": "5"
+  },
+  {
+   "id": "h3",
+   "type": "text",
+   "text": "**差在哪**",
+   "x": 960,
+   "y": -220,
+   "width": 300,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "k0",
+   "type": "text",
+   "text": "**说你不行**",
+   "x": -300,
+   "y": -70,
+   "width": 220,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "a0",
+   "type": "text",
+   "text": "挨拶**すら**出来ない\n馬鹿が多すぎる",
+   "x": 0,
+   "y": -70,
+   "width": 360,
+   "height": 150
+  },
+  {
+   "id": "b0",
+   "type": "text",
+   "text": "19.1%を保有する**にすぎない**\n**にもかかわらず**",
+   "x": 460,
+   "y": -70,
+   "width": 400,
+   "height": 150
+  },
+  {
+   "id": "c0",
+   "type": "text",
+   "text": "词 vs 评价词",
+   "x": 960,
+   "y": -70,
+   "width": 300,
+   "height": 150
+  },
+  {
+   "id": "k1",
+   "type": "text",
+   "text": "**说谁做主**",
+   "x": -300,
+   "y": 120,
+   "width": 220,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "a1",
+   "type": "text",
+   "text": "生殺与奪の権は、\n**私が握っている**",
+   "x": 0,
+   "y": 120,
+   "width": 360,
+   "height": 150
+  },
+  {
+   "id": "b1",
+   "type": "text",
+   "text": "大户屋：**この基本方針を**\n変更することは**ございません**",
+   "x": 460,
+   "y": 120,
+   "width": 400,
+   "height": 150
+  },
+  {
+   "id": "c1",
+   "type": "text",
+   "text": "我 vs 方针",
+   "x": 960,
+   "y": 120,
+   "width": 300,
+   "height": 150
+  },
+  {
+   "id": "k2",
+   "type": "text",
+   "text": "**不同意**",
+   "x": -300,
+   "y": 310,
+   "width": 220,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "a2",
+   "type": "text",
+   "text": "（四拍）**許さん。**\n自编",
+   "x": 0,
+   "y": 310,
+   "width": 360,
+   "height": 150
+  },
+  {
+   "id": "b2",
+   "type": "text",
+   "text": "**到底**看過できる\n**ものではございません**",
+   "x": 460,
+   "y": 310,
+   "width": 400,
+   "height": 150
+  },
+  {
+   "id": "c2",
+   "type": "text",
+   "text": "一个词 vs 三层",
+   "x": 960,
+   "y": 310,
+   "width": 300,
+   "height": 150
+  },
+  {
+   "id": "k3",
+   "type": "text",
+   "text": "**要你做事**",
+   "x": -300,
+   "y": 500,
+   "width": 220,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "a3",
+   "type": "text",
+   "text": "11：30～13：00迄に\n**済ますこと**",
+   "x": 0,
+   "y": 500,
+   "width": 360,
+   "height": 150
+  },
+  {
+   "id": "b3",
+   "type": "text",
+   "text": "ご判断を\n**賜れれば幸甚です**",
+   "x": 460,
+   "y": 500,
+   "width": 400,
+   "height": 150
+  },
+  {
+   "id": "c3",
+   "type": "text",
+   "text": "规定 vs 恳求",
+   "x": 960,
+   "y": 500,
+   "width": 300,
+   "height": 150
+  },
+  {
+   "id": "k4",
+   "type": "text",
+   "text": "**叫对方**",
+   "x": -300,
+   "y": 690,
+   "width": 220,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "a4",
+   "type": "text",
+   "text": "**アホ共**よ",
+   "x": 0,
+   "y": 690,
+   "width": 360,
+   "height": 150
+  },
+  {
+   "id": "b4",
+   "type": "text",
+   "text": "**現経営陣**／\n大戸屋**さん**",
+   "x": 460,
+   "y": 690,
+   "width": 400,
+   "height": 150
+  },
+  {
+   "id": "c4",
+   "type": "text",
+   "text": "一锅端 vs 切成两半",
+   "x": 960,
+   "y": 690,
+   "width": 300,
+   "height": 150
+  },
+  {
+   "id": "k5",
+   "type": "text",
+   "text": "**责任在谁**",
+   "x": -300,
+   "y": 880,
+   "width": 220,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "a5",
+   "type": "text",
+   "text": "**私が**……**張り倒した**",
+   "x": 0,
+   "y": 880,
+   "width": 360,
+   "height": 150
+  },
+  {
+   "id": "b5",
+   "type": "text",
+   "text": "お騒がせする**事態と**\n**なりました**",
+   "x": 460,
+   "y": 880,
+   "width": 400,
+   "height": 150
+  },
+  {
+   "id": "c5",
+   "type": "text",
+   "text": "我做了 vs 事情成了这样",
+   "x": 960,
+   "y": 880,
+   "width": 300,
+   "height": 150
+  },
+  {
+   "id": "tip",
+   "type": "text",
+   "text": "**读公告时问自己**\n1. 剥掉敬语，剩下哪句大白话？\n2. 主语是人还是事？\n3. 修饰语里有没有没证明过的事？",
+   "x": 0,
+   "y": 1100,
+   "width": 760,
+   "height": 190,
+   "color": "3"
+  }
+ ],
+ "edges": [
+  {
+   "id": "k0-a0",
+   "fromNode": "k0",
+   "fromSide": "right",
+   "toNode": "a0",
+   "toSide": "left"
+  },
+  {
+   "id": "a0-b0",
+   "fromNode": "a0",
+   "fromSide": "right",
+   "toNode": "b0",
+   "toSide": "left"
+  },
+  {
+   "id": "b0-c0",
+   "fromNode": "b0",
+   "fromSide": "right",
+   "toNode": "c0",
+   "toSide": "left"
+  },
+  {
+   "id": "k1-a1",
+   "fromNode": "k1",
+   "fromSide": "right",
+   "toNode": "a1",
+   "toSide": "left"
+  },
+  {
+   "id": "a1-b1",
+   "fromNode": "a1",
+   "fromSide": "right",
+   "toNode": "b1",
+   "toSide": "left"
+  },
+  {
+   "id": "b1-c1",
+   "fromNode": "b1",
+   "fromSide": "right",
+   "toNode": "c1",
+   "toSide": "left"
+  },
+  {
+   "id": "k2-a2",
+   "fromNode": "k2",
+   "fromSide": "right",
+   "toNode": "a2",
+   "toSide": "left"
+  },
+  {
+   "id": "a2-b2",
+   "fromNode": "a2",
+   "fromSide": "right",
+   "toNode": "b2",
+   "toSide": "left"
+  },
+  {
+   "id": "b2-c2",
+   "fromNode": "b2",
+   "fromSide": "right",
+   "toNode": "c2",
+   "toSide": "left"
+  },
+  {
+   "id": "k3-a3",
+   "fromNode": "k3",
+   "fromSide": "right",
+   "toNode": "a3",
+   "toSide": "left"
+  },
+  {
+   "id": "a3-b3",
+   "fromNode": "a3",
+   "fromSide": "right",
+   "toNode": "b3",
+   "toSide": "left"
+  },
+  {
+   "id": "b3-c3",
+   "fromNode": "b3",
+   "fromSide": "right",
+   "toNode": "c3",
+   "toSide": "left"
+  },
+  {
+   "id": "k4-a4",
+   "fromNode": "k4",
+   "fromSide": "right",
+   "toNode": "a4",
+   "toSide": "left"
+  },
+  {
+   "id": "a4-b4",
+   "fromNode": "a4",
+   "fromSide": "right",
+   "toNode": "b4",
+   "toSide": "left"
+  },
+  {
+   "id": "b4-c4",
+   "fromNode": "b4",
+   "fromSide": "right",
+   "toNode": "c4",
+   "toSide": "left"
+  },
+  {
+   "id": "k5-a5",
+   "fromNode": "k5",
+   "fromSide": "right",
+   "toNode": "a5",
+   "toSide": "left"
+  },
+  {
+   "id": "a5-b5",
+   "fromNode": "a5",
+   "fromSide": "right",
+   "toNode": "b5",
+   "toSide": "left"
+  },
+  {
+   "id": "b5-c5",
+   "fromNode": "b5",
+   "fromSide": "right",
+   "toNode": "c5",
+   "toSide": "left"
+  }
+ ]
+}
