@@ -1,0 +1,186 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 客气地指责和否认的刻度\n都是商务日语，越往右越重。\n深讲：[[7-11和クシュタール-2025-收购告吹的三封公开信]]",
+   "x": 0,
+   "y": -420,
+   "width": 700,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "blame",
+   "type": "text",
+   "text": "**指责对方**\n越往右越重",
+   "x": -360,
+   "y": -170,
+   "width": 220,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "blame0",
+   "type": "text",
+   "text": "お返事を**いただけていない**ようですが\n\n提醒：您还没回",
+   "x": -80,
+   "y": -180,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "blame1",
+   "type": "text",
+   "text": "応じて**いただけませんでした**\n\n没得到您的回应\n指责藏在“我”里",
+   "x": 280,
+   "y": -180,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "blame2",
+   "type": "text",
+   "text": "強い**懸念を抱いております**\n\n正式的不满",
+   "x": 640,
+   "y": -180,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "blame3",
+   "type": "text",
+   "text": "**遺憾に思います**\n\n抗议（说的是对方做的事）",
+   "x": 1000,
+   "y": -180,
+   "width": 310,
+   "height": 170,
+   "color": "4"
+  },
+  {
+   "id": "deny",
+   "type": "text",
+   "text": "**否认、不同意**\n越往右越重",
+   "x": -360,
+   "y": 100,
+   "width": 220,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "deny0",
+   "type": "text",
+   "text": "**認識が異なります**\n\n我们的理解不同",
+   "x": -80,
+   "y": 90,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "deny1",
+   "type": "text",
+   "text": "賛同し**かねます**\n\n恕难同意",
+   "x": 280,
+   "y": 90,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "deny2",
+   "type": "text",
+   "text": "**事実と異なります**\n\n与事实不符",
+   "x": 640,
+   "y": 90,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "deny3",
+   "type": "text",
+   "text": "**事実無根です**\n\n毫无根据，翻脸",
+   "x": 1000,
+   "y": 90,
+   "width": 310,
+   "height": 170,
+   "color": "1"
+  },
+  {
+   "id": "soft",
+   "type": "text",
+   "text": "**三层棉花**\n1. もたらす**ような**動き：说得模糊\n2. 動きを**されて**：骂的内容用敬语\n3. 与えている**とみています**：是看法，不是事实\n\n全剥掉，剩下的就是他真正想说的",
+   "x": -80,
+   "y": 380,
+   "width": 560,
+   "height": 230,
+   "color": "3"
+  },
+  {
+   "id": "last",
+   "type": "text",
+   "text": "**最后一刀**\n自らの判断で撤退することを\n選んだ**に過ぎません**\n\n没人逼你，不过是你自己选的",
+   "x": 560,
+   "y": 380,
+   "width": 480,
+   "height": 230,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "blame-blame0",
+   "fromNode": "blame",
+   "fromSide": "right",
+   "toNode": "blame0",
+   "toSide": "left"
+  },
+  {
+   "id": "blame0-blame1",
+   "fromNode": "blame0",
+   "fromSide": "right",
+   "toNode": "blame1",
+   "toSide": "left"
+  },
+  {
+   "id": "blame1-blame2",
+   "fromNode": "blame1",
+   "fromSide": "right",
+   "toNode": "blame2",
+   "toSide": "left"
+  },
+  {
+   "id": "blame2-blame3",
+   "fromNode": "blame2",
+   "fromSide": "right",
+   "toNode": "blame3",
+   "toSide": "left"
+  },
+  {
+   "id": "deny-deny0",
+   "fromNode": "deny",
+   "fromSide": "right",
+   "toNode": "deny0",
+   "toSide": "left"
+  },
+  {
+   "id": "deny0-deny1",
+   "fromNode": "deny0",
+   "fromSide": "right",
+   "toNode": "deny1",
+   "toSide": "left"
+  },
+  {
+   "id": "deny1-deny2",
+   "fromNode": "deny1",
+   "fromSide": "right",
+   "toNode": "deny2",
+   "toSide": "left"
+  },
+  {
+   "id": "deny2-deny3",
+   "fromNode": "deny2",
+   "fromSide": "right",
+   "toNode": "deny3",
+   "toSide": "left"
+  }
+ ]
+}
