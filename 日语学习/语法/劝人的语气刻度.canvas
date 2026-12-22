@@ -1,0 +1,217 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 劝人的语气刻度\n同样是\"听我的\"，大致越往右越轻。\n深讲：[[夏目漱石-1916-劝年轻人做牛的两封信]]",
+   "x": 0,
+   "y": -420,
+   "width": 660,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "do",
+   "type": "text",
+   "text": "**叫你做**\n越往右越轻",
+   "x": -360,
+   "y": -180,
+   "width": 220,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "do0",
+   "type": "text",
+   "text": "聞け\n\n命令形\n上司、打架",
+   "x": -80,
+   "y": -180,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "do1",
+   "type": "text",
+   "text": "聞き**なさい**\n\n妈妈、老师\n为你好，但没商量",
+   "x": 280,
+   "y": -180,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "do2",
+   "type": "text",
+   "text": "聞き**たまえ**\n\n老派男性，端着架子\n今天只在动漫里",
+   "x": 640,
+   "y": -180,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "do3",
+   "type": "text",
+   "text": "聞いて**お**置き**なさい**\n\n慈祥的长辈\n**漱石的招牌**",
+   "x": 1000,
+   "y": -180,
+   "width": 310,
+   "height": 170,
+   "color": "4"
+  },
+  {
+   "id": "do4",
+   "type": "text",
+   "text": "御覧に**なったら如何ですか**\n\n推荐，决定权在你\n自己开口用这个",
+   "x": 1360,
+   "y": -180,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "dont",
+   "type": "text",
+   "text": "**叫你别做**\n越往右越轻",
+   "x": -360,
+   "y": 80,
+   "width": 220,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "dont0",
+   "type": "text",
+   "text": "あせる**な**\n\n禁止形",
+   "x": -80,
+   "y": 80,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "dont1",
+   "type": "text",
+   "text": "あせっては**いけません**\n\n定规矩",
+   "x": 280,
+   "y": 80,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "dont2",
+   "type": "text",
+   "text": "笑っ**ちゃいけません**\n\n缩约，带着笑",
+   "x": 640,
+   "y": 80,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "dont3",
+   "type": "text",
+   "text": "気にし**なくても構いません**\n\n不做也没关系",
+   "x": 1000,
+   "y": 80,
+   "width": 310,
+   "height": 170
+  },
+  {
+   "id": "dont4",
+   "type": "text",
+   "text": "**吾々は**とかく馬になりたがる\n\n把自己也算进毛病里\n最不刺耳",
+   "x": 1360,
+   "y": 80,
+   "width": 310,
+   "height": 170,
+   "color": "4"
+  },
+  {
+   "id": "soft",
+   "type": "text",
+   "text": "**语法之外，漱石还做了什么**\n1. 先认可：其積であなた方の将来を見ています\n2. 先出丑：买不起画，忘了读过的书\n3. 自己担风险：外れたら僕があやまります\n4. 说完就走：これから湯に入ります",
+   "x": 0,
+   "y": 340,
+   "width": 660,
+   "height": 240,
+   "color": "3"
+  },
+  {
+   "id": "link",
+   "type": "text",
+   "text": "对着看：[[骂人和求人的语气刻度.canvas]]\n那边是晚辈对前辈，这边是前辈对晚辈。",
+   "x": 740,
+   "y": 340,
+   "width": 420,
+   "height": 150
+  }
+ ],
+ "edges": [
+  {
+   "id": "do-do0",
+   "fromNode": "do",
+   "fromSide": "right",
+   "toNode": "do0",
+   "toSide": "left"
+  },
+  {
+   "id": "do0-do1",
+   "fromNode": "do0",
+   "fromSide": "right",
+   "toNode": "do1",
+   "toSide": "left"
+  },
+  {
+   "id": "do1-do2",
+   "fromNode": "do1",
+   "fromSide": "right",
+   "toNode": "do2",
+   "toSide": "left"
+  },
+  {
+   "id": "do2-do3",
+   "fromNode": "do2",
+   "fromSide": "right",
+   "toNode": "do3",
+   "toSide": "left"
+  },
+  {
+   "id": "do3-do4",
+   "fromNode": "do3",
+   "fromSide": "right",
+   "toNode": "do4",
+   "toSide": "left"
+  },
+  {
+   "id": "dont-dont0",
+   "fromNode": "dont",
+   "fromSide": "right",
+   "toNode": "dont0",
+   "toSide": "left"
+  },
+  {
+   "id": "dont0-dont1",
+   "fromNode": "dont0",
+   "fromSide": "right",
+   "toNode": "dont1",
+   "toSide": "left"
+  },
+  {
+   "id": "dont1-dont2",
+   "fromNode": "dont1",
+   "fromSide": "right",
+   "toNode": "dont2",
+   "toSide": "left"
+  },
+  {
+   "id": "dont2-dont3",
+   "fromNode": "dont2",
+   "fromSide": "right",
+   "toNode": "dont3",
+   "toSide": "left"
+  },
+  {
+   "id": "dont3-dont4",
+   "fromNode": "dont3",
+   "fromSide": "right",
+   "toNode": "dont4",
+   "toSide": "left"
+  }
+ ]
+}
