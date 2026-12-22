@@ -1,0 +1,209 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 道歉和不认的刻度\nポケットペア 的几份声明，两把尺子：越往右，道歉越正式／认得越多。\n深讲：[[任天堂对帕鲁-2024-专利战的四份声明]]",
+   "x": 0,
+   "y": -420,
+   "width": 700,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "s",
+   "type": "text",
+   "text": "**道歉**\n越往右越正式",
+   "x": -360,
+   "y": -200,
+   "width": 220,
+   "height": 160,
+   "color": "5"
+  },
+  {
+   "id": "n",
+   "type": "text",
+   "text": "**认不认**\n越往右认得越多",
+   "x": -360,
+   "y": 60,
+   "width": 220,
+   "height": 160,
+   "color": "1"
+  },
+  {
+   "id": "s0",
+   "type": "text",
+   "text": "非常に残念ですが\n\n只说心情，不是道歉",
+   "x": -80,
+   "y": -200,
+   "width": 300,
+   "height": 190
+  },
+  {
+   "id": "s1",
+   "type": "text",
+   "text": "ご迷惑をおかけいたします**が**\n\n请求前垫一句",
+   "x": 270,
+   "y": -200,
+   "width": 300,
+   "height": 190
+  },
+  {
+   "id": "s2",
+   "type": "text",
+   "text": "心苦しい決断ではございますが\n\n我也难受，仍不是道歉",
+   "x": 620,
+   "y": -200,
+   "width": 300,
+   "height": 190
+  },
+  {
+   "id": "s3",
+   "type": "text",
+   "text": "ご不便をおかけしておりますこと**を**お詫びいたします\n\n为**影响**道歉",
+   "x": 970,
+   "y": -200,
+   "width": 300,
+   "height": 190
+  },
+  {
+   "id": "s4",
+   "type": "text",
+   "text": "〜してしまったこと**を**お詫びします\n\n为**自己做的事**道歉\n（声明里没有这一句）",
+   "x": 1320,
+   "y": -200,
+   "width": 300,
+   "height": 190,
+   "color": "3"
+  },
+  {
+   "id": "n0",
+   "type": "text",
+   "text": "侵害していないと**確信し**\n\n正面否认",
+   "x": -80,
+   "y": 60,
+   "width": 300,
+   "height": 190
+  },
+  {
+   "id": "n1",
+   "type": "text",
+   "text": "侵害していないことが**より明確となる**ように\n\n当成既定事实",
+   "x": 270,
+   "y": 60,
+   "width": 300,
+   "height": 190
+  },
+  {
+   "id": "n2",
+   "type": "text",
+   "text": "侵害した**とする**特許権\n\n\"他们说的\"侵权",
+   "x": 620,
+   "y": 60,
+   "width": 300,
+   "height": 190
+  },
+  {
+   "id": "n3",
+   "type": "text",
+   "text": "侵害し**ないように**変更しました\n\n容易被读成：以前侵权\n（声明里没有这一句）",
+   "x": 970,
+   "y": 60,
+   "width": 300,
+   "height": 190,
+   "color": "3"
+  },
+  {
+   "id": "n4",
+   "type": "text",
+   "text": "侵害してしまいました\n\n认了\n（声明里没有这一句）",
+   "x": 1320,
+   "y": 60,
+   "width": 300,
+   "height": 190,
+   "color": "3"
+  },
+  {
+   "id": "tip",
+   "type": "text",
+   "text": "**读法**：先找 お詫び，再看它前面的「こと」装着什么；然后回头找\"事情本身\"他们是怎么说的。两把尺子可以站在不同的位置：道歉站到第四格，认错还停在第一格。\n[[謝罪の段階（残念・ご迷惑・お詫び）]]　[[〜していないことがより明確となるように（前提で守る）]]",
+   "x": 0,
+   "y": 320,
+   "width": 800,
+   "height": 150,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "s-s0",
+   "fromNode": "s",
+   "fromSide": "right",
+   "toNode": "s0",
+   "toSide": "left"
+  },
+  {
+   "id": "s0-s1",
+   "fromNode": "s0",
+   "fromSide": "right",
+   "toNode": "s1",
+   "toSide": "left"
+  },
+  {
+   "id": "s1-s2",
+   "fromNode": "s1",
+   "fromSide": "right",
+   "toNode": "s2",
+   "toSide": "left"
+  },
+  {
+   "id": "s2-s3",
+   "fromNode": "s2",
+   "fromSide": "right",
+   "toNode": "s3",
+   "toSide": "left"
+  },
+  {
+   "id": "s3-s4",
+   "fromNode": "s3",
+   "fromSide": "right",
+   "toNode": "s4",
+   "toSide": "left"
+  },
+  {
+   "id": "n-n0",
+   "fromNode": "n",
+   "fromSide": "right",
+   "toNode": "n0",
+   "toSide": "left"
+  },
+  {
+   "id": "n0-n1",
+   "fromNode": "n0",
+   "fromSide": "right",
+   "toNode": "n1",
+   "toSide": "left"
+  },
+  {
+   "id": "n1-n2",
+   "fromNode": "n1",
+   "fromSide": "right",
+   "toNode": "n2",
+   "toSide": "left"
+  },
+  {
+   "id": "n2-n3",
+   "fromNode": "n2",
+   "fromSide": "right",
+   "toNode": "n3",
+   "toSide": "left"
+  },
+  {
+   "id": "n3-n4",
+   "fromNode": "n3",
+   "fromSide": "right",
+   "toNode": "n4",
+   "toSide": "left"
+  }
+ ]
+}
