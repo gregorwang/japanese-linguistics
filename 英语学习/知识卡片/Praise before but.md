@@ -4,7 +4,7 @@ kind: 阅读技巧
 aliases: ["先夸后转", "compliment sandwich", "Thank you for the thoughtful note", "That said"]
 level: CET-6 → IELTS
 source: "[[OpenAI早期邮件里怎么客气地吵架]]"
-also_in: []
+also_in: ["[[爱泼斯坦邮件里怎么讨好求人和回避]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -23,3 +23,5 @@ tags: [英语学习/知识卡片]
 相关：[[Concession then claim]]
 
 深讲：[[OpenAI早期邮件里怎么客气地吵架]]
+
+![[爱泼斯坦邮件里怎么讨好求人和回避#^wide-ep-1]]

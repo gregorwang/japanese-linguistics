@@ -4,7 +4,7 @@ kind: 语法
 aliases: ["省主语", "Sounds good", "Will do", "Been thinking"]
 level: CET-6 → IELTS
 source: "[[OpenAI早期邮件里怎么客气地吵架]]"
-also_in: []
+also_in: ["[[爱泼斯坦邮件里怎么讨好求人和回避]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -23,3 +23,5 @@ tags: [英语学习/知识卡片]
 相关：[[Gapping and ellipsis]]
 
 深讲：[[OpenAI早期邮件里怎么客气地吵架]]
+
+![[爱泼斯坦邮件里怎么讨好求人和回避#^drop-ep-1]]

@@ -4,7 +4,7 @@ kind: 语言学现象
 aliases: ["直说", "不加缓冲", "bald on record", "I've had enough"]
 level: CET-6 → IELTS
 source: "[[OpenAI早期邮件里怎么客气地吵架]]"
-also_in: []
+also_in: ["[[爱泼斯坦邮件里怎么讨好求人和回避]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -21,3 +21,5 @@ tags: [英语学习/知识卡片]
 ![[OpenAI早期邮件里怎么客气地吵架#^bald-oai-1]]
 
 深讲：[[OpenAI早期邮件里怎么客气地吵架]]
+
+![[爱泼斯坦邮件里怎么讨好求人和回避#^bald-ep-1]]
