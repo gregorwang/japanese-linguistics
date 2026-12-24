@@ -4,7 +4,7 @@ kind: 语言学现象
 aliases: ["希腊拼法", "ph ch ps rh y", "chaos psychology"]
 level: CET-6 → IELTS
 source: "[[英语拼写为什么不按读音]]"
-also_in: []
+also_in: ["[[英语生词能不能拆开猜]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -17,5 +17,9 @@ tags: [英语学习/知识卡片]
 > *ph, ch = k, ps- and y are flags of a Greek word.*
 
 ![[英语拼写为什么不按读音#^greek-spell-1]]
+
+希腊零件不光拼法有规律，意思也拆得开：
+
+![[英语生词能不能拆开猜#^greek-wf-1]]
 
 深讲：[[英语拼写为什么不按读音]]
