@@ -4,7 +4,7 @@ kind: 语音
 aliases: ["gonna", "wanna", "gotta", "hafta"]
 level: CET-6 → IELTS
 source: "[[英语的节奏和弱读]]"
-also_in: []
+also_in: ["[[尼克松冒烟的枪录音]]"]
 created: 2026-12-24
 tags: [英语学习/知识卡片]
 ---
@@ -19,3 +19,5 @@ tags: [英语学习/知识卡片]
 ![[英语的节奏和弱读#^gonna-rhythm-2]]
 
 深讲：[[英语的节奏和弱读]]
+
+![[尼克松冒烟的枪录音#^gonna-nixon-1]]
