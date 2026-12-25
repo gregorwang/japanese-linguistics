@@ -4,7 +4,7 @@ kind: 语法
 aliases: ["条件倒装", "Were someone to", "Should you have any questions", "Had I known"]
 level: CET-6 → IELTS
 source: "[[经济学人为什么难读]]"
-also_in: []
+also_in: ["[[猴子自拍案判决书]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -21,3 +21,5 @@ tags: [英语学习/知识卡片]
 相关：[[V2 relics and inversion]]
 
 深讲：[[经济学人为什么难读]]
+
+![[猴子自拍案判决书#^were-monkey-1]]
