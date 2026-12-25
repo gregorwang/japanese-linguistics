@@ -4,7 +4,7 @@ kind: 语言学现象
 aliases: ["反问", "问句当指控", "rhetorical question", "Is that really your goal"]
 level: CET-6 → IELTS
 source: "[[OpenAI早期邮件里怎么客气地吵架]]"
-also_in: []
+also_in: ["[[马克吐温没寄出的骂人信]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -19,3 +19,5 @@ tags: [英语学习/知识卡片]
 ![[OpenAI早期邮件里怎么客气地吵架#^question-oai-1]]
 
 深讲：[[OpenAI早期邮件里怎么客气地吵架]]
+
+![[马克吐温没寄出的骂人信#^accuse-twain-1]]

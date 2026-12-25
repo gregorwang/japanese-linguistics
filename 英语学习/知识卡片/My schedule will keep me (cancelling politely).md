@@ -4,7 +4,7 @@ kind: 语言学现象
 aliases: ["礼貌取消", "Unfortunately my schedule", "取消约会四步"]
 level: CET-6 → IELTS
 source: "[[爱泼斯坦邮件里怎么讨好求人和回避]]"
-also_in: []
+also_in: ["[[马克吐温没寄出的骂人信]]"]
 created: 2026-12-23
 tags: [英语学习/知识卡片]
 ---
@@ -19,3 +19,5 @@ tags: [英语学习/知识卡片]
 ![[爱泼斯坦邮件里怎么讨好求人和回避#^cancel-ep-1]]
 
 深讲：[[爱泼斯坦邮件里怎么讨好求人和回避]]
+
+![[马克吐温没寄出的骂人信#^press-twain-1]]
