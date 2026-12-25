@@ -1,0 +1,199 @@
+{
+ "nodes": [
+  {
+   "id": "t",
+   "type": "text",
+   "text": "# 判决书说\"不\"的刻度\n从上到下越来越重。法官几乎不直接说 違う。\n深讲：[[两份判决书-心跳回忆和法兰克三浦]]",
+   "x": 0,
+   "y": -220,
+   "width": 820,
+   "height": 160,
+   "color": "6"
+  },
+  {
+   "id": "a0",
+   "type": "text",
+   "text": "**没证明**",
+   "x": 0,
+   "y": 0,
+   "width": 140,
+   "height": 140,
+   "color": "4"
+  },
+  {
+   "id": "b0",
+   "type": "text",
+   "text": "## 認めるに足りる証拠はない",
+   "x": 180,
+   "y": 0,
+   "width": 300,
+   "height": 140,
+   "color": "4"
+  },
+  {
+   "id": "c0",
+   "type": "text",
+   "text": "没有足以认定的证据。\n你没证明，我就不替你说。",
+   "x": 520,
+   "y": 0,
+   "width": 300,
+   "height": 140
+  },
+  {
+   "id": "a1",
+   "type": "text",
+   "text": "**不能说**",
+   "x": 0,
+   "y": 190,
+   "width": 140,
+   "height": 140,
+   "color": "4"
+  },
+  {
+   "id": "b1",
+   "type": "text",
+   "text": "## 〜とはいえない",
+   "x": 180,
+   "y": 190,
+   "width": 300,
+   "height": 140,
+   "color": "4"
+  },
+  {
+   "id": "c1",
+   "type": "text",
+   "text": "不能说是……\n否定的是\"说法\"，最常用。\n日常：必ずしも〜とはいえない",
+   "x": 520,
+   "y": 190,
+   "width": 300,
+   "height": 140
+  },
+  {
+   "id": "a2",
+   "type": "text",
+   "text": "**不认定**",
+   "x": 0,
+   "y": 380,
+   "width": 140,
+   "height": 140,
+   "color": "3"
+  },
+  {
+   "id": "b2",
+   "type": "text",
+   "text": "## 〜とは認められない",
+   "x": 180,
+   "y": 380,
+   "width": 300,
+   "height": 140,
+   "color": "3"
+  },
+  {
+   "id": "c2",
+   "type": "text",
+   "text": "不能认定是……\n记录在案的\"不\"。",
+   "x": 520,
+   "y": 380,
+   "width": 300,
+   "height": 140
+  },
+  {
+   "id": "a3",
+   "type": "text",
+   "text": "**不采纳**",
+   "x": 0,
+   "y": 570,
+   "width": 140,
+   "height": 140,
+   "color": "2"
+  },
+  {
+   "id": "b3",
+   "type": "text",
+   "text": "## 採用することができない",
+   "x": 180,
+   "y": 570,
+   "width": 300,
+   "height": 140,
+   "color": "2"
+  },
+  {
+   "id": "c3",
+   "type": "text",
+   "text": "你的理由，没法采纳。",
+   "x": 520,
+   "y": 570,
+   "width": 300,
+   "height": 140
+  },
+  {
+   "id": "a4",
+   "type": "text",
+   "text": "**别闹了**",
+   "x": 0,
+   "y": 760,
+   "width": 140,
+   "height": 140,
+   "color": "1"
+  },
+  {
+   "id": "b4",
+   "type": "text",
+   "text": "## 到底考えられない",
+   "x": 180,
+   "y": 760,
+   "width": 300,
+   "height": 140,
+   "color": "1"
+  },
+  {
+   "id": "c4",
+   "type": "text",
+   "text": "无论如何也无法想象。\n三浦案里最重的一句。",
+   "x": 520,
+   "y": 760,
+   "width": 300,
+   "height": 140
+  },
+  {
+   "id": "z",
+   "type": "text",
+   "text": "**对照：当事人的律师**\n全く異なる（完全不同）\n一切ない（绝对没有）\n往满里说，不留缝。",
+   "x": 880,
+   "y": 190,
+   "width": 300,
+   "height": 200,
+   "color": "5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "fromNode": "a0",
+   "fromSide": "bottom",
+   "toNode": "a1",
+   "toSide": "top"
+  },
+  {
+   "id": "e2",
+   "fromNode": "a1",
+   "fromSide": "bottom",
+   "toNode": "a2",
+   "toSide": "top"
+  },
+  {
+   "id": "e3",
+   "fromNode": "a2",
+   "fromSide": "bottom",
+   "toNode": "a3",
+   "toSide": "top"
+  },
+  {
+   "id": "e4",
+   "fromNode": "a3",
+   "fromSide": "bottom",
+   "toNode": "a4",
+   "toSide": "top"
+  }
+ ]
+}
