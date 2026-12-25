@@ -4,7 +4,7 @@ kind: 语言学现象
 aliases: ["have 完成时来历", "had my hair cut", "have + participle"]
 level: CET-6 → IELTS
 source: "[[英语完成时到底在说什么]]"
-also_in: []
+also_in: ["[[二战搞破坏手册教你怎么开会]]"]
 created: 2026-12-24
 tags: [英语学习/知识卡片]
 ---
@@ -19,3 +19,5 @@ tags: [英语学习/知识卡片]
 ![[英语完成时到底在说什么#^have-perf-1]]
 
 深讲：[[英语完成时到底在说什么]]
+
+![[二战搞破坏手册教你怎么开会#^haverepeated-oss-1]]
