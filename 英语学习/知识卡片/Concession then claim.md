@@ -4,7 +4,7 @@ kind: 阅读技巧
 aliases: ["先让步后表态", "If this sounds X, it is", "Some dismiss... Yet", "转折信号词"]
 level: CET-6 → IELTS
 source: "[[经济学人为什么难读]]"
-also_in: ["[[OpenAI早期邮件里怎么客气地吵架]]", "[[爱泼斯坦邮件里怎么讨好求人和回避]]"]
+also_in: ["[[OpenAI早期邮件里怎么客气地吵架]]", "[[爱泼斯坦邮件里怎么讨好求人和回避]]", "[[芭比娃娃告BarbieGirl的判决书]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -23,3 +23,5 @@ tags: [英语学习/知识卡片]
 ![[OpenAI早期邮件里怎么客气地吵架#^concede-oai-1]]
 
 ![[爱泼斯坦邮件里怎么讨好求人和回避#^though-ep-1]]
+
+![[芭比娃娃告BarbieGirl的判决书#^concede-barbie-1]]

@@ -4,7 +4,7 @@ kind: 语法
 aliases: ["倒装", "动词第二位", "Never have I", "Here comes the bus"]
 level: CET-6 → IELTS
 source: "[[用类型学看英语]]"
-also_in: ["[[经济学人为什么难读]]"]
+also_in: ["[[经济学人为什么难读]]", "[[芭比娃娃告BarbieGirl的判决书]]"]
 created: 2026-12-17
 tags: [英语学习/知识卡片]
 ---
@@ -23,3 +23,5 @@ tags: [英语学习/知识卡片]
 ![[经济学人为什么难读#^inv-econ0919-1]]
 
 深讲：[[用类型学看英语]]
+
+![[芭比娃娃告BarbieGirl的判决书#^nor-barbie-1]]

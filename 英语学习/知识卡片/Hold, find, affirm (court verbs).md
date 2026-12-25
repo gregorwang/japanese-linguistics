@@ -4,7 +4,7 @@ kind: 词汇搭配
 aliases: ["hold", "affirm", "reverse", "vacate", "remand", "判决动词"]
 level: CET-6 → IELTS
 source: "[[猴子自拍案判决书]]"
-also_in: []
+also_in: ["[[芭比娃娃告BarbieGirl的判决书]]"]
 created: 2026-12-25
 tags: [英语学习/知识卡片]
 ---
@@ -21,3 +21,5 @@ tags: [英语学习/知识卡片]
 相关：[[Reporting verbs and stance]]
 
 深讲：[[猴子自拍案判决书]]
+
+![[芭比娃娃告BarbieGirl的判决书#^courtverb-barbie-1]]

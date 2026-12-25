@@ -4,7 +4,7 @@ kind: 阅读技巧
 aliases: ["插入语", "破折号", "if not", "not A but B", "成对逗号"]
 level: CET-6 → IELTS
 source: "[[经济学人为什么难读]]"
-also_in: ["[[猴子自拍案判决书]]"]
+also_in: ["[[猴子自拍案判决书]]", "[[芭比娃娃告BarbieGirl的判决书]]"]
 created: 2026-12-21
 tags: [英语学习/知识卡片]
 ---
@@ -23,3 +23,5 @@ tags: [英语学习/知识卡片]
 深讲：[[经济学人为什么难读]]
 
 ![[猴子自拍案判决书#^dash-monkey-1]]
+
+![[芭比娃娃告BarbieGirl的判决书#^paren-barbie-1]]
