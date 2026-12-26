@@ -4,7 +4,7 @@ kind: 词汇搭配
 aliases: ["raise the question", "提出疑问", "礼貌地拖延"]
 level: CET-6 → IELTS
 source: "[[二战搞破坏手册教你怎么开会]]"
-also_in: []
+also_in: ["[[波奇影评-这番是不是在欺负波奇]]"]
 created: 2026-12-25
 tags: [英语学习/知识卡片]
 ---
@@ -19,3 +19,5 @@ tags: [英语学习/知识卡片]
 ![[二战搞破坏手册教你怎么开会#^raisequestion-oss-1]]
 
 深讲：[[二战搞破坏手册教你怎么开会]]
+
+![[波奇影评-这番是不是在欺负波奇#^mine-bocchien-01]]

@@ -4,7 +4,7 @@ kind: 语言学现象
 aliases: ["双关", "习语按字面用", "a go", "in the dark"]
 level: CET-6 → IELTS
 source: "[[马克吐温没寄出的骂人信]]"
-also_in: []
+also_in: ["[[波奇影评-这番是不是在欺负波奇]]"]
 created: 2026-12-25
 tags: [英语学习/知识卡片]
 ---
@@ -21,3 +21,5 @@ tags: [英语学习/知识卡片]
 ![[马克吐温没寄出的骂人信#^literal-twain-2]]
 
 深讲：[[马克吐温没寄出的骂人信]]
+
+![[波奇影评-这番是不是在欺负波奇#^fellflat-bocchien-34]]

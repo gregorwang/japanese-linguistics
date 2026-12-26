@@ -4,7 +4,7 @@ kind: 语言学现象
 aliases: ["语域冲突", "advised to chill", "公文腔接俚语"]
 level: CET-6 → IELTS
 source: "[[芭比娃娃告BarbieGirl的判决书]]"
-also_in: []
+also_in: ["[[波奇影评-这番是不是在欺负波奇]]"]
 created: 2026-12-25
 tags: [英语学习/知识卡片]
 ---
@@ -19,3 +19,5 @@ tags: [英语学习/知识卡片]
 ![[芭比娃娃告BarbieGirl的判决书#^chill-barbie-1]]
 
 深讲：[[芭比娃娃告BarbieGirl的判决书]]
+
+![[波奇影评-这番是不是在欺负波奇#^equation-bocchien-03]]

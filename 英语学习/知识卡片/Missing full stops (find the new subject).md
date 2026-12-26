@@ -4,7 +4,7 @@ kind: 阅读技巧
 aliases: ["run-on sentence", "粘连句", "没有标点"]
 level: CET-6 → IELTS
 source: "[[Re0第13集英语论坛怎么吵昴]]"
-also_in: []
+also_in: ["[[波奇影评-这番是不是在欺负波奇]]"]
 created: 2026-12-26
 tags: [英语学习/知识卡片]
 ---
@@ -19,3 +19,5 @@ tags: [英语学习/知识卡片]
 ![[Re0第13集英语论坛怎么吵昴#^means-mal13-12]]
 
 深讲：[[Re0第13集英语论坛怎么吵昴]]
+
+![[波奇影评-这番是不是在欺负波奇#^notfunny-bocchien-31]]
