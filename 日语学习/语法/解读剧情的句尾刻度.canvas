@@ -1,0 +1,458 @@
+{
+ "nodes": [
+  {
+   "id": "title",
+   "type": "text",
+   "text": "# 解读剧情的句尾刻度\n把握从大到小，往下排。横着读。\n深讲：[[四月是你的谎言-结局和那封信的考察]]",
+   "x": 0,
+   "y": -440,
+   "width": 900,
+   "height": 150,
+   "color": "6"
+  },
+  {
+   "id": "h-380",
+   "type": "text",
+   "text": "**句尾**",
+   "x": -380,
+   "y": -240,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "h0",
+   "type": "text",
+   "text": "**原句**",
+   "x": 0,
+   "y": -240,
+   "width": 460,
+   "height": 70
+  },
+  {
+   "id": "h520",
+   "type": "text",
+   "text": "**什么时候用**",
+   "x": 520,
+   "y": -240,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "h880",
+   "type": "text",
+   "text": "**中文**",
+   "x": 880,
+   "y": -240,
+   "width": 300,
+   "height": 70
+  },
+  {
+   "id": "r0c0",
+   "type": "text",
+   "text": "**〜のです／〜ためです**",
+   "x": -380,
+   "y": -130,
+   "width": 320,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "r0c1",
+   "type": "text",
+   "text": "返そうとしている**のです**。",
+   "x": 0,
+   "y": -130,
+   "width": 460,
+   "height": 110
+  },
+  {
+   "id": "r0c2",
+   "type": "text",
+   "text": "画面演了，或他当成定论",
+   "x": 520,
+   "y": -130,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r0c3",
+   "type": "text",
+   "text": "就是……",
+   "x": 880,
+   "y": -130,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r1c0",
+   "type": "text",
+   "text": "**〜と考えています**",
+   "x": -380,
+   "y": 10,
+   "width": 320,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "r1c1",
+   "type": "text",
+   "text": "かをりの魂だった**と考えています**。",
+   "x": 0,
+   "y": 10,
+   "width": 460,
+   "height": 110
+  },
+  {
+   "id": "r1c2",
+   "type": "text",
+   "text": "想过一阵的看法",
+   "x": 520,
+   "y": 10,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r1c3",
+   "type": "text",
+   "text": "我的看法是……",
+   "x": 880,
+   "y": 10,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r2c0",
+   "type": "text",
+   "text": "**〜ようにしか聞こえない**",
+   "x": -380,
+   "y": 150,
+   "width": 320,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "r2c1",
+   "type": "text",
+   "text": "ありがとうと言っている**ようにしか聞こえません**でした。",
+   "x": 0,
+   "y": 150,
+   "width": 460,
+   "height": 110
+  },
+  {
+   "id": "r2c2",
+   "type": "text",
+   "text": "范围缩到我，力度开到最大",
+   "x": 520,
+   "y": 150,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r2c3",
+   "type": "text",
+   "text": "在我这儿只能是……",
+   "x": 880,
+   "y": 150,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r3c0",
+   "type": "text",
+   "text": "**〜そうです（样态）**",
+   "x": -380,
+   "y": 290,
+   "width": 320,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "r3c1",
+   "type": "text",
+   "text": "期間があり**そうです**。",
+   "x": 0,
+   "y": 290,
+   "width": 460,
+   "height": 110
+  },
+  {
+   "id": "r3c2",
+   "type": "text",
+   "text": "有旁证的推理",
+   "x": 520,
+   "y": 290,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r3c3",
+   "type": "text",
+   "text": "看来像是……",
+   "x": 880,
+   "y": 290,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r4c0",
+   "type": "text",
+   "text": "**〜ように思います**",
+   "x": -380,
+   "y": 430,
+   "width": 320,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "r4c1",
+   "type": "text",
+   "text": "このラストが最善だった**ように思います**。",
+   "x": 0,
+   "y": 430,
+   "width": 460,
+   "height": 110
+  },
+  {
+   "id": "r4c2",
+   "type": "text",
+   "text": "感受，退半步",
+   "x": 520,
+   "y": 430,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r4c3",
+   "type": "text",
+   "text": "我觉得好像是……",
+   "x": 880,
+   "y": 430,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r5c0",
+   "type": "text",
+   "text": "**〜のではないかと推測しています**",
+   "x": -380,
+   "y": 570,
+   "width": 320,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "r5c1",
+   "type": "text",
+   "text": "見にきた**のではないかと推測しています**。",
+   "x": 0,
+   "y": 570,
+   "width": 460,
+   "height": 110
+  },
+  {
+   "id": "r5c2",
+   "type": "text",
+   "text": "最大的脑洞",
+   "x": 520,
+   "y": 570,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r5c3",
+   "type": "text",
+   "text": "我猜会不会是……",
+   "x": 880,
+   "y": 570,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r6c0",
+   "type": "text",
+   "text": "**〜気も（する）。**",
+   "x": -380,
+   "y": 710,
+   "width": 320,
+   "height": 110,
+   "color": "4"
+  },
+  {
+   "id": "r6c1",
+   "type": "text",
+   "text": "陳腐な作品になってしまう**気も**。",
+   "x": 0,
+   "y": 710,
+   "width": 460,
+   "height": 110
+  },
+  {
+   "id": "r6c2",
+   "type": "text",
+   "text": "两头都有道理",
+   "x": 520,
+   "y": 710,
+   "width": 300,
+   "height": 110
+  },
+  {
+   "id": "r6c3",
+   "type": "text",
+   "text": "又有点觉得……",
+   "x": 880,
+   "y": 710,
+   "width": 300,
+   "height": 110
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0-1",
+   "fromNode": "r0c0",
+   "fromSide": "right",
+   "toNode": "r0c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e0-2",
+   "fromNode": "r0c1",
+   "fromSide": "right",
+   "toNode": "r0c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e0-3",
+   "fromNode": "r0c2",
+   "fromSide": "right",
+   "toNode": "r0c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e1-1",
+   "fromNode": "r1c0",
+   "fromSide": "right",
+   "toNode": "r1c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e1-2",
+   "fromNode": "r1c1",
+   "fromSide": "right",
+   "toNode": "r1c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e1-3",
+   "fromNode": "r1c2",
+   "fromSide": "right",
+   "toNode": "r1c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e2-1",
+   "fromNode": "r2c0",
+   "fromSide": "right",
+   "toNode": "r2c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e2-2",
+   "fromNode": "r2c1",
+   "fromSide": "right",
+   "toNode": "r2c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e2-3",
+   "fromNode": "r2c2",
+   "fromSide": "right",
+   "toNode": "r2c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e3-1",
+   "fromNode": "r3c0",
+   "fromSide": "right",
+   "toNode": "r3c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e3-2",
+   "fromNode": "r3c1",
+   "fromSide": "right",
+   "toNode": "r3c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e3-3",
+   "fromNode": "r3c2",
+   "fromSide": "right",
+   "toNode": "r3c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e4-1",
+   "fromNode": "r4c0",
+   "fromSide": "right",
+   "toNode": "r4c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e4-2",
+   "fromNode": "r4c1",
+   "fromSide": "right",
+   "toNode": "r4c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e4-3",
+   "fromNode": "r4c2",
+   "fromSide": "right",
+   "toNode": "r4c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e5-1",
+   "fromNode": "r5c0",
+   "fromSide": "right",
+   "toNode": "r5c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e5-2",
+   "fromNode": "r5c1",
+   "fromSide": "right",
+   "toNode": "r5c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e5-3",
+   "fromNode": "r5c2",
+   "fromSide": "right",
+   "toNode": "r5c3",
+   "toSide": "left"
+  },
+  {
+   "id": "e6-1",
+   "fromNode": "r6c0",
+   "fromSide": "right",
+   "toNode": "r6c1",
+   "toSide": "left"
+  },
+  {
+   "id": "e6-2",
+   "fromNode": "r6c1",
+   "fromSide": "right",
+   "toNode": "r6c2",
+   "toSide": "left"
+  },
+  {
+   "id": "e6-3",
+   "fromNode": "r6c2",
+   "fromSide": "right",
+   "toNode": "r6c3",
+   "toSide": "left"
+  }
+ ]
+}
