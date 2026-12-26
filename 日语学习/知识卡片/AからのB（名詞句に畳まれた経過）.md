@@ -4,7 +4,7 @@ kind: 书面语
 aliases: [からの, 名词化]
 jlpt: N1
 source: "[[日経-20261214-消費税減税社説]]"
-also_in: []
+also_in: ["[[AkameGaKill-死太多算不算毛病]]"]
 created: 2026-12-15
 tags: [日语学习/知识卡片]
 ---
@@ -17,3 +17,5 @@ tags: [日语学习/知识卡片]
 ![[日経-20261214-消費税減税社説#^araware-nikkei1214-s8]]
 
 读法：看到「AからのB」，在心里展开成“先 A，然后 B”。
+
+![[AkameGaKill-死太多算不算毛病#^tachinaori-akame-15]]
