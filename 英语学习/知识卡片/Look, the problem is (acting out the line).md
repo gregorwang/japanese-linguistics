@@ -4,7 +4,7 @@ kind: 口语
 aliases: ["直接演原话", "Look 开场", "say Look"]
 level: CET-6 → IELTS
 source: "[[尼克松冒烟的枪录音]]"
-also_in: []
+also_in: ["[[Re0第13集英语论坛怎么吵昴]]"]
 created: 2026-12-25
 tags: [英语学习/知识卡片]
 ---
@@ -21,3 +21,5 @@ tags: [英语学习/知识卡片]
 ![[尼克松冒烟的枪录音#^script-nixon-1]]
 
 深讲：[[尼克松冒烟的枪录音]]
+
+![[Re0第13集英语论坛怎么吵昴#^donttell-mal13-25]]
